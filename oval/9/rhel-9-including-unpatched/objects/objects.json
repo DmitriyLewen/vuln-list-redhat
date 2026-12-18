@@ -2696,16 +2696,6 @@
       "Name": "ghostscript-x11"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:201925781001",
-      "Version": "637",
-      "Name": "python-markdown"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:201925781002",
-      "Version": "637",
-      "Name": "python3-markdown"
-    },
-    {
       "ID": "oval:com.redhat.cve:obj:202010134001",
       "Version": "637",
       "Name": "bluez-cups"
@@ -4403,12 +4393,12 @@
     {
       "ID": "oval:com.redhat.cve:obj:202129923001",
       "Version": "637",
-      "Name": "buildah"
+      "Name": "buildah-tests"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202129923002",
       "Version": "637",
-      "Name": "buildah-tests"
+      "Name": "buildah"
     },
     {
       "ID": "oval:com.redhat.cve:obj:20213115001",
@@ -4481,14 +4471,14 @@
       "Name": "skopeo-tests"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202135065003",
+      "ID": "oval:com.redhat.cve:obj:202135065002",
       "Version": "637",
-      "Name": "gjs-devel"
+      "Name": "gjs"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202135065004",
       "Version": "637",
-      "Name": "gjs"
+      "Name": "gjs-devel"
     },
     {
       "ID": "oval:com.redhat.cve:obj:20213572001",
@@ -4688,12 +4678,12 @@
     {
       "ID": "oval:com.redhat.cve:obj:202137533001",
       "Version": "637",
-      "Name": "log4j-slf4j"
+      "Name": "apache-commons-net"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202137533002",
       "Version": "637",
-      "Name": "log4j-jcl"
+      "Name": "log4j-slf4j"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202137533003",
@@ -4703,7 +4693,7 @@
     {
       "ID": "oval:com.redhat.cve:obj:202137533004",
       "Version": "637",
-      "Name": "apache-commons-net"
+      "Name": "log4j-jcl"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202137714001",
@@ -4743,42 +4733,42 @@
     {
       "ID": "oval:com.redhat.cve:obj:202138561001",
       "Version": "637",
-      "Name": "podman"
+      "Name": "podman-plugins"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202138561002",
       "Version": "637",
-      "Name": "osbuild-composer-worker"
+      "Name": "osbuild-composer-core"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202138561003",
       "Version": "637",
-      "Name": "podman-tests"
+      "Name": "osbuild-composer-dnf-json"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202138561004",
       "Version": "637",
-      "Name": "podman-gvproxy"
+      "Name": "podman-docker"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202138561005",
       "Version": "637",
-      "Name": "podman-plugins"
+      "Name": "podman-gvproxy"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202138561006",
       "Version": "637",
-      "Name": "osbuild-composer-dnf-json"
+      "Name": "osbuild-composer"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202138561007",
       "Version": "637",
-      "Name": "osbuild-composer"
+      "Name": "podman-remote"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202138561008",
       "Version": "637",
-      "Name": "podman-remote"
+      "Name": "podman"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202138561009",
@@ -4788,12 +4778,12 @@
     {
       "ID": "oval:com.redhat.cve:obj:202138561010",
       "Version": "637",
-      "Name": "podman-docker"
+      "Name": "osbuild-composer-worker"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202138561011",
       "Version": "637",
-      "Name": "osbuild-composer-core"
+      "Name": "podman-tests"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202138593001",
@@ -4953,12 +4943,12 @@
     {
       "ID": "oval:com.redhat.cve:obj:202143138001",
       "Version": "637",
-      "Name": "grafana"
+      "Name": "grafana-selinux"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202143138002",
       "Version": "637",
-      "Name": "grafana-selinux"
+      "Name": "grafana"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202145078001",
@@ -5238,12 +5228,12 @@
     {
       "ID": "oval:com.redhat.cve:obj:202147162002",
       "Version": "637",
-      "Name": "rhel9/rhel-bootc"
+      "Name": "rhel9-eus/rhel-9.8-bootc"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202147162003",
       "Version": "637",
-      "Name": "rhel9-eus/rhel-9.8-bootc"
+      "Name": "rhel9/rhel-bootc"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202147162004",
@@ -5288,37 +5278,37 @@
     {
       "ID": "oval:com.redhat.cve:obj:20221705002",
       "Version": "637",
-      "Name": "butane"
+      "Name": "ignition-edge"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:20221705003",
-      "Version": "637",
-      "Name": "ignition"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:20221705005",
-      "Version": "637",
-      "Name": "weldr-client"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:20221705009",
+      "ID": "oval:com.redhat.cve:obj:20221705004",
       "Version": "637",
       "Name": "ignition-grub"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:20221705011",
+      "ID": "oval:com.redhat.cve:obj:20221705012",
       "Version": "637",
-      "Name": "ignition-validate"
+      "Name": "weldr-client"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:20221705016",
+      "ID": "oval:com.redhat.cve:obj:20221705013",
       "Version": "637",
       "Name": "containernetworking-plugins"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:20221705023",
+      "ID": "oval:com.redhat.cve:obj:20221705014",
       "Version": "637",
-      "Name": "ignition-edge"
+      "Name": "ignition-validate"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:20221705019",
+      "Version": "637",
+      "Name": "ignition"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:20221705022",
+      "Version": "637",
+      "Name": "butane"
     },
     {
       "ID": "oval:com.redhat.cve:obj:20221708001",
@@ -5456,7 +5446,7 @@
       "Name": "dotnet-templates-6.0"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202225883001",
+      "ID": "oval:com.redhat.cve:obj:202225883003",
       "Version": "637",
       "Name": "nodejs-nodemon"
     },
@@ -5801,14 +5791,14 @@
       "Name": "jasper-libs"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202230629003",
-      "Version": "637",
-      "Name": "toolbox-tests"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202230629009",
+      "ID": "oval:com.redhat.cve:obj:202230629001",
       "Version": "637",
       "Name": "toolbox"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202230629002",
+      "Version": "637",
+      "Name": "toolbox-tests"
     },
     {
       "ID": "oval:com.redhat.cve:obj:20223219001",
@@ -5841,14 +5831,14 @@
       "Name": "microcode_ctl"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:20223517002",
+      "ID": "oval:com.redhat.cve:obj:20223517001",
       "Version": "637",
       "Name": "389-ds-base-libs"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:20223517004",
+      "ID": "oval:com.redhat.cve:obj:20223517002",
       "Version": "637",
-      "Name": "python3-lib389"
+      "Name": "389-ds-base-snmp"
     },
     {
       "ID": "oval:com.redhat.cve:obj:20223517006",
@@ -5858,12 +5848,12 @@
     {
       "ID": "oval:com.redhat.cve:obj:20223517008",
       "Version": "637",
-      "Name": "389-ds-base"
+      "Name": "python3-lib389"
     },
     {
       "ID": "oval:com.redhat.cve:obj:20223517009",
       "Version": "637",
-      "Name": "389-ds-base-snmp"
+      "Name": "389-ds-base"
     },
     {
       "ID": "oval:com.redhat.cve:obj:20223554001",
@@ -5948,77 +5938,77 @@
     {
       "ID": "oval:com.redhat.cve:obj:20223857001",
       "Version": "637",
-      "Name": "java-17-openjdk-devel"
+      "Name": "java-17-openjdk-headless-fastdebug"
     },
     {
       "ID": "oval:com.redhat.cve:obj:20223857002",
       "Version": "637",
-      "Name": "java-11-openjdk-javadoc-zip"
+      "Name": "java-1.8.0-openjdk-devel-fastdebug"
     },
     {
       "ID": "oval:com.redhat.cve:obj:20223857003",
       "Version": "637",
-      "Name": "java-17-openjdk-src-slowdebug"
+      "Name": "java-17-openjdk-devel-slowdebug"
     },
     {
       "ID": "oval:com.redhat.cve:obj:20223857004",
       "Version": "637",
-      "Name": "java-1.8.0-openjdk-demo-slowdebug"
+      "Name": "java-17-openjdk-static-libs-fastdebug"
     },
     {
       "ID": "oval:com.redhat.cve:obj:20223857005",
       "Version": "637",
-      "Name": "java-11-openjdk-static-libs-slowdebug"
+      "Name": "java-17-openjdk-javadoc"
     },
     {
       "ID": "oval:com.redhat.cve:obj:20223857006",
       "Version": "637",
-      "Name": "java-1.8.0-openjdk"
+      "Name": "java-11-openjdk-fastdebug"
     },
     {
       "ID": "oval:com.redhat.cve:obj:20223857007",
       "Version": "637",
-      "Name": "java-11-openjdk-devel-slowdebug"
+      "Name": "libpng-devel"
     },
     {
       "ID": "oval:com.redhat.cve:obj:20223857008",
       "Version": "637",
-      "Name": "java-11-openjdk-src-slowdebug"
+      "Name": "java-1.8.0-openjdk-headless-fastdebug"
     },
     {
       "ID": "oval:com.redhat.cve:obj:20223857009",
       "Version": "637",
-      "Name": "java-17-openjdk-demo-slowdebug"
+      "Name": "java-17-openjdk-demo"
     },
     {
       "ID": "oval:com.redhat.cve:obj:20223857010",
       "Version": "637",
-      "Name": "java-11-openjdk-headless-slowdebug"
+      "Name": "java-11-openjdk-static-libs-fastdebug"
     },
     {
       "ID": "oval:com.redhat.cve:obj:20223857011",
       "Version": "637",
-      "Name": "java-1.8.0-openjdk-devel-fastdebug"
+      "Name": "java-11-openjdk-jmods"
     },
     {
       "ID": "oval:com.redhat.cve:obj:20223857012",
       "Version": "637",
-      "Name": "java-1.8.0-openjdk-headless-slowdebug"
+      "Name": "java-11-openjdk-jmods-fastdebug"
     },
     {
       "ID": "oval:com.redhat.cve:obj:20223857013",
       "Version": "637",
-      "Name": "java-17-openjdk-slowdebug"
+      "Name": "java-1.8.0-openjdk-javadoc-zip"
     },
     {
       "ID": "oval:com.redhat.cve:obj:20223857014",
       "Version": "637",
-      "Name": "libpng"
+      "Name": "java-17-openjdk-fastdebug"
     },
     {
       "ID": "oval:com.redhat.cve:obj:20223857015",
       "Version": "637",
-      "Name": "java-11-openjdk-demo"
+      "Name": "java-1.8.0-openjdk-src-fastdebug"
     },
     {
       "ID": "oval:com.redhat.cve:obj:20223857016",
@@ -6028,252 +6018,252 @@
     {
       "ID": "oval:com.redhat.cve:obj:20223857017",
       "Version": "637",
-      "Name": "java-11-openjdk-static-libs"
+      "Name": "java-17-openjdk-demo-fastdebug"
     },
     {
       "ID": "oval:com.redhat.cve:obj:20223857018",
       "Version": "637",
-      "Name": "java-1.8.0-openjdk-demo-fastdebug"
+      "Name": "java-11-openjdk-javadoc-zip"
     },
     {
       "ID": "oval:com.redhat.cve:obj:20223857019",
       "Version": "637",
-      "Name": "java-17-openjdk-jmods"
+      "Name": "java-1.8.0-openjdk-fastdebug"
     },
     {
       "ID": "oval:com.redhat.cve:obj:20223857020",
       "Version": "637",
-      "Name": "java-1.8.0-openjdk-devel"
+      "Name": "java-1.8.0-openjdk-demo"
     },
     {
       "ID": "oval:com.redhat.cve:obj:20223857021",
       "Version": "637",
-      "Name": "java-1.8.0-openjdk-javadoc"
+      "Name": "java-1.8.0-openjdk-src-slowdebug"
     },
     {
       "ID": "oval:com.redhat.cve:obj:20223857022",
       "Version": "637",
-      "Name": "java-17-openjdk-demo"
+      "Name": "java-11-openjdk-static-libs"
     },
     {
       "ID": "oval:com.redhat.cve:obj:20223857023",
       "Version": "637",
-      "Name": "java-17-openjdk-javadoc"
+      "Name": "java-1.8.0-openjdk-demo-slowdebug"
     },
     {
       "ID": "oval:com.redhat.cve:obj:20223857024",
       "Version": "637",
-      "Name": "java-17-openjdk-static-libs-slowdebug"
+      "Name": "java-1.8.0-openjdk-devel"
     },
     {
       "ID": "oval:com.redhat.cve:obj:20223857025",
       "Version": "637",
-      "Name": "java-11-openjdk-headless"
+      "Name": "java-11-openjdk-demo-fastdebug"
     },
     {
       "ID": "oval:com.redhat.cve:obj:20223857026",
       "Version": "637",
-      "Name": "java-17-openjdk-headless-fastdebug"
+      "Name": "java-11-openjdk-src"
     },
     {
       "ID": "oval:com.redhat.cve:obj:20223857027",
       "Version": "637",
-      "Name": "java-1.8.0-openjdk-slowdebug"
+      "Name": "java-17-openjdk"
     },
     {
       "ID": "oval:com.redhat.cve:obj:20223857028",
       "Version": "637",
-      "Name": "java-1.8.0-openjdk-src-fastdebug"
+      "Name": "java-1.8.0-openjdk-slowdebug"
     },
     {
       "ID": "oval:com.redhat.cve:obj:20223857029",
       "Version": "637",
-      "Name": "java-11-openjdk"
+      "Name": "libpng15"
     },
     {
       "ID": "oval:com.redhat.cve:obj:20223857030",
       "Version": "637",
-      "Name": "java-17-openjdk-devel-slowdebug"
+      "Name": "java-17-openjdk-src-fastdebug"
     },
     {
       "ID": "oval:com.redhat.cve:obj:20223857031",
       "Version": "637",
-      "Name": "java-17-openjdk"
+      "Name": "java-17-openjdk-devel"
     },
     {
       "ID": "oval:com.redhat.cve:obj:20223857032",
       "Version": "637",
-      "Name": "java-11-openjdk-fastdebug"
+      "Name": "libpng"
     },
     {
       "ID": "oval:com.redhat.cve:obj:20223857033",
       "Version": "637",
-      "Name": "java-11-openjdk-javadoc"
+      "Name": "java-11-openjdk-demo"
     },
     {
       "ID": "oval:com.redhat.cve:obj:20223857034",
       "Version": "637",
-      "Name": "java-17-openjdk-demo-fastdebug"
+      "Name": "java-17-openjdk-src-slowdebug"
     },
     {
       "ID": "oval:com.redhat.cve:obj:20223857035",
       "Version": "637",
-      "Name": "java-11-openjdk-devel"
+      "Name": "java-17-openjdk-src"
     },
     {
       "ID": "oval:com.redhat.cve:obj:20223857036",
       "Version": "637",
-      "Name": "java-17-openjdk-headless-slowdebug"
+      "Name": "java-1.8.0-openjdk-devel-slowdebug"
     },
     {
       "ID": "oval:com.redhat.cve:obj:20223857037",
       "Version": "637",
-      "Name": "java-17-openjdk-javadoc-zip"
+      "Name": "java-17-openjdk-devel-fastdebug"
     },
     {
       "ID": "oval:com.redhat.cve:obj:20223857038",
       "Version": "637",
-      "Name": "java-17-openjdk-headless"
+      "Name": "java-17-openjdk-demo-slowdebug"
     },
     {
       "ID": "oval:com.redhat.cve:obj:20223857039",
       "Version": "637",
-      "Name": "java-1.8.0-openjdk-devel-slowdebug"
+      "Name": "java-11-openjdk-src-fastdebug"
     },
     {
       "ID": "oval:com.redhat.cve:obj:20223857040",
       "Version": "637",
-      "Name": "java-17-openjdk-static-libs-fastdebug"
+      "Name": "java-17-openjdk-javadoc-zip"
     },
     {
       "ID": "oval:com.redhat.cve:obj:20223857041",
       "Version": "637",
-      "Name": "java-11-openjdk-jmods-slowdebug"
+      "Name": "java-17-openjdk-jmods-fastdebug"
     },
     {
       "ID": "oval:com.redhat.cve:obj:20223857042",
       "Version": "637",
-      "Name": "java-17-openjdk-fastdebug"
+      "Name": "java-11-openjdk-devel-fastdebug"
     },
     {
       "ID": "oval:com.redhat.cve:obj:20223857043",
       "Version": "637",
-      "Name": "java-1.8.0-openjdk-headless-fastdebug"
+      "Name": "java-17-openjdk-headless-slowdebug"
     },
     {
       "ID": "oval:com.redhat.cve:obj:20223857044",
       "Version": "637",
-      "Name": "java-17-openjdk-jmods-slowdebug"
+      "Name": "java-17-openjdk-static-libs-slowdebug"
     },
     {
       "ID": "oval:com.redhat.cve:obj:20223857045",
       "Version": "637",
-      "Name": "java-1.8.0-openjdk-src-slowdebug"
+      "Name": "java-1.8.0-openjdk-demo-fastdebug"
     },
     {
       "ID": "oval:com.redhat.cve:obj:20223857046",
       "Version": "637",
-      "Name": "java-1.8.0-openjdk-headless"
+      "Name": "java-11-openjdk-jmods-slowdebug"
     },
     {
       "ID": "oval:com.redhat.cve:obj:20223857047",
       "Version": "637",
-      "Name": "java-17-openjdk-jmods-fastdebug"
+      "Name": "java-1.8.0-openjdk"
     },
     {
       "ID": "oval:com.redhat.cve:obj:20223857048",
       "Version": "637",
-      "Name": "java-1.8.0-openjdk-demo"
+      "Name": "java-11-openjdk"
     },
     {
       "ID": "oval:com.redhat.cve:obj:20223857049",
       "Version": "637",
-      "Name": "java-11-openjdk-jmods"
+      "Name": "java-17-openjdk-jmods"
     },
     {
       "ID": "oval:com.redhat.cve:obj:20223857050",
       "Version": "637",
-      "Name": "java-11-openjdk-slowdebug"
+      "Name": "java-17-openjdk-slowdebug"
     },
     {
       "ID": "oval:com.redhat.cve:obj:20223857051",
       "Version": "637",
-      "Name": "java-11-openjdk-static-libs-fastdebug"
+      "Name": "java-11-openjdk-headless-fastdebug"
     },
     {
       "ID": "oval:com.redhat.cve:obj:20223857052",
       "Version": "637",
-      "Name": "java-17-openjdk-src-fastdebug"
+      "Name": "java-1.8.0-openjdk-javadoc"
     },
     {
       "ID": "oval:com.redhat.cve:obj:20223857053",
       "Version": "637",
-      "Name": "java-11-openjdk-src"
+      "Name": "java-17-openjdk-jmods-slowdebug"
     },
     {
       "ID": "oval:com.redhat.cve:obj:20223857054",
       "Version": "637",
-      "Name": "java-17-openjdk-devel-fastdebug"
+      "Name": "java-1.8.0-openjdk-headless-slowdebug"
     },
     {
       "ID": "oval:com.redhat.cve:obj:20223857055",
       "Version": "637",
-      "Name": "java-1.8.0-openjdk-src"
+      "Name": "java-11-openjdk-slowdebug"
     },
     {
       "ID": "oval:com.redhat.cve:obj:20223857056",
       "Version": "637",
-      "Name": "java-11-openjdk-devel-fastdebug"
+      "Name": "java-11-openjdk-static-libs-slowdebug"
     },
     {
       "ID": "oval:com.redhat.cve:obj:20223857057",
       "Version": "637",
-      "Name": "libpng-devel"
+      "Name": "java-11-openjdk-headless-slowdebug"
     },
     {
       "ID": "oval:com.redhat.cve:obj:20223857058",
       "Version": "637",
-      "Name": "java-11-openjdk-jmods-fastdebug"
+      "Name": "java-1.8.0-openjdk-src"
     },
     {
       "ID": "oval:com.redhat.cve:obj:20223857059",
       "Version": "637",
-      "Name": "java-11-openjdk-headless-fastdebug"
+      "Name": "java-11-openjdk-src-slowdebug"
     },
     {
       "ID": "oval:com.redhat.cve:obj:20223857060",
       "Version": "637",
-      "Name": "java-11-openjdk-demo-fastdebug"
+      "Name": "java-11-openjdk-devel"
     },
     {
       "ID": "oval:com.redhat.cve:obj:20223857061",
       "Version": "637",
-      "Name": "java-17-openjdk-src"
+      "Name": "java-11-openjdk-demo-slowdebug"
     },
     {
       "ID": "oval:com.redhat.cve:obj:20223857062",
       "Version": "637",
-      "Name": "java-11-openjdk-demo-slowdebug"
+      "Name": "java-1.8.0-openjdk-headless"
     },
     {
       "ID": "oval:com.redhat.cve:obj:20223857063",
       "Version": "637",
-      "Name": "java-11-openjdk-src-fastdebug"
+      "Name": "java-11-openjdk-devel-slowdebug"
     },
     {
       "ID": "oval:com.redhat.cve:obj:20223857064",
       "Version": "637",
-      "Name": "java-1.8.0-openjdk-fastdebug"
+      "Name": "java-17-openjdk-headless"
     },
     {
       "ID": "oval:com.redhat.cve:obj:20223857065",
       "Version": "637",
-      "Name": "libpng15"
+      "Name": "java-11-openjdk-headless"
     },
     {
       "ID": "oval:com.redhat.cve:obj:20223857066",
       "Version": "637",
-      "Name": "java-1.8.0-openjdk-javadoc-zip"
+      "Name": "java-11-openjdk-javadoc"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202239955001",
@@ -6283,12 +6273,12 @@
     {
       "ID": "oval:com.redhat.cve:obj:202240896001",
       "Version": "637",
-      "Name": "python3.11-pip"
+      "Name": "python3.11-pip-wheel"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202240896002",
       "Version": "637",
-      "Name": "python3.11-pip-wheel"
+      "Name": "python3.11-pip"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202241409001",
@@ -6321,24 +6311,24 @@
       "Name": "pcre2-tools"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202241715018",
+      "ID": "oval:com.redhat.cve:obj:202241715012",
       "Version": "637",
       "Name": "oci-seccomp-bpf-hook"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202241854001",
       "Version": "637",
-      "Name": "pki-jackson-jaxrs-json-provider"
+      "Name": "jackson-jaxrs-providers"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202241854004",
       "Version": "637",
-      "Name": "pki-jackson-jaxrs-providers"
+      "Name": "pki-jackson-jaxrs-json-provider"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202241854006",
+      "ID": "oval:com.redhat.cve:obj:202241854005",
       "Version": "637",
-      "Name": "jackson-jaxrs-providers"
+      "Name": "pki-jackson-jaxrs-providers"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202241946001",
@@ -7293,17 +7283,17 @@
     {
       "ID": "oval:com.redhat.cve:obj:202411053001",
       "Version": "637",
-      "Name": "libcurl-devel"
+      "Name": "curl-minimal"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202411053002",
       "Version": "637",
-      "Name": "curl-minimal"
+      "Name": "libcurl-minimal"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202411053003",
       "Version": "637",
-      "Name": "libcurl-minimal"
+      "Name": "libcurl-devel"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202411053004",
@@ -7321,54 +7311,59 @@
       "Name": "cloud-init"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202411831002",
-      "Version": "637",
-      "Name": "dotnet7.0"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202411831005",
+      "ID": "oval:com.redhat.cve:obj:202411831001",
       "Version": "637",
       "Name": "dotnet-runtime-7.0"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202411831007",
-      "Version": "637",
-      "Name": "dotnet-hostfxr-7.0"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202411831009",
+      "ID": "oval:com.redhat.cve:obj:202411831002",
       "Version": "637",
       "Name": "aspnetcore-runtime-7.0"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202411831014",
-      "Version": "637",
-      "Name": "aspnetcore-targeting-pack-7.0"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202411831016",
+      "ID": "oval:com.redhat.cve:obj:202411831006",
       "Version": "637",
       "Name": "dotnet-sdk-7.0"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202411831018",
-      "Version": "637",
-      "Name": "dotnet-sdk-7.0-source-built-artifacts"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202411831019",
-      "Version": "637",
-      "Name": "dotnet-targeting-pack-7.0"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202411831020",
+      "ID": "oval:com.redhat.cve:obj:202411831007",
       "Version": "637",
       "Name": "dotnet-apphost-pack-7.0"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202411831022",
+      "ID": "oval:com.redhat.cve:obj:202411831009",
+      "Version": "637",
+      "Name": "dotnet-hostfxr-7.0"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202411831011",
+      "Version": "637",
+      "Name": "dotnet-targeting-pack-7.0"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202411831014",
       "Version": "637",
       "Name": "dotnet-templates-7.0"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202411831015",
+      "Version": "637",
+      "Name": "aspnetcore-targeting-pack-7.0"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202411831017",
+      "Version": "637",
+      "Name": "dotnet7.0"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202411831022",
+      "Version": "637",
+      "Name": "dotnet-sdk-7.0-source-built-artifacts"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202412224001",
+      "Version": "637",
+      "Name": "rust-toolset"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202412224002",
@@ -7378,117 +7373,112 @@
     {
       "ID": "oval:com.redhat.cve:obj:202412224003",
       "Version": "637",
+      "Name": "rust-doc"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202412224004",
+      "Version": "637",
       "Name": "rust-std-static"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202412224005",
       "Version": "637",
-      "Name": "coreos-installer"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202412224006",
-      "Version": "637",
-      "Name": "rust-src"
+      "Name": "coreos-installer-bootinfra"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202412224007",
       "Version": "637",
-      "Name": "rust-analysis"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202412224008",
-      "Version": "637",
-      "Name": "rust-std-static-wasm32-wasip1"
+      "Name": "rust-src"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202412224009",
       "Version": "637",
-      "Name": "afterburn-dracut"
+      "Name": "rust-lldb"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202412224010",
       "Version": "637",
-      "Name": "cargo"
+      "Name": "coreos-installer"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202412224011",
       "Version": "637",
-      "Name": "rust-toolset"
+      "Name": "rust-debugger-common"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202412224012",
       "Version": "637",
-      "Name": "coreos-installer-dracut"
+      "Name": "librsvg2"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202412224013",
       "Version": "637",
-      "Name": "rust-std-static-wasm32-unknown-unknown"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202412224015",
-      "Version": "637",
-      "Name": "afterburn"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202412224016",
-      "Version": "637",
-      "Name": "rust"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202412224017",
-      "Version": "637",
-      "Name": "rust-doc"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202412224018",
-      "Version": "637",
       "Name": "librsvg2-tools"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202412224020",
-      "Version": "637",
-      "Name": "librsvg2"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202412224021",
+      "ID": "oval:com.redhat.cve:obj:202412224014",
       "Version": "637",
       "Name": "librsvg2-devel"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202412224022",
-      "Version": "637",
-      "Name": "coreos-installer-bootinfra"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202412224023",
-      "Version": "637",
-      "Name": "rust-lldb"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202412224025",
+      "ID": "oval:com.redhat.cve:obj:202412224015",
       "Version": "637",
       "Name": "rustfmt"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202412224027",
+      "ID": "oval:com.redhat.cve:obj:202412224018",
+      "Version": "637",
+      "Name": "cargo"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202412224019",
       "Version": "637",
       "Name": "rust-analyzer"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202412224028",
+      "ID": "oval:com.redhat.cve:obj:202412224020",
       "Version": "637",
-      "Name": "clippy"
+      "Name": "rust-std-static-wasm32-unknown-unknown"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202412224029",
+      "ID": "oval:com.redhat.cve:obj:202412224021",
+      "Version": "637",
+      "Name": "afterburn-dracut"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202412224022",
+      "Version": "637",
+      "Name": "rust"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202412224024",
+      "Version": "637",
+      "Name": "coreos-installer-dracut"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202412224025",
+      "Version": "637",
+      "Name": "afterburn"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202412224026",
+      "Version": "637",
+      "Name": "rust-std-static-wasm32-wasip1"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202412224027",
       "Version": "637",
       "Name": "rust-std-static-wasm32-wasi"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202412224030",
+      "ID": "oval:com.redhat.cve:obj:202412224028",
       "Version": "637",
-      "Name": "rust-debugger-common"
+      "Name": "rust-analysis"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202412224029",
+      "Version": "637",
+      "Name": "clippy"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202412801001",
@@ -7611,17 +7601,17 @@
       "Name": "elfutils-debuginfod-client-devel"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202428180001",
-      "Version": "637",
-      "Name": "libjose"
-    },
-    {
       "ID": "oval:com.redhat.cve:obj:202428180003",
       "Version": "637",
       "Name": "libjose-devel"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202428180004",
+      "ID": "oval:com.redhat.cve:obj:202428180005",
+      "Version": "637",
+      "Name": "libjose"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202428180006",
       "Version": "637",
       "Name": "jose"
     },
@@ -7688,17 +7678,17 @@
     {
       "ID": "oval:com.redhat.cve:obj:202441996002",
       "Version": "637",
-      "Name": "openssl-libs"
+      "Name": "openssl"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202441996004",
       "Version": "637",
-      "Name": "openssl"
+      "Name": "openssl-devel"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202441996005",
       "Version": "637",
-      "Name": "openssl-devel"
+      "Name": "openssl-libs"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202442460001",
@@ -7791,22 +7781,22 @@
       "Name": "webkit2gtk3-jsc"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202445336015",
+      "ID": "oval:com.redhat.cve:obj:202445336001",
       "Version": "637",
       "Name": "gvisor-tap-vsock"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202445336022",
+      "ID": "oval:com.redhat.cve:obj:202445336012",
       "Version": "637",
       "Name": "gvisor-tap-vsock-gvforwarder"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202445341019",
+      "ID": "oval:com.redhat.cve:obj:202445341018",
       "Version": "637",
       "Name": "rhc-devel"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202445341028",
+      "ID": "oval:com.redhat.cve:obj:202445341034",
       "Version": "637",
       "Name": "rhc"
     },
@@ -7816,14 +7806,14 @@
       "Name": "opensc"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202447081001",
-      "Version": "637",
-      "Name": "python3.12-pip-wheel"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202447081004",
+      "ID": "oval:com.redhat.cve:obj:202447081028",
       "Version": "637",
       "Name": "python3.12-pip"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202447081034",
+      "Version": "637",
+      "Name": "python3.12-pip-wheel"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202447554001",
@@ -7978,12 +7968,12 @@
     {
       "ID": "oval:com.redhat.cve:obj:202458384001",
       "Version": "637",
-      "Name": "python3-tornado"
+      "Name": "python-tornado"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202458384002",
       "Version": "637",
-      "Name": "python-tornado"
+      "Name": "python3-tornado"
     },
     {
       "ID": "oval:com.redhat.cve:obj:20246655001",
@@ -8691,99 +8681,99 @@
       "Name": "libvirt-daemon-common"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202513465001",
-      "Version": "637",
-      "Name": "cockpit-storaged"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202513465006",
-      "Version": "637",
-      "Name": "cockpit-podman"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202513465007",
-      "Version": "637",
-      "Name": "cockpit-doc"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202513465009",
-      "Version": "637",
-      "Name": "cockpit-ws-selinux"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202513465010",
-      "Version": "637",
-      "Name": "cockpit-ws"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202513465011",
-      "Version": "637",
-      "Name": "subscription-manager-cockpit"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202513465012",
-      "Version": "637",
-      "Name": "cockpit-pcp"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202513465013",
-      "Version": "637",
-      "Name": "cockpit-files"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202513465014",
-      "Version": "637",
-      "Name": "cockpit-bridge"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202513465015",
+      "ID": "oval:com.redhat.cve:obj:202513465002",
       "Version": "637",
       "Name": "cockpit"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202513465017",
+      "ID": "oval:com.redhat.cve:obj:202513465005",
       "Version": "637",
-      "Name": "rhsm-icons"
+      "Name": "cockpit-ws"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202513465018",
+      "ID": "oval:com.redhat.cve:obj:202513465009",
       "Version": "637",
-      "Name": "cockpit-packagekit"
+      "Name": "cockpit-doc"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202513465021",
+      "ID": "oval:com.redhat.cve:obj:202513465011",
       "Version": "637",
-      "Name": "cockpit-system"
+      "Name": "cockpit-files"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202513465022",
+      "ID": "oval:com.redhat.cve:obj:202513465012",
       "Version": "637",
       "Name": "cockpit-machines"
     },
     {
+      "ID": "oval:com.redhat.cve:obj:202513465013",
+      "Version": "637",
+      "Name": "cockpit-podman"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202513465015",
+      "Version": "637",
+      "Name": "cockpit-bridge"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202513465016",
+      "Version": "637",
+      "Name": "cockpit-pcp"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202513465017",
+      "Version": "637",
+      "Name": "cockpit-ws-selinux"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202513465018",
+      "Version": "637",
+      "Name": "cockpit-system"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202513465019",
+      "Version": "637",
+      "Name": "cockpit-packagekit"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202513465020",
+      "Version": "637",
+      "Name": "subscription-manager-cockpit"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202513465021",
+      "Version": "637",
+      "Name": "rhsm-icons"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202513465022",
+      "Version": "637",
+      "Name": "cockpit-storaged"
+    },
+    {
       "ID": "oval:com.redhat.cve:obj:202514087001",
-      "Version": "637",
-      "Name": "mingw64-glib2-static"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202514087002",
-      "Version": "637",
-      "Name": "mingw64-glib2"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202514087003",
-      "Version": "637",
-      "Name": "mingw-glib2"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202514087004",
       "Version": "637",
       "Name": "mingw32-glib2-static"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202514087005",
+      "ID": "oval:com.redhat.cve:obj:202514087002",
+      "Version": "637",
+      "Name": "mingw64-glib2-static"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202514087003",
       "Version": "637",
       "Name": "mingw32-glib2"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202514087004",
+      "Version": "637",
+      "Name": "mingw64-glib2"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202514087005",
+      "Version": "637",
+      "Name": "mingw-glib2"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202515271001",
@@ -9211,14 +9201,14 @@
       "Name": "libsoup"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:20253360007",
-      "Version": "637",
-      "Name": "bootc"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:20253360014",
+      "ID": "oval:com.redhat.cve:obj:20253360002",
       "Version": "637",
       "Name": "system-reinstall-bootc"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:20253360005",
+      "Version": "637",
+      "Name": "bootc"
     },
     {
       "ID": "oval:com.redhat.cve:obj:20253416011",
@@ -9293,37 +9283,42 @@
     {
       "ID": "oval:com.redhat.cve:obj:202545768001",
       "Version": "637",
-      "Name": "ubi9/ubi-init"
+      "Name": "rhel9-6-els/rhel-minimal"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202545768002",
       "Version": "637",
-      "Name": "rhel9-6-els/rhel-minimal"
+      "Name": "rhel9/squid"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202545768003",
       "Version": "637",
-      "Name": "rhel9/gcc-toolset-14-toolchain"
+      "Name": "rhel9/buildah"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202545768004",
+      "Version": "637",
+      "Name": "ubi9/nginx-120"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202545768005",
       "Version": "637",
-      "Name": "rhel9/python-312"
+      "Name": "ubi9/python-312"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202545768006",
       "Version": "637",
-      "Name": "rhel9/nginx-120"
+      "Name": "ubi9/nginx-124"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202545768007",
       "Version": "637",
-      "Name": "rhel9/postgresql-15"
+      "Name": "ubi9/nginx-122"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202545768008",
       "Version": "637",
-      "Name": "rhel9/nodejs-22"
+      "Name": "rhel9/rsyslog"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202545768009",
@@ -9333,182 +9328,187 @@
     {
       "ID": "oval:com.redhat.cve:obj:202545768010",
       "Version": "637",
-      "Name": "rhel9-4-els/rhel-minimal"
+      "Name": "ubi9/nginx-126"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202545768011",
       "Version": "637",
-      "Name": "ubi9/httpd-24"
+      "Name": "rhel9/net-snmp"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202545768012",
       "Version": "637",
-      "Name": "ubi9/python-39"
+      "Name": "ubi9-init/ubi9-init"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202545768013",
       "Version": "637",
-      "Name": "rhel9/fdo-serviceinfo-api-server"
+      "Name": "rhel9/s2i-core"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202545768014",
       "Version": "637",
-      "Name": "rhel9-4-els/rhel"
+      "Name": "rhel9/nginx-124"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202545768015",
       "Version": "637",
-      "Name": "ubi9/php-82"
+      "Name": "rhel9/mariadb-1011"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202545768016",
       "Version": "637",
-      "Name": "rhel9/toolbox"
+      "Name": "rhel9-2-els/rhel-minimal"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202545768017",
       "Version": "637",
-      "Name": "rhel9/squid"
+      "Name": "rhel9/nodejs-22"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202545768018",
       "Version": "637",
-      "Name": "rhel9/mariadb-1011"
+      "Name": "ubi9/nodejs-22"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202545768019",
       "Version": "637",
-      "Name": "ubi9/perl-532"
+      "Name": "rhel9/perl-532"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202545768020",
       "Version": "637",
-      "Name": "rhel9/fdo-rendezvous-server"
+      "Name": "ubi9/nodejs-20-minimal"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202545768021",
       "Version": "637",
-      "Name": "rhel9/gcc-toolset-13-toolchain"
+      "Name": "rhel9/python-312"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202545768022",
       "Version": "637",
-      "Name": "ubi9/ubi9"
+      "Name": "ubi9/php-82"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202545768023",
       "Version": "637",
-      "Name": "rhel9/rsyslog"
+      "Name": "ubi9/podman"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202545768024",
       "Version": "637",
-      "Name": "ubi9/s2i-core"
+      "Name": "rhel9/gcc-toolset-14-toolchain"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202545768025",
       "Version": "637",
-      "Name": "rhel9/nodejs-22-minimal"
+      "Name": "rhel9/php-82"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202545768026",
       "Version": "637",
-      "Name": "ubi9/nodejs-20"
+      "Name": "ubi9/buildah"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202545768027",
       "Version": "637",
-      "Name": "ubi9/nodejs-20-minimal"
+      "Name": "ubi9/ubi-init"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202545768028",
       "Version": "637",
-      "Name": "rhel9/grafana"
+      "Name": "rhel9/nginx-126"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202545768029",
       "Version": "637",
-      "Name": "rhel9/httpd-24"
+      "Name": "rhel9/skopeo"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202545768030",
       "Version": "637",
-      "Name": "rhel9/net-snmp"
+      "Name": "rhel9-2-els/rhel"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202545768031",
       "Version": "637",
-      "Name": "rhel9/postgresql-13"
+      "Name": "rhel9/redis-6"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202545768032",
       "Version": "637",
-      "Name": "ubi9/ruby-30"
+      "Name": "ubi9/skopeo"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202545768033",
       "Version": "637",
-      "Name": "rhel9/cups"
+      "Name": "rhel9-0-els/rhel"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202545768034",
       "Version": "637",
-      "Name": "ubi9/nginx-122"
+      "Name": "rhel9/gcc-toolset-13-toolchain"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202545768035",
       "Version": "637",
-      "Name": "rhel9/nginx-124"
+      "Name": "rhel9/podman"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202545768036",
       "Version": "637",
-      "Name": "ubi9/python-312"
+      "Name": "rhel9/postgresql-13"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202545768037",
       "Version": "637",
-      "Name": "rhel9/mysql-84"
+      "Name": "rhel9/pcp"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202545768038",
+      "Version": "637",
+      "Name": "ubi9-minimal/ubi9-minimal"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202545768039",
       "Version": "637",
-      "Name": "ubi9/php-80"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202545768040",
-      "Version": "637",
-      "Name": "ubi9/nodejs-22"
+      "Name": "rhel9/varnish-6"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202545768041",
       "Version": "637",
-      "Name": "rhel9/fdo-manufacturing-server"
+      "Name": "ubi9/nodejs-22-minimal"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202545768042",
       "Version": "637",
-      "Name": "rhel9/mariadb-105"
+      "Name": "rhel9/tang"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202545768043",
       "Version": "637",
-      "Name": "ubi9/ubi-minimal"
+      "Name": "rhel9/nginx-122"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202545768044",
       "Version": "637",
-      "Name": "rhel9-2-els/rhel-minimal"
+      "Name": "rhel9/support-tools"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202545768045",
       "Version": "637",
-      "Name": "ubi9/skopeo"
+      "Name": "rhel9-4-els/rhel-minimal"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202545768046",
+      "Version": "637",
+      "Name": "rhel9/cups"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202545768047",
       "Version": "637",
-      "Name": "rhel9/postgresql-16"
+      "Name": "rhel9/fdo-serviceinfo-api-server"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202545768048",
@@ -9518,97 +9518,92 @@
     {
       "ID": "oval:com.redhat.cve:obj:202545768049",
       "Version": "637",
-      "Name": "rhel9/s2i-base"
+      "Name": "rhel9/postgresql-16"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202545768050",
       "Version": "637",
-      "Name": "rhel9/nginx-122"
+      "Name": "ubi9/s2i-core"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202545768051",
       "Version": "637",
-      "Name": "ubi9/toolbox"
+      "Name": "ubi9/ubi-micro"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202545768052",
       "Version": "637",
-      "Name": "rhel9/perl-532"
+      "Name": "ubi9-micro/ubi9-micro"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202545768053",
       "Version": "637",
-      "Name": "ubi9/ubi"
+      "Name": "rhel9/mysql-84"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202545768054",
       "Version": "637",
-      "Name": "rhel9/s2i-core"
+      "Name": "rhel9/nginx-120"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202545768055",
       "Version": "637",
-      "Name": "ubi9/nodejs-22-minimal"
+      "Name": "ubi9/ubi-minimal"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202545768056",
       "Version": "637",
-      "Name": "rhel9/nginx-126"
+      "Name": "ubi9/python-39"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202545768057",
       "Version": "637",
-      "Name": "rhel9/fdo-owner-onboarding-server"
+      "Name": "rhel9/s2i-base"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202545768058",
       "Version": "637",
-      "Name": "ubi9-init/ubi9-init"
+      "Name": "rhel9/mariadb-105"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202545768059",
       "Version": "637",
-      "Name": "ubi9-micro/ubi9-micro"
+      "Name": "ubi9/s2i-base"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202545768060",
       "Version": "637",
-      "Name": "rhel9/buildah"
+      "Name": "rhel9/fdo-manufacturing-server"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202545768061",
       "Version": "637",
-      "Name": "rhel9/tang"
+      "Name": "ubi9/ubi9"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202545768062",
       "Version": "637",
-      "Name": "rhel9/pcp"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202545768063",
-      "Version": "637",
-      "Name": "rhel9-2-els/rhel"
+      "Name": "ubi9/httpd-24"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202545768064",
       "Version": "637",
-      "Name": "rhel9/skopeo"
+      "Name": "ubi9/nodejs-20"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202545768065",
       "Version": "637",
-      "Name": "rhel9/podman"
+      "Name": "ubi9/ruby-30"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202545768066",
       "Version": "637",
-      "Name": "ubi9/podman"
+      "Name": "rhel9/nodejs-20"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202545768067",
       "Version": "637",
-      "Name": "ubi9/ubi-micro"
+      "Name": "ubi9/toolbox"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202545768068",
@@ -9616,79 +9611,74 @@
       "Name": "rhel9/mysql-80"
     },
     {
+      "ID": "oval:com.redhat.cve:obj:202545768069",
+      "Version": "637",
+      "Name": "ubi9/perl-532"
+    },
+    {
       "ID": "oval:com.redhat.cve:obj:202545768070",
       "Version": "637",
-      "Name": "ubi9/nginx-126"
+      "Name": "rhel9/grafana"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202545768071",
       "Version": "637",
-      "Name": "rhel9/support-tools"
+      "Name": "rhel9/nodejs-22-minimal"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202545768072",
       "Version": "637",
-      "Name": "ubi9/nginx-120"
+      "Name": "rhel9/fdo-rendezvous-server"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202545768073",
       "Version": "637",
-      "Name": "ubi9/buildah"
+      "Name": "rhel9/postgresql-15"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202545768074",
       "Version": "637",
-      "Name": "rhel9/python-39"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202545768075",
-      "Version": "637",
-      "Name": "ubi9/nginx-124"
+      "Name": "rhel9/fdo-owner-onboarding-server"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202545768076",
       "Version": "637",
-      "Name": "rhel9/redis-7"
+      "Name": "ubi9/php-80"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202545768077",
       "Version": "637",
-      "Name": "ubi9/s2i-base"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202545768078",
-      "Version": "637",
-      "Name": "rhel9/varnish-6"
+      "Name": "rhel9-4-els/rhel"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202545768079",
       "Version": "637",
-      "Name": "rhel9/php-82"
+      "Name": "rhel9/httpd-24"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202545768080",
       "Version": "637",
-      "Name": "ubi9-minimal/ubi9-minimal"
+      "Name": "rhel9/toolbox"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202545768081",
       "Version": "637",
-      "Name": "rhel9/redis-6"
+      "Name": "ubi9/ubi"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202545768082",
       "Version": "637",
-      "Name": "rhel9-0-els/rhel"
+      "Name": "rhel9/python-39"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202545768083",
       "Version": "637",
-      "Name": "rhel9/php-80"
+      "Name": "rhel9/redis-7"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202545768084",
       "Version": "637",
-      "Name": "rhel9/nodejs-20"
+      "Name": "rhel9/php-80"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202546398001",
@@ -10291,74 +10281,74 @@
       "Name": "expat"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202566418009",
-      "Version": "637",
-      "Name": "rhel9/python-311"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202566418013",
-      "Version": "637",
-      "Name": "rhel9/valkey-8"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202566418018",
-      "Version": "637",
-      "Name": "rhel9/rtla"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202566418026",
-      "Version": "637",
-      "Name": "rhel9/rteval"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202566418029",
-      "Version": "637",
-      "Name": "ubi9/php-83"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202566418031",
-      "Version": "637",
-      "Name": "ubi9/go-toolset"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202566418032",
-      "Version": "637",
-      "Name": "rhel9/go-toolset"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202566418036",
-      "Version": "637",
-      "Name": "ubi9/ubi-stig"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202566418037",
-      "Version": "637",
-      "Name": "rhel9-6-els/rhel"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202566418043",
+      "ID": "oval:com.redhat.cve:obj:202566418002",
       "Version": "637",
       "Name": "rhel9/nodejs-24"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202566418044",
-      "Version": "637",
-      "Name": "ubi9/python-312-minimal"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202566418059",
-      "Version": "637",
-      "Name": "rhel9/realtime-tests"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202566418065",
+      "ID": "oval:com.redhat.cve:obj:202566418004",
       "Version": "637",
       "Name": "ubi9/python-311"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202566418074",
+      "ID": "oval:com.redhat.cve:obj:202566418005",
       "Version": "637",
-      "Name": "rhel9/gcc-toolset-15-toolchain"
+      "Name": "ubi9/go-toolset"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202566418009",
+      "Version": "637",
+      "Name": "rhel9/rtla"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202566418018",
+      "Version": "637",
+      "Name": "ubi9/php-83"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202566418032",
+      "Version": "637",
+      "Name": "ubi9/ubi-stig"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202566418036",
+      "Version": "637",
+      "Name": "rhel9/python-311"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202566418049",
+      "Version": "637",
+      "Name": "rhel9-6-els/rhel"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202566418050",
+      "Version": "637",
+      "Name": "rhel9/php-83"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202566418055",
+      "Version": "637",
+      "Name": "rhel9/python-312-minimal"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202566418057",
+      "Version": "637",
+      "Name": "rhel9/realtime-tests"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202566418066",
+      "Version": "637",
+      "Name": "rhel9/rteval"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202566418070",
+      "Version": "637",
+      "Name": "ubi9/python-312-minimal"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202566418079",
+      "Version": "637",
+      "Name": "rhel9/valkey-8"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202566418080",
@@ -10366,69 +10356,69 @@
       "Name": "ubi9/nodejs-24"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202566418086",
+      "ID": "oval:com.redhat.cve:obj:202566418085",
       "Version": "637",
-      "Name": "rhel9/php-83"
+      "Name": "rhel9/go-toolset"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202566418094",
+      "ID": "oval:com.redhat.cve:obj:202566418092",
       "Version": "637",
-      "Name": "rhel9/python-312-minimal"
+      "Name": "rhel9/gcc-toolset-15-toolchain"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202567030005",
-      "Version": "637",
-      "Name": "maven-artifact-transfer"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202567030010",
-      "Version": "637",
-      "Name": "sisu-maven-plugin"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202567030011",
-      "Version": "637",
-      "Name": "maven-plugin-annotations"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202567030012",
-      "Version": "637",
-      "Name": "maven-plugin-tools-api"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202567030013",
-      "Version": "637",
-      "Name": "sisu-javadoc"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202567030014",
-      "Version": "637",
-      "Name": "maven-wagon-javadoc"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202567030015",
-      "Version": "637",
-      "Name": "maven-plugin-tools-annotations"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202567030019",
-      "Version": "637",
-      "Name": "maven-plugin-tools-java"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202567030023",
-      "Version": "637",
-      "Name": "maven-plugin-testing-harness"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202567030024",
+      "ID": "oval:com.redhat.cve:obj:202567030003",
       "Version": "637",
       "Name": "maven-plugin-tools-generators"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202567030025",
+      "ID": "oval:com.redhat.cve:obj:202567030008",
+      "Version": "637",
+      "Name": "maven-plugin-tools-annotations"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202567030009",
+      "Version": "637",
+      "Name": "maven-plugin-tools-java"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202567030016",
       "Version": "637",
       "Name": "maven-plugin-plugin"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202567030017",
+      "Version": "637",
+      "Name": "maven-plugin-annotations"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202567030018",
+      "Version": "637",
+      "Name": "maven-plugin-testing-harness"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202567030019",
+      "Version": "637",
+      "Name": "sisu-javadoc"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202567030021",
+      "Version": "637",
+      "Name": "maven-plugin-tools-api"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202567030022",
+      "Version": "637",
+      "Name": "sisu-maven-plugin"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202567030025",
+      "Version": "637",
+      "Name": "maven-artifact-transfer"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202567030026",
+      "Version": "637",
+      "Name": "maven-wagon-javadoc"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202568470001",
@@ -10536,6 +10526,11 @@
       "Name": "python3-pytest"
     },
     {
+      "ID": "oval:com.redhat.cve:obj:202571463001",
+      "Version": "637",
+      "Name": "python3-scapy"
+    },
+    {
       "ID": "oval:com.redhat.cve:obj:20258283001",
       "Version": "637",
       "Name": "netavark"
@@ -10546,7 +10541,7 @@
       "Name": "sharutils"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:20258869004",
+      "ID": "oval:com.redhat.cve:obj:20258869008",
       "Version": "637",
       "Name": "rhel9/flatpak-sdk"
     },
@@ -10603,17 +10598,17 @@
     {
       "ID": "oval:com.redhat.cve:obj:2026100229001",
       "Version": "637",
-      "Name": "gstreamer1-plugins-bad-free"
+      "Name": "gstreamer1-plugins-bad-free-devel"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100229002",
       "Version": "637",
-      "Name": "gstreamer1-plugins-bad-free-devel"
+      "Name": "gstreamer1-plugins-bad-free-libs"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100229003",
       "Version": "637",
-      "Name": "gstreamer1-plugins-bad-free-libs"
+      "Name": "gstreamer1-plugins-bad-free"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202610028001",
@@ -10623,347 +10618,347 @@
     {
       "ID": "oval:com.redhat.cve:obj:2026100290001",
       "Version": "637",
-      "Name": "glibc-langpack-sgs"
+      "Name": "glibc-langpack-gv"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290002",
       "Version": "637",
-      "Name": "glibc-langpack-hu"
+      "Name": "glibc-langpack-ga"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290003",
       "Version": "637",
-      "Name": "glibc-langpack-yi"
+      "Name": "glibc-gconv-extra"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290004",
       "Version": "637",
-      "Name": "glibc-langpack-hr"
+      "Name": "glibc-langpack-aa"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290005",
       "Version": "637",
-      "Name": "glibc-langpack-ja"
+      "Name": "glibc-langpack-ps"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290006",
       "Version": "637",
-      "Name": "glibc-langpack-yuw"
+      "Name": "glibc-langpack-tl"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290007",
       "Version": "637",
-      "Name": "glibc-langpack-os"
+      "Name": "glibc-langpack-sid"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290008",
       "Version": "637",
-      "Name": "glibc-langpack-tpi"
+      "Name": "glibc-langpack-lo"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290009",
       "Version": "637",
-      "Name": "glibc-langpack-fr"
+      "Name": "glibc-langpack-ber"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290010",
       "Version": "637",
-      "Name": "glibc-langpack-sd"
+      "Name": "glibc-langpack-zh"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290011",
       "Version": "637",
-      "Name": "glibc-langpack-hy"
+      "Name": "glibc-langpack-mk"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290012",
       "Version": "637",
-      "Name": "glibc-all-langpacks"
+      "Name": "glibc-langpack-eo"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290013",
       "Version": "637",
-      "Name": "glibc-langpack-yue"
+      "Name": "glibc-langpack-unm"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290014",
       "Version": "637",
-      "Name": "glibc-langpack-de"
+      "Name": "glibc-langpack-ms"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290015",
       "Version": "637",
-      "Name": "glibc-langpack-be"
+      "Name": "glibc-langpack-hi"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290016",
       "Version": "637",
-      "Name": "glibc-langpack-ms"
+      "Name": "glibc-langpack-ur"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290017",
       "Version": "637",
-      "Name": "glibc-langpack-ve"
+      "Name": "glibc-langpack-ht"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290018",
       "Version": "637",
-      "Name": "glibc-langpack-bhb"
+      "Name": "glibc-langpack-my"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290019",
       "Version": "637",
-      "Name": "glibc-langpack-cy"
+      "Name": "glibc-langpack-mt"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290020",
       "Version": "637",
-      "Name": "glibc-langpack-tn"
+      "Name": "glibc-langpack-kok"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290021",
       "Version": "637",
-      "Name": "glibc-langpack-gv"
+      "Name": "glibc-langpack-ti"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290022",
       "Version": "637",
-      "Name": "glibc-langpack-nds"
+      "Name": "glibc-langpack-kw"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290023",
       "Version": "637",
-      "Name": "glibc-langpack-et"
+      "Name": "glibc-langpack-csb"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290024",
       "Version": "637",
-      "Name": "glibc-langpack-sm"
+      "Name": "glibc-langpack-sc"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290025",
       "Version": "637",
-      "Name": "glibc-langpack-oc"
+      "Name": "glibc-langpack-nn"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290026",
       "Version": "637",
-      "Name": "glibc-langpack-lt"
+      "Name": "glibc-langpack-ss"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290027",
       "Version": "637",
-      "Name": "glibc-langpack-am"
+      "Name": "glibc-langpack-wa"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290028",
       "Version": "637",
-      "Name": "glibc-langpack-cmn"
+      "Name": "glibc-langpack-nan"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290029",
       "Version": "637",
-      "Name": "glibc-langpack-zh"
+      "Name": "glibc-langpack-li"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290030",
       "Version": "637",
-      "Name": "glibc-langpack-sah"
+      "Name": "glibc-langpack-fur"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290031",
       "Version": "637",
-      "Name": "glibc-langpack-fy"
+      "Name": "glibc-langpack-en"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290032",
       "Version": "637",
-      "Name": "glibc-common"
+      "Name": "glibc-langpack-hne"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290033",
       "Version": "637",
-      "Name": "glibc-langpack-si"
+      "Name": "glibc-langpack-tt"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290034",
       "Version": "637",
-      "Name": "glibc-langpack-tk"
+      "Name": "glibc-langpack-sah"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290035",
       "Version": "637",
-      "Name": "glibc-langpack-mjw"
+      "Name": "glibc-langpack-km"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290036",
       "Version": "637",
-      "Name": "glibc-langpack-tt"
+      "Name": "glibc-langpack-shn"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290037",
       "Version": "637",
-      "Name": "glibc-langpack-so"
+      "Name": "glibc-langpack-fo"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290038",
       "Version": "637",
-      "Name": "glibc-langpack-yo"
+      "Name": "glibc-langpack-sq"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290039",
       "Version": "637",
-      "Name": "glibc-langpack-hne"
+      "Name": "glibc-langpack-dsb"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290040",
       "Version": "637",
-      "Name": "glibc-langpack-xh"
+      "Name": "glibc-langpack-nhn"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290041",
       "Version": "637",
-      "Name": "libnsl"
+      "Name": "glibc-langpack-te"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290042",
       "Version": "637",
-      "Name": "glibc-langpack-tr"
+      "Name": "glibc-langpack-yuw"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290043",
       "Version": "637",
-      "Name": "glibc-langpack-as"
+      "Name": "glibc-langpack-sat"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290044",
       "Version": "637",
-      "Name": "glibc-langpack-ln"
+      "Name": "glibc-langpack-raj"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290045",
       "Version": "637",
-      "Name": "glibc-langpack-om"
+      "Name": "glibc-langpack-byn"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290046",
       "Version": "637",
-      "Name": "glibc-langpack-bem"
+      "Name": "glibc-langpack-ckb"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290047",
       "Version": "637",
-      "Name": "glibc-headers"
+      "Name": "glibc-langpack-sk"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290048",
       "Version": "637",
-      "Name": "glibc-langpack-uz"
+      "Name": "glibc-langpack-br"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290049",
       "Version": "637",
-      "Name": "glibc-langpack-fo"
+      "Name": "glibc-langpack-sv"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290050",
       "Version": "637",
-      "Name": "glibc-langpack-ro"
+      "Name": "glibc-langpack-dz"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290051",
       "Version": "637",
-      "Name": "glibc-langpack-mg"
+      "Name": "glibc-langpack-sr"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290052",
       "Version": "637",
-      "Name": "glibc-static"
+      "Name": "glibc-langpack-gd"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290053",
       "Version": "637",
-      "Name": "glibc-langpack-ss"
+      "Name": "glibc-langpack-ca"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290054",
       "Version": "637",
-      "Name": "glibc"
+      "Name": "glibc-langpack-ru"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290055",
       "Version": "637",
-      "Name": "glibc-langpack-kn"
+      "Name": "glibc-langpack-tn"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290056",
       "Version": "637",
-      "Name": "glibc-langpack-quz"
+      "Name": "nss_db"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290057",
       "Version": "637",
-      "Name": "glibc-langpack-byn"
+      "Name": "glibc-langpack-ts"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290058",
       "Version": "637",
-      "Name": "glibc-langpack-gu"
+      "Name": "glibc-langpack-ro"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290059",
       "Version": "637",
-      "Name": "glibc-langpack-nl"
+      "Name": "glibc-langpack-uz"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290060",
       "Version": "637",
-      "Name": "glibc-langpack-mr"
+      "Name": "glibc-langpack-shs"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290061",
       "Version": "637",
-      "Name": "glibc-langpack-bs"
+      "Name": "glibc-langpack-vi"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290062",
       "Version": "637",
-      "Name": "glibc-langpack-my"
+      "Name": "glibc-langpack-oc"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290063",
       "Version": "637",
-      "Name": "glibc-langpack-ka"
+      "Name": "glibc-langpack-mr"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290064",
       "Version": "637",
-      "Name": "glibc-langpack-kw"
+      "Name": "glibc-langpack-de"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290065",
       "Version": "637",
-      "Name": "glibc-langpack-ga"
+      "Name": "glibc-langpack-pa"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290066",
       "Version": "637",
-      "Name": "glibc-langpack-doi"
+      "Name": "nss_hesiod"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290067",
       "Version": "637",
-      "Name": "glibc-langpack-ko"
+      "Name": "glibc-langpack-pt"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290068",
       "Version": "637",
-      "Name": "glibc-langpack-en"
+      "Name": "glibc-langpack-mnw"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290069",
       "Version": "637",
-      "Name": "glibc-langpack-hsb"
+      "Name": "glibc-langpack-ja"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290070",
@@ -10973,397 +10968,397 @@
     {
       "ID": "oval:com.redhat.cve:obj:2026100290071",
       "Version": "637",
-      "Name": "glibc-langpack-mt"
+      "Name": "glibc-langpack-is"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290072",
       "Version": "637",
-      "Name": "nscd"
+      "Name": "glibc-langpack-kn"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290073",
       "Version": "637",
-      "Name": "glibc-langpack-ks"
+      "Name": "glibc-langpack-ug"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290074",
       "Version": "637",
-      "Name": "glibc-langpack-nso"
+      "Name": "glibc-langpack-mjw"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290075",
       "Version": "637",
-      "Name": "glibc-langpack-rw"
+      "Name": "glibc-langpack-st"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290076",
       "Version": "637",
-      "Name": "glibc-langpack-eo"
+      "Name": "glibc-langpack-nb"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290077",
       "Version": "637",
-      "Name": "glibc-langpack-th"
+      "Name": "glibc-langpack-ta"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290078",
       "Version": "637",
-      "Name": "glibc-langpack-pa"
+      "Name": "glibc-langpack-bn"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290079",
       "Version": "637",
-      "Name": "glibc-langpack-ca"
+      "Name": "glibc-langpack-pl"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290080",
       "Version": "637",
-      "Name": "glibc-langpack-ne"
+      "Name": "glibc-langpack-anp"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290081",
       "Version": "637",
-      "Name": "glibc-langpack-ru"
+      "Name": "glibc-langpack-yi"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290082",
       "Version": "637",
-      "Name": "glibc-langpack-ber"
+      "Name": "glibc-langpack-yue"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290083",
       "Version": "637",
-      "Name": "glibc-langpack-fa"
+      "Name": "glibc-langpack-sa"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290084",
       "Version": "637",
-      "Name": "glibc-langpack-he"
+      "Name": "glibc-langpack-be"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290085",
       "Version": "637",
-      "Name": "glibc-langpack-el"
+      "Name": "glibc-langpack-nl"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290086",
       "Version": "637",
-      "Name": "glibc-langpack-shn"
+      "Name": "glibc-langpack-eu"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290087",
       "Version": "637",
-      "Name": "glibc-langpack-ik"
+      "Name": "glibc-langpack-nr"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290088",
       "Version": "637",
-      "Name": "glibc-langpack-bho"
+      "Name": "glibc-langpack-tig"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290089",
       "Version": "637",
-      "Name": "glibc-langpack-mag"
+      "Name": "nscd"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290090",
       "Version": "637",
-      "Name": "glibc-langpack-bo"
+      "Name": "glibc-langpack-nds"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290091",
       "Version": "637",
-      "Name": "glibc-langpack-agr"
+      "Name": "glibc-langpack-hak"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290092",
       "Version": "637",
-      "Name": "glibc-langpack-niu"
+      "Name": "glibc-langpack-lt"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290093",
       "Version": "637",
-      "Name": "glibc-langpack-ug"
+      "Name": "glibc-langpack-am"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290094",
       "Version": "637",
-      "Name": "glibc-langpack-kk"
+      "Name": "glibc-langpack-bho"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290095",
       "Version": "637",
-      "Name": "glibc-doc"
+      "Name": "glibc-langpack-hy"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290096",
       "Version": "637",
-      "Name": "glibc-benchtests"
+      "Name": "glibc-langpack-hu"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290097",
       "Version": "637",
-      "Name": "glibc-langpack-pap"
+      "Name": "glibc-langpack-szl"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290098",
       "Version": "637",
-      "Name": "glibc-langpack-aa"
+      "Name": "glibc-langpack-lv"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290099",
       "Version": "637",
-      "Name": "glibc-langpack-hif"
+      "Name": "glibc-langpack-wal"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290100",
       "Version": "637",
-      "Name": "glibc-langpack-miq"
+      "Name": "glibc-langpack-niu"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290101",
       "Version": "637",
-      "Name": "glibc-langpack-mi"
+      "Name": "glibc-langpack-yo"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290102",
       "Version": "637",
-      "Name": "glibc-langpack-wa"
+      "Name": "glibc-langpack-cv"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290103",
       "Version": "637",
-      "Name": "glibc-langpack-the"
+      "Name": "glibc-langpack-nso"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290104",
       "Version": "637",
-      "Name": "glibc-nss-devel"
+      "Name": "glibc-langpack-brx"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290105",
       "Version": "637",
-      "Name": "glibc-langpack-es"
+      "Name": "glibc-langpack-mi"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290106",
       "Version": "637",
-      "Name": "glibc-langpack-kl"
+      "Name": "glibc-langpack-tcy"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290107",
       "Version": "637",
-      "Name": "glibc-langpack-lo"
+      "Name": "glibc-langpack-bem"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290108",
       "Version": "637",
-      "Name": "glibc-langpack-ps"
+      "Name": "glibc-langpack-hif"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290109",
       "Version": "637",
-      "Name": "glibc-langpack-is"
+      "Name": "glibc-langpack-ig"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290110",
       "Version": "637",
-      "Name": "glibc-langpack-cs"
+      "Name": "glibc-langpack-gez"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290111",
       "Version": "637",
-      "Name": "glibc-langpack-fur"
+      "Name": "glibc"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290112",
       "Version": "637",
-      "Name": "glibc-langpack-chr"
+      "Name": "glibc-langpack-tg"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290113",
       "Version": "637",
-      "Name": "glibc-langpack-to"
+      "Name": "glibc-langpack-doi"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290114",
       "Version": "637",
-      "Name": "glibc-langpack-ts"
+      "Name": "glibc-static"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290115",
       "Version": "637",
-      "Name": "glibc-langpack-da"
+      "Name": "glibc-utils"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290116",
       "Version": "637",
-      "Name": "glibc-gconv-extra"
+      "Name": "glibc-langpack-gu"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290117",
       "Version": "637",
-      "Name": "glibc-langpack-iu"
+      "Name": "glibc-langpack-ayc"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290118",
       "Version": "637",
-      "Name": "glibc-langpack-lij"
+      "Name": "glibc-benchtests"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290119",
       "Version": "637",
-      "Name": "glibc-langpack-sv"
+      "Name": "glibc-langpack-rw"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290120",
       "Version": "637",
-      "Name": "glibc-langpack-hak"
+      "Name": "glibc-langpack-kab"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290121",
       "Version": "637",
-      "Name": "glibc-utils"
+      "Name": "glibc-langpack-ko"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290122",
       "Version": "637",
-      "Name": "glibc-langpack-hi"
+      "Name": "glibc-langpack-ha"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290123",
       "Version": "637",
-      "Name": "glibc-devel"
+      "Name": "glibc-langpack-ak"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290124",
       "Version": "637",
-      "Name": "nss_hesiod"
+      "Name": "glibc-langpack-pap"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290125",
       "Version": "637",
-      "Name": "glibc-langpack-zu"
+      "Name": "glibc-langpack-it"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290126",
       "Version": "637",
-      "Name": "glibc-langpack-sat"
+      "Name": "glibc-langpack-bg"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290127",
       "Version": "637",
-      "Name": "glibc-langpack-mni"
+      "Name": "glibc-common"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290128",
       "Version": "637",
-      "Name": "glibc-langpack-br"
+      "Name": "glibc-langpack-ar"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290129",
       "Version": "637",
-      "Name": "glibc-langpack-or"
+      "Name": "glibc-langpack-dv"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290130",
       "Version": "637",
-      "Name": "glibc-langpack-eu"
+      "Name": "glibc-langpack-lb"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290131",
       "Version": "637",
-      "Name": "glibc-langpack-ur"
+      "Name": "glibc-langpack-iu"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290132",
       "Version": "637",
-      "Name": "glibc-locale-source"
+      "Name": "glibc-langpack-gl"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290133",
       "Version": "637",
-      "Name": "glibc-langpack-ar"
+      "Name": "glibc-langpack-hsb"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290134",
       "Version": "637",
-      "Name": "glibc-langpack-ayc"
+      "Name": "glibc-langpack-et"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290135",
       "Version": "637",
-      "Name": "glibc-langpack-bn"
+      "Name": "glibc-langpack-ka"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290136",
       "Version": "637",
-      "Name": "glibc-langpack-wal"
+      "Name": "glibc-langpack-quz"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290137",
       "Version": "637",
-      "Name": "glibc-langpack-ce"
+      "Name": "glibc-langpack-os"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290138",
       "Version": "637",
-      "Name": "glibc-langpack-kok"
+      "Name": "glibc-langpack-az"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290139",
       "Version": "637",
-      "Name": "glibc-langpack-lv"
+      "Name": "glibc-langpack-he"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290140",
       "Version": "637",
-      "Name": "glibc-langpack-km"
+      "Name": "glibc-langpack-xh"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290141",
       "Version": "637",
-      "Name": "glibc-langpack-crh"
+      "Name": "glibc-langpack-ne"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290142",
       "Version": "637",
-      "Name": "glibc-langpack-gez"
+      "Name": "glibc-langpack-mag"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290143",
       "Version": "637",
-      "Name": "glibc-langpack-mhr"
+      "Name": "glibc-langpack-chr"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290144",
       "Version": "637",
-      "Name": "glibc-langpack-fil"
+      "Name": "glibc-langpack-mn"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290145",
       "Version": "637",
-      "Name": "glibc-langpack-ig"
+      "Name": "glibc-langpack-tpi"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290146",
       "Version": "637",
-      "Name": "glibc-langpack-mfe"
+      "Name": "glibc-langpack-an"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290147",
       "Version": "637",
-      "Name": "glibc-langpack-st"
+      "Name": "glibc-langpack-cmn"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290148",
       "Version": "637",
-      "Name": "glibc-langpack-lzh"
+      "Name": "glibc-langpack-mni"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290149",
       "Version": "637",
-      "Name": "glibc-langpack-vi"
+      "Name": "glibc-langpack-or"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290150",
@@ -11373,327 +11368,327 @@
     {
       "ID": "oval:com.redhat.cve:obj:2026100290151",
       "Version": "637",
-      "Name": "glibc-langpack-ky"
+      "Name": "glibc-langpack-fi"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290152",
       "Version": "637",
-      "Name": "glibc-langpack-brx"
+      "Name": "glibc-langpack-ml"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290153",
       "Version": "637",
-      "Name": "glibc-langpack-shs"
+      "Name": "glibc-langpack-lzh"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290154",
       "Version": "637",
-      "Name": "glibc-langpack-gl"
+      "Name": "glibc-all-langpacks"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290155",
       "Version": "637",
-      "Name": "glibc-langpack-sq"
+      "Name": "glibc-langpack-sl"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290156",
       "Version": "637",
-      "Name": "glibc-langpack-cv"
+      "Name": "glibc-langpack-crh"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290157",
       "Version": "637",
-      "Name": "glibc-langpack-szl"
+      "Name": "glibc-langpack-ks"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290158",
       "Version": "637",
-      "Name": "glibc-langpack-sr"
+      "Name": "glibc-langpack-kk"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290159",
       "Version": "637",
-      "Name": "glibc-langpack-lb"
+      "Name": "glibc-langpack-sw"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290160",
       "Version": "637",
-      "Name": "glibc-langpack-fi"
+      "Name": "glibc-langpack-fy"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290161",
       "Version": "637",
-      "Name": "nss_db"
+      "Name": "glibc-langpack-hr"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290162",
       "Version": "637",
-      "Name": "glibc-langpack-dsb"
+      "Name": "glibc-langpack-mhr"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290163",
       "Version": "637",
-      "Name": "glibc-langpack-pl"
+      "Name": "glibc-langpack-zu"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290164",
       "Version": "637",
-      "Name": "glibc-langpack-nan"
+      "Name": "glibc-langpack-bhb"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290165",
       "Version": "637",
-      "Name": "glibc-langpack-sc"
+      "Name": "glibc-langpack-kl"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290166",
       "Version": "637",
-      "Name": "glibc-langpack-ti"
+      "Name": "glibc-langpack-sgs"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290167",
       "Version": "637",
-      "Name": "glibc-langpack-id"
+      "Name": "glibc-langpack-ast"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290168",
       "Version": "637",
-      "Name": "glibc-langpack-bg"
+      "Name": "glibc-langpack-so"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290169",
       "Version": "637",
-      "Name": "glibc-langpack-nn"
+      "Name": "glibc-langpack-ve"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290170",
       "Version": "637",
-      "Name": "glibc-langpack-ht"
+      "Name": "glibc-langpack-ce"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290171",
       "Version": "637",
-      "Name": "glibc-langpack-dv"
+      "Name": "glibc-langpack-sm"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290172",
       "Version": "637",
-      "Name": "glibc-langpack-csb"
+      "Name": "glibc-langpack-mai"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290173",
       "Version": "637",
-      "Name": "glibc-langpack-sa"
+      "Name": "glibc-langpack-the"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290174",
       "Version": "637",
-      "Name": "glibc-langpack-bi"
+      "Name": "glibc-langpack-ik"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290175",
       "Version": "637",
-      "Name": "glibc-langpack-te"
+      "Name": "glibc-langpack-bi"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290176",
       "Version": "637",
-      "Name": "glibc-langpack-nb"
+      "Name": "glibc-langpack-lg"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290177",
       "Version": "637",
-      "Name": "glibc-langpack-tg"
+      "Name": "glibc-langpack-th"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290178",
       "Version": "637",
-      "Name": "glibc-langpack-mn"
+      "Name": "glibc-langpack-ky"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290179",
       "Version": "637",
-      "Name": "glibc-langpack-tcy"
+      "Name": "glibc-langpack-fil"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290180",
       "Version": "637",
-      "Name": "glibc-langpack-gd"
+      "Name": "glibc-langpack-sd"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290181",
       "Version": "637",
-      "Name": "glibc-langpack-pt"
+      "Name": "glibc-langpack-tk"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290182",
       "Version": "637",
-      "Name": "glibc-langpack-sl"
+      "Name": "glibc-langpack-bs"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290183",
       "Version": "637",
-      "Name": "glibc-langpack-anp"
+      "Name": "libnsl"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290184",
       "Version": "637",
-      "Name": "glibc-langpack-nhn"
+      "Name": "glibc-devel"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290185",
       "Version": "637",
-      "Name": "glibc-langpack-lg"
+      "Name": "glibc-langpack-ia"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290186",
       "Version": "637",
-      "Name": "glibc-langpack-kab"
+      "Name": "glibc-langpack-es"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290187",
       "Version": "637",
-      "Name": "glibc-langpack-ha"
+      "Name": "glibc-langpack-cy"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290188",
       "Version": "637",
-      "Name": "glibc-langpack-ta"
+      "Name": "glibc-langpack-lij"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290189",
       "Version": "637",
-      "Name": "glibc-minimal-langpack"
+      "Name": "glibc-langpack-bo"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290190",
       "Version": "637",
-      "Name": "glibc-langpack-dz"
+      "Name": "glibc-langpack-fr"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290191",
       "Version": "637",
-      "Name": "glibc-langpack-tig"
+      "Name": "glibc-headers"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290192",
       "Version": "637",
-      "Name": "glibc-langpack-wo"
+      "Name": "glibc-langpack-om"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290193",
       "Version": "637",
-      "Name": "glibc-langpack-sk"
+      "Name": "glibc-langpack-tr"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290194",
       "Version": "637",
-      "Name": "glibc-langpack-nr"
+      "Name": "glibc-langpack-to"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290195",
       "Version": "637",
-      "Name": "glibc-langpack-ckb"
+      "Name": "glibc-langpack-wo"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290196",
       "Version": "637",
-      "Name": "glibc-langpack-it"
+      "Name": "glibc-langpack-si"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290197",
       "Version": "637",
-      "Name": "glibc-langpack-ak"
+      "Name": "glibc-langpack-mg"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290198",
       "Version": "637",
-      "Name": "glibc-langpack-ff"
+      "Name": "glibc-doc"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290199",
       "Version": "637",
-      "Name": "glibc-langpack-ia"
+      "Name": "glibc-langpack-mfe"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290200",
       "Version": "637",
-      "Name": "glibc-langpack-ku"
+      "Name": "glibc-langpack-fa"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290201",
       "Version": "637",
-      "Name": "glibc-langpack-sid"
+      "Name": "glibc-langpack-id"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290202",
       "Version": "637",
-      "Name": "glibc-langpack-an"
+      "Name": "glibc-langpack-da"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290203",
       "Version": "637",
-      "Name": "glibc-langpack-ast"
+      "Name": "glibc-langpack-agr"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290204",
       "Version": "637",
-      "Name": "glibc-langpack-unm"
+      "Name": "glibc-langpack-cs"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290205",
       "Version": "637",
-      "Name": "glibc-langpack-af"
+      "Name": "glibc-langpack-as"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290206",
       "Version": "637",
-      "Name": "glibc-langpack-mk"
+      "Name": "glibc-minimal-langpack"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290207",
       "Version": "637",
-      "Name": "glibc-langpack-az"
+      "Name": "glibc-langpack-miq"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290208",
       "Version": "637",
-      "Name": "glibc-langpack-sw"
+      "Name": "glibc-langpack-el"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290209",
       "Version": "637",
-      "Name": "glibc-langpack-mai"
+      "Name": "glibc-langpack-uk"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290210",
       "Version": "637",
-      "Name": "glibc-langpack-raj"
+      "Name": "glibc-locale-source"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290211",
       "Version": "637",
-      "Name": "glibc-langpack-li"
+      "Name": "glibc-langpack-ff"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290212",
       "Version": "637",
-      "Name": "glibc-langpack-ml"
+      "Name": "glibc-nss-devel"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290213",
       "Version": "637",
-      "Name": "glibc-langpack-mnw"
+      "Name": "glibc-langpack-ln"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290214",
       "Version": "637",
-      "Name": "glibc-langpack-uk"
+      "Name": "glibc-langpack-af"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026100290215",
       "Version": "637",
-      "Name": "glibc-langpack-tl"
+      "Name": "glibc-langpack-ku"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026101201001",
@@ -11748,42 +11743,42 @@
     {
       "ID": "oval:com.redhat.cve:obj:2026101296001",
       "Version": "637",
-      "Name": "tomcat"
+      "Name": "tomcat-docs-webapp"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026101296002",
       "Version": "637",
-      "Name": "tomcat-el-3.0-api"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026101296004",
-      "Version": "637",
-      "Name": "tomcat-docs-webapp"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026101296005",
-      "Version": "637",
-      "Name": "tomcat-admin-webapps"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026101296006",
-      "Version": "637",
       "Name": "tomcat-jsp-2.3-api"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:2026101296007",
+      "ID": "oval:com.redhat.cve:obj:2026101296003",
       "Version": "637",
       "Name": "tomcat-webapps"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:2026101296009",
+      "ID": "oval:com.redhat.cve:obj:2026101296004",
       "Version": "637",
       "Name": "tomcat-lib"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:2026101296010",
+      "ID": "oval:com.redhat.cve:obj:2026101296005",
       "Version": "637",
       "Name": "tomcat-servlet-4.0-api"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026101296006",
+      "Version": "637",
+      "Name": "tomcat"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026101296007",
+      "Version": "637",
+      "Name": "tomcat-admin-webapps"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026101296008",
+      "Version": "637",
+      "Name": "tomcat-el-3.0-api"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026101677001",
@@ -11791,304 +11786,154 @@
       "Name": "mariadb-java-client"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:2026102010001",
+      "ID": "oval:com.redhat.cve:obj:2026102277002",
       "Version": "637",
-      "Name": "gcc-toolset-14-liblsan-devel"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026102010002",
-      "Version": "637",
-      "Name": "mingw32-libstdc++"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026102010003",
-      "Version": "637",
-      "Name": "mingw32-gcc-c++"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026102010004",
-      "Version": "637",
-      "Name": "libasan8"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026102010005",
-      "Version": "637",
-      "Name": "gcc-toolset-14-libstdc++-docs"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026102010006",
-      "Version": "637",
-      "Name": "gcc-toolset-14-gcc-plugin-annobin"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026102010007",
-      "Version": "637",
-      "Name": "mingw-gcc"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026102010008",
-      "Version": "637",
-      "Name": "gcc-toolset-14-libgccjit"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026102010009",
-      "Version": "637",
-      "Name": "mingw64-libgcc"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026102010010",
-      "Version": "637",
-      "Name": "mingw32-gcc"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026102010011",
-      "Version": "637",
-      "Name": "gcc-toolset-14-libstdc++-devel"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026102010012",
-      "Version": "637",
-      "Name": "gcc-toolset-14-libatomic-devel"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026102010013",
-      "Version": "637",
-      "Name": "gcc-toolset-14-gcc-gfortran"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026102010014",
-      "Version": "637",
-      "Name": "gcc-toolset-14-gcc"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026102010015",
-      "Version": "637",
-      "Name": "mingw64-gcc-c++"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026102010016",
-      "Version": "637",
-      "Name": "gcc-toolset-14-gcc-plugin-devel"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026102010017",
-      "Version": "637",
-      "Name": "gcc-toolset-14-libasan-devel"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026102010018",
-      "Version": "637",
-      "Name": "mingw32-libgcc"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026102010019",
-      "Version": "637",
-      "Name": "mingw32-cpp"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026102010021",
-      "Version": "637",
-      "Name": "gcc-toolset-14-libtsan-devel"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026102010022",
-      "Version": "637",
-      "Name": "gcc-toolset-14-libubsan-devel"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026102010023",
-      "Version": "637",
-      "Name": "gcc-toolset-14-libgccjit-devel"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026102010024",
-      "Version": "637",
-      "Name": "mingw64-cpp"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026102010025",
-      "Version": "637",
-      "Name": "gcc-toolset-14-libquadmath-devel"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026102010026",
-      "Version": "637",
-      "Name": "mingw64-libstdc++"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026102010027",
-      "Version": "637",
-      "Name": "gcc-toolset-14-offload-nvptx"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026102010028",
-      "Version": "637",
-      "Name": "libtsan2"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026102010029",
-      "Version": "637",
-      "Name": "mingw64-gcc"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026102010030",
-      "Version": "637",
-      "Name": "gcc-toolset-14-gcc-c++"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026102010031",
-      "Version": "637",
-      "Name": "gcc-toolset-14-libitm-devel"
+      "Name": "mesa-dri-drivers"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026102277003",
       "Version": "637",
-      "Name": "dotnet-sdk-dbg-8.0"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026102277004",
-      "Version": "637",
-      "Name": "mesa-libOSMesa-devel"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026102277005",
-      "Version": "637",
-      "Name": "mesa-filesystem"
+      "Name": "dotnet-sdk-8.0-source-built-artifacts"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026102277006",
+      "Version": "637",
+      "Name": "dotnet-apphost-pack-8.0"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026102277007",
       "Version": "637",
       "Name": "mesa-libgbm"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026102277011",
       "Version": "637",
-      "Name": "dotnet-targeting-pack-8.0"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026102277015",
-      "Version": "637",
-      "Name": "dotnet-runtime-dbg-8.0"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026102277016",
-      "Version": "637",
-      "Name": "mesa-libGL"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026102277018",
-      "Version": "637",
-      "Name": "aspnetcore-targeting-pack-8.0"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026102277019",
-      "Version": "637",
-      "Name": "mesa-libGLU-devel"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026102277024",
-      "Version": "637",
-      "Name": "aspnetcore-runtime-dbg-8.0"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026102277025",
-      "Version": "637",
-      "Name": "mesa-dri-drivers"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026102277026",
-      "Version": "637",
-      "Name": "dotnet-apphost-pack-8.0"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026102277030",
-      "Version": "637",
-      "Name": "aspnetcore-runtime-8.0"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026102277031",
-      "Version": "637",
-      "Name": "dotnet-runtime-8.0"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026102277032",
-      "Version": "637",
-      "Name": "mesa-demos"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026102277033",
-      "Version": "637",
-      "Name": "mesa-libgbm-devel"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026102277038",
-      "Version": "637",
-      "Name": "mesa-libGL-devel"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026102277040",
-      "Version": "637",
-      "Name": "mesa-libEGL"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026102277045",
-      "Version": "637",
-      "Name": "mesa-libxatracker"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026102277046",
-      "Version": "637",
-      "Name": "dotnet-sdk-8.0-source-built-artifacts"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026102277053",
-      "Version": "637",
-      "Name": "mesa-libEGL-devel"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026102277054",
-      "Version": "637",
       "Name": "mesa-libglapi"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:2026102277055",
+      "ID": "oval:com.redhat.cve:obj:2026102277012",
       "Version": "637",
-      "Name": "mesa-libGLU"
+      "Name": "mesa-filesystem"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:2026102277056",
-      "Version": "637",
-      "Name": "dotnet-hostfxr-8.0"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026102277057",
-      "Version": "637",
-      "Name": "dotnet-sdk-8.0"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026102277061",
+      "ID": "oval:com.redhat.cve:obj:2026102277013",
       "Version": "637",
       "Name": "dotnet-templates-8.0"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:2026102277062",
+      "ID": "oval:com.redhat.cve:obj:2026102277016",
       "Version": "637",
-      "Name": "mesa-libOSMesa"
+      "Name": "dotnet-sdk-8.0"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:2026102277068",
+      "ID": "oval:com.redhat.cve:obj:2026102277017",
       "Version": "637",
-      "Name": "glx-utils"
+      "Name": "mesa-libgbm-devel"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:2026102277070",
+      "ID": "oval:com.redhat.cve:obj:2026102277018",
+      "Version": "637",
+      "Name": "dotnet-sdk-dbg-8.0"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026102277019",
+      "Version": "637",
+      "Name": "mesa-libGL"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026102277020",
+      "Version": "637",
+      "Name": "dotnet8.0"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026102277022",
+      "Version": "637",
+      "Name": "mesa-libGL-devel"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026102277023",
+      "Version": "637",
+      "Name": "mesa-libGLU-devel"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026102277025",
       "Version": "637",
       "Name": "mesa-vulkan-drivers"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:2026102277071",
+      "ID": "oval:com.redhat.cve:obj:2026102277028",
       "Version": "637",
-      "Name": "dotnet8.0"
+      "Name": "aspnetcore-runtime-8.0"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026102277029",
+      "Version": "637",
+      "Name": "aspnetcore-targeting-pack-8.0"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026102277032",
+      "Version": "637",
+      "Name": "dotnet-hostfxr-8.0"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026102277036",
+      "Version": "637",
+      "Name": "dotnet-runtime-dbg-8.0"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026102277038",
+      "Version": "637",
+      "Name": "mesa-libOSMesa"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026102277043",
+      "Version": "637",
+      "Name": "mesa-demos"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026102277044",
+      "Version": "637",
+      "Name": "mesa-libEGL"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026102277049",
+      "Version": "637",
+      "Name": "dotnet-targeting-pack-8.0"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026102277051",
+      "Version": "637",
+      "Name": "mesa-libGLU"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026102277057",
+      "Version": "637",
+      "Name": "mesa-libxatracker"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026102277061",
+      "Version": "637",
+      "Name": "glx-utils"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026102277062",
+      "Version": "637",
+      "Name": "aspnetcore-runtime-dbg-8.0"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026102277064",
+      "Version": "637",
+      "Name": "mesa-libOSMesa-devel"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026102277065",
+      "Version": "637",
+      "Name": "dotnet-runtime-8.0"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026102277066",
+      "Version": "637",
+      "Name": "mesa-libEGL-devel"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026103111001",
@@ -12098,97 +11943,17 @@
     {
       "ID": "oval:com.redhat.cve:obj:2026103111002",
       "Version": "637",
-      "Name": "mingw32-pcre2-static"
+      "Name": "mingw32-pcre2"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026103111003",
       "Version": "637",
-      "Name": "mingw64-pcre2-static"
+      "Name": "mingw32-pcre2-static"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026103111004",
       "Version": "637",
-      "Name": "mingw32-pcre2"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026103242001",
-      "Version": "637",
-      "Name": "rpm-plugin-selinux"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026103242002",
-      "Version": "637",
-      "Name": "rpm-sign-libs"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026103242003",
-      "Version": "637",
-      "Name": "rpm-plugin-syslog"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026103242004",
-      "Version": "637",
-      "Name": "rpm-plugin-fapolicyd"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026103242005",
-      "Version": "637",
-      "Name": "rpm-build-libs"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026103242006",
-      "Version": "637",
-      "Name": "rpm-sign"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026103242007",
-      "Version": "637",
-      "Name": "rpm"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026103242008",
-      "Version": "637",
-      "Name": "rpm-devel"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026103242009",
-      "Version": "637",
-      "Name": "rpm-apidocs"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026103242010",
-      "Version": "637",
-      "Name": "python3-rpm"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026103242011",
-      "Version": "637",
-      "Name": "rpm-libs"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026103242012",
-      "Version": "637",
-      "Name": "rpm-build"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026103242013",
-      "Version": "637",
-      "Name": "rpm-plugin-audit"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026103242014",
-      "Version": "637",
-      "Name": "rpm-cron"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026103242015",
-      "Version": "637",
-      "Name": "rpm-plugin-ima"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026103242016",
-      "Version": "637",
-      "Name": "rpm-plugin-systemd-inhibit"
+      "Name": "mingw64-pcre2-static"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026103641001",
@@ -12376,39 +12141,44 @@
       "Name": "sssd-krb5"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:2026104357001",
+      "ID": "oval:com.redhat.cve:obj:2026104323001",
       "Version": "637",
-      "Name": "libtirpc"
+      "Name": "realmd"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:2026104357002",
+      "ID": "oval:com.redhat.cve:obj:2026104357001",
       "Version": "637",
       "Name": "libtirpc-devel"
     },
     {
+      "ID": "oval:com.redhat.cve:obj:2026104357002",
+      "Version": "637",
+      "Name": "libtirpc"
+    },
+    {
       "ID": "oval:com.redhat.cve:obj:2026104714001",
-      "Version": "637",
-      "Name": "guice-servlet"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026104714002",
-      "Version": "637",
-      "Name": "guice-parent"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026104714003",
       "Version": "637",
       "Name": "guice-jndi"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:2026104714004",
-      "Version": "637",
-      "Name": "guice-jmx"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026104714005",
+      "ID": "oval:com.redhat.cve:obj:2026104714002",
       "Version": "637",
       "Name": "guice-throwingproviders"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026104714003",
+      "Version": "637",
+      "Name": "guice-extensions"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026104714004",
+      "Version": "637",
+      "Name": "guice-servlet"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026104714006",
+      "Version": "637",
+      "Name": "guice-jmx"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026104714007",
@@ -12418,12 +12188,12 @@
     {
       "ID": "oval:com.redhat.cve:obj:2026104714008",
       "Version": "637",
-      "Name": "guice-bom"
+      "Name": "guice-grapher"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026104714009",
       "Version": "637",
-      "Name": "guice-grapher"
+      "Name": "guice-bom"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026104714010",
@@ -12433,7 +12203,7 @@
     {
       "ID": "oval:com.redhat.cve:obj:2026104714011",
       "Version": "637",
-      "Name": "guice-extensions"
+      "Name": "guice-parent"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026104721004",
@@ -12521,11 +12291,6 @@
       "Name": "lrzsz"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:2026106023001",
-      "Version": "637",
-      "Name": "mod_md"
-    },
-    {
       "ID": "oval:com.redhat.cve:obj:2026107161001",
       "Version": "637",
       "Name": "cyrus-sasl-ldap"
@@ -12589,21 +12354,6 @@
       "ID": "oval:com.redhat.cve:obj:2026107466001",
       "Version": "637",
       "Name": "flatpak-builder"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026107565001",
-      "Version": "637",
-      "Name": "libluksmeta-devel"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026107565002",
-      "Version": "637",
-      "Name": "libluksmeta"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026107565003",
-      "Version": "637",
-      "Name": "luksmeta"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026107651001",
@@ -12751,16 +12501,6 @@
       "Name": "libXtst-devel"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:2026109091005",
-      "Version": "637",
-      "Name": "xorg-x11-server-Xwayland-devel"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026109091009",
-      "Version": "637",
-      "Name": "xorg-x11-server-Xwayland"
-    },
-    {
       "ID": "oval:com.redhat.cve:obj:2026109241001",
       "Version": "637",
       "Name": "freerdp-devel"
@@ -12801,16 +12541,6 @@
       "Name": "gnome-remote-desktop"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:2026109908001",
-      "Version": "637",
-      "Name": "libfontenc"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026109908002",
-      "Version": "637",
-      "Name": "libfontenc-devel"
-    },
-    {
       "ID": "oval:com.redhat.cve:obj:2026109909001",
       "Version": "637",
       "Name": "libXfont2-devel"
@@ -12819,36 +12549,6 @@
       "ID": "oval:com.redhat.cve:obj:2026109909002",
       "Version": "637",
       "Name": "libXfont2"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026109968001",
-      "Version": "637",
-      "Name": "clevis-udisks2"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026109968002",
-      "Version": "637",
-      "Name": "clevis-dracut"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026109968003",
-      "Version": "637",
-      "Name": "clevis-pin-pkcs11"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026109968004",
-      "Version": "637",
-      "Name": "clevis"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026109968005",
-      "Version": "637",
-      "Name": "clevis-systemd"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026109968006",
-      "Version": "637",
-      "Name": "clevis-luks"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026110036001",
@@ -12881,11 +12581,6 @@
       "Name": "objectweb-asm"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:2026110339001",
-      "Version": "637",
-      "Name": "libreswan"
-    },
-    {
       "ID": "oval:com.redhat.cve:obj:2026110602001",
       "Version": "637",
       "Name": "libmspack-devel"
@@ -12896,7 +12591,7 @@
       "Name": "libmspack"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:2026110752001",
+      "ID": "oval:com.redhat.cve:obj:2026110753001",
       "Version": "637",
       "Name": "perl-Text-CSV_XS"
     },
@@ -12941,7 +12636,7 @@
       "Name": "evolution-data-server-ui"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:2026110879005",
+      "ID": "oval:com.redhat.cve:obj:2026110879012",
       "Version": "637",
       "Name": "assertj-core"
     },
@@ -12979,6 +12674,11 @@
       "ID": "oval:com.redhat.cve:obj:2026111269004",
       "Version": "637",
       "Name": "libical"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026111480019",
+      "Version": "637",
+      "Name": "linux-mcp-server"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026111581001",
@@ -13076,14 +12776,14 @@
       "Name": "libblockdev-mdraid"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:2026111943004",
-      "Version": "637",
-      "Name": "crun"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026111943009",
+      "ID": "oval:com.redhat.cve:obj:2026111943001",
       "Version": "637",
       "Name": "oci-delta"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026111943002",
+      "Version": "637",
+      "Name": "crun"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026112008001",
@@ -13158,112 +12858,112 @@
     {
       "ID": "oval:com.redhat.cve:obj:2026114230001",
       "Version": "637",
-      "Name": "rsyslog"
+      "Name": "rsyslog-gssapi"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026114230002",
       "Version": "637",
-      "Name": "rsyslog-doc"
+      "Name": "rsyslog-openssl"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026114230003",
       "Version": "637",
-      "Name": "rsyslog-mmkubernetes"
+      "Name": "rsyslog-gnutls"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026114230004",
       "Version": "637",
-      "Name": "rsyslog-mmaudit"
+      "Name": "rsyslog-relp"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026114230005",
       "Version": "637",
-      "Name": "rsyslog-crypto"
+      "Name": "rsyslog-omamqp1"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026114230006",
       "Version": "637",
-      "Name": "rsyslog-logrotate"
+      "Name": "rsyslog-kafka"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026114230007",
       "Version": "637",
-      "Name": "rsyslog-mmjsonparse"
+      "Name": "rsyslog-pgsql"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026114230008",
       "Version": "637",
-      "Name": "rsyslog-snmp"
+      "Name": "rsyslog-mmkubernetes"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026114230009",
       "Version": "637",
-      "Name": "rsyslog-mysql"
+      "Name": "rsyslog-crypto"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026114230010",
       "Version": "637",
-      "Name": "rsyslog-elasticsearch"
+      "Name": "rsyslog-snmp"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026114230011",
       "Version": "637",
-      "Name": "rsyslog-udpspoof"
+      "Name": "rsyslog-elasticsearch"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026114230012",
       "Version": "637",
-      "Name": "rsyslog-mmnormalize"
+      "Name": "rsyslog-mmjsonparse"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026114230013",
       "Version": "637",
-      "Name": "rsyslog-gssapi"
+      "Name": "rsyslog"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026114230014",
       "Version": "637",
-      "Name": "rsyslog-openssl"
+      "Name": "rsyslog-udpspoof"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026114230015",
       "Version": "637",
-      "Name": "rsyslog-kafka"
+      "Name": "rsyslog-doc"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026114230016",
       "Version": "637",
-      "Name": "rsyslog-pgsql"
+      "Name": "rsyslog-mmsnmptrapd"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026114230017",
       "Version": "637",
-      "Name": "rsyslog-mmsnmptrapd"
+      "Name": "rsyslog-mmfields"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026114230018",
       "Version": "637",
-      "Name": "rsyslog-omamqp1"
+      "Name": "rsyslog-logrotate"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026114230019",
       "Version": "637",
-      "Name": "rsyslog-relp"
+      "Name": "rsyslog-mmnormalize"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026114230020",
       "Version": "637",
-      "Name": "rsyslog-gnutls"
+      "Name": "rsyslog-mysql"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026114230021",
       "Version": "637",
-      "Name": "rsyslog-mmfields"
+      "Name": "rsyslog-mmaudit"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026114369001",
       "Version": "637",
-      "Name": "qt5-qtwebsockets"
+      "Name": "qt5-qtwebsockets-examples"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026114369002",
@@ -13273,32 +12973,157 @@
     {
       "ID": "oval:com.redhat.cve:obj:2026114369003",
       "Version": "637",
-      "Name": "qt5-qtwebsockets-examples"
+      "Name": "qt5-qtwebsockets"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:2026114605001",
+      "ID": "oval:com.redhat.cve:obj:2026114690001",
       "Version": "637",
-      "Name": "python-dns"
+      "Name": "mingw32-libstdc++"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:2026114605002",
+      "ID": "oval:com.redhat.cve:obj:2026114690002",
       "Version": "637",
-      "Name": "python3-dns"
+      "Name": "gcc-toolset-14-libasan-devel"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:2026115484001",
+      "ID": "oval:com.redhat.cve:obj:2026114690003",
       "Version": "637",
-      "Name": "iscsi-initiator-utils-iscsiuio"
+      "Name": "gcc-toolset-14-libstdc++-docs"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:2026115484002",
+      "ID": "oval:com.redhat.cve:obj:2026114690004",
       "Version": "637",
-      "Name": "python3-iscsi-initiator-utils"
+      "Name": "gcc-toolset-14-offload-nvptx"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:2026115484003",
+      "ID": "oval:com.redhat.cve:obj:2026114690005",
       "Version": "637",
-      "Name": "iscsi-initiator-utils"
+      "Name": "gcc-toolset-14-libgccjit"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026114690006",
+      "Version": "637",
+      "Name": "gcc-toolset-14-libquadmath-devel"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026114690007",
+      "Version": "637",
+      "Name": "mingw32-gcc"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026114690009",
+      "Version": "637",
+      "Name": "gcc-toolset-14-libitm-devel"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026114690010",
+      "Version": "637",
+      "Name": "mingw64-libgcc"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026114690011",
+      "Version": "637",
+      "Name": "mingw64-libstdc++"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026114690012",
+      "Version": "637",
+      "Name": "gcc-toolset-14-libubsan-devel"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026114690013",
+      "Version": "637",
+      "Name": "mingw32-libgcc"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026114690014",
+      "Version": "637",
+      "Name": "gcc-toolset-14-gcc"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026114690015",
+      "Version": "637",
+      "Name": "libtsan2"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026114690016",
+      "Version": "637",
+      "Name": "mingw-gcc"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026114690017",
+      "Version": "637",
+      "Name": "mingw64-gcc-c++"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026114690018",
+      "Version": "637",
+      "Name": "gcc-toolset-14-gcc-plugin-devel"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026114690019",
+      "Version": "637",
+      "Name": "mingw64-cpp"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026114690020",
+      "Version": "637",
+      "Name": "gcc-toolset-14-gcc-gfortran"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026114690021",
+      "Version": "637",
+      "Name": "gcc-toolset-14-gcc-c++"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026114690022",
+      "Version": "637",
+      "Name": "mingw64-gcc"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026114690023",
+      "Version": "637",
+      "Name": "gcc-toolset-14-liblsan-devel"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026114690024",
+      "Version": "637",
+      "Name": "gcc-toolset-14-libtsan-devel"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026114690025",
+      "Version": "637",
+      "Name": "libasan8"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026114690026",
+      "Version": "637",
+      "Name": "gcc-toolset-14-libgccjit-devel"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026114690027",
+      "Version": "637",
+      "Name": "mingw32-gcc-c++"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026114690028",
+      "Version": "637",
+      "Name": "gcc-toolset-14-gcc-plugin-annobin"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026114690029",
+      "Version": "637",
+      "Name": "gcc-toolset-14-libatomic-devel"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026114690030",
+      "Version": "637",
+      "Name": "mingw32-cpp"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026114690031",
+      "Version": "637",
+      "Name": "gcc-toolset-14-libstdc++-devel"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026115567008",
@@ -13446,9 +13271,9 @@
       "Name": "krb5-server"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:2026119197015",
+      "ID": "oval:com.redhat.cve:obj:2026119078003",
       "Version": "637",
-      "Name": "linux-mcp-server"
+      "Name": "apache-commons-codec-javadoc"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026119338001",
@@ -13466,24 +13291,29 @@
       "Name": "vsftpd"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:2026119776001",
+      "ID": "oval:com.redhat.cve:obj:2026119614001",
       "Version": "637",
-      "Name": "frr10-selinux"
+      "Name": "criu-devel"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:2026119776002",
+      "ID": "oval:com.redhat.cve:obj:2026119614002",
       "Version": "637",
-      "Name": "frr10"
+      "Name": "criu-libs"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:2026120194001",
+      "ID": "oval:com.redhat.cve:obj:2026119614003",
       "Version": "637",
-      "Name": "json-glib-devel"
+      "Name": "crit"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:2026120194002",
+      "ID": "oval:com.redhat.cve:obj:2026119614004",
       "Version": "637",
-      "Name": "json-glib"
+      "Name": "python3-criu"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026119614005",
+      "Version": "637",
+      "Name": "criu"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026120451001",
@@ -13503,7 +13333,7 @@
     {
       "ID": "oval:com.redhat.cve:obj:2026120740001",
       "Version": "637",
-      "Name": "hivex"
+      "Name": "ocaml-hivex-devel"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026120740002",
@@ -13513,27 +13343,27 @@
     {
       "ID": "oval:com.redhat.cve:obj:2026120740003",
       "Version": "637",
-      "Name": "ocaml-hivex"
+      "Name": "python3-hivex"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026120740004",
       "Version": "637",
-      "Name": "python3-hivex"
+      "Name": "ruby-hivex"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026120740005",
       "Version": "637",
-      "Name": "ocaml-hivex-devel"
+      "Name": "ocaml-hivex"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026120740006",
       "Version": "637",
-      "Name": "ruby-hivex"
+      "Name": "hivex-libs"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026120740007",
       "Version": "637",
-      "Name": "hivex-libs"
+      "Name": "hivex"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026120740008",
@@ -13633,12 +13463,12 @@
     {
       "ID": "oval:com.redhat.cve:obj:2026123876001",
       "Version": "637",
-      "Name": "containers-common"
+      "Name": "containers-common-extra"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:2026123876004",
+      "ID": "oval:com.redhat.cve:obj:2026123876002",
       "Version": "637",
-      "Name": "containers-common-extra"
+      "Name": "containers-common"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026123918001",
@@ -13666,14 +13496,29 @@
       "Name": "open-vm-tools-test"
     },
     {
+      "ID": "oval:com.redhat.cve:obj:2026123978001",
+      "Version": "637",
+      "Name": "hplip-common"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026123978002",
+      "Version": "637",
+      "Name": "libsane-hpaio"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026123978003",
+      "Version": "637",
+      "Name": "hplip-libs"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026123978004",
+      "Version": "637",
+      "Name": "hplip"
+    },
+    {
       "ID": "oval:com.redhat.cve:obj:2026124077003",
       "Version": "637",
       "Name": "docbook-style-xsl"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026124077013",
-      "Version": "637",
-      "Name": "apache-commons-codec-javadoc"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026124077015",
@@ -13686,154 +13531,144 @@
       "Name": "docbook5-style-xsl-extensions"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:2026124851006",
-      "Version": "637",
-      "Name": "libzstd-devel"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026124851012",
-      "Version": "637",
-      "Name": "libzstd"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026124851013",
-      "Version": "637",
-      "Name": "zstd"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026125709005",
-      "Version": "637",
-      "Name": "gcc-toolset-15-gcc-plugin-annobin"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026125709008",
-      "Version": "637",
-      "Name": "gcc-toolset-16-libgdiagnostics-devel"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026125709009",
-      "Version": "637",
-      "Name": "gcc-toolset-15-libstdc++-devel"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026125709011",
-      "Version": "637",
-      "Name": "gcc-toolset-15-libitm-devel"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026125709012",
-      "Version": "637",
-      "Name": "gcc-toolset-15-libasan-devel"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026125709013",
-      "Version": "637",
-      "Name": "gcc-toolset-16-libgccjit-devel"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026125709016",
-      "Version": "637",
-      "Name": "gcc-toolset-15-gcc-gfortran"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026125709018",
-      "Version": "637",
-      "Name": "gcc-toolset-16-libitm-devel"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026125709020",
-      "Version": "637",
-      "Name": "gcc-toolset-15-libgccjit"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026125709021",
-      "Version": "637",
-      "Name": "gcc-toolset-15-offload-nvptx"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026125709023",
-      "Version": "637",
-      "Name": "gcc-toolset-15-libubsan-devel"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026125709025",
-      "Version": "637",
-      "Name": "gcc-toolset-16-offload-nvptx"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026125709027",
-      "Version": "637",
-      "Name": "gcc-toolset-16-libtsan-devel"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026125709028",
-      "Version": "637",
-      "Name": "gcc-toolset-16-libstdc++-devel"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026125709029",
-      "Version": "637",
-      "Name": "gcc-toolset-16-gcc-plugin-annobin"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026125709031",
-      "Version": "637",
-      "Name": "gcc-toolset-15-libquadmath-devel"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026125709033",
-      "Version": "637",
-      "Name": "gcc-toolset-16-libstdc++-docs"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026125709035",
-      "Version": "637",
-      "Name": "gcc-toolset-15-libgccjit-devel"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026125709039",
+      "ID": "oval:com.redhat.cve:obj:2026125709002",
       "Version": "637",
       "Name": "gcc-toolset-15-gcc"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:2026125709043",
+      "ID": "oval:com.redhat.cve:obj:2026125709004",
       "Version": "637",
-      "Name": "gcc-toolset-16-libgccjit"
+      "Name": "gcc-toolset-15-gcc-gfortran"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:2026125709045",
-      "Version": "637",
-      "Name": "gcc-toolset-15-libatomic-devel"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026125709046",
-      "Version": "637",
-      "Name": "gcc-toolset-16-libquadmath-devel"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026125709048",
-      "Version": "637",
-      "Name": "gcc-toolset-15-libtsan-devel"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026125709049",
-      "Version": "637",
-      "Name": "gcc-toolset-16-gcc-plugin-devel"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026125709052",
-      "Version": "637",
-      "Name": "gcc-toolset-16-gcc-c++"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026125709053",
+      "ID": "oval:com.redhat.cve:obj:2026125709006",
       "Version": "637",
       "Name": "gcc-toolset-15-libstdc++-docs"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:2026125709059",
+      "ID": "oval:com.redhat.cve:obj:2026125709010",
+      "Version": "637",
+      "Name": "gcc-toolset-15-gcc-plugin-devel"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026125709011",
+      "Version": "637",
+      "Name": "gcc-toolset-16-gcc-plugin-annobin"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026125709015",
+      "Version": "637",
+      "Name": "gcc-toolset-15-libitm-devel"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026125709016",
+      "Version": "637",
+      "Name": "gcc-toolset-16-gcc"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026125709017",
+      "Version": "637",
+      "Name": "gcc-toolset-15-libatomic-devel"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026125709020",
+      "Version": "637",
+      "Name": "gcc-toolset-15-libquadmath-devel"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026125709021",
+      "Version": "637",
+      "Name": "gcc-toolset-16-gcc-plugin-devel"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026125709025",
+      "Version": "637",
+      "Name": "gcc-toolset-15-liblsan-devel"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026125709026",
+      "Version": "637",
+      "Name": "gcc-toolset-16-liblsan-devel"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026125709027",
+      "Version": "637",
+      "Name": "gcc-toolset-15-gcc-plugin-annobin"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026125709028",
+      "Version": "637",
+      "Name": "gcc-toolset-16-libgccjit-devel"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026125709032",
+      "Version": "637",
+      "Name": "gcc-toolset-15-gcc-c++"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026125709036",
+      "Version": "637",
+      "Name": "gcc-toolset-16-libstdc++-docs"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026125709037",
+      "Version": "637",
+      "Name": "gcc-toolset-16-libatomic-devel"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026125709038",
+      "Version": "637",
+      "Name": "gcc-toolset-16-libitm-devel"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026125709039",
       "Version": "637",
       "Name": "libgdiagnostics"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026125709042",
+      "Version": "637",
+      "Name": "gcc-toolset-15-libtsan-devel"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026125709046",
+      "Version": "637",
+      "Name": "gcc-toolset-16-gcc-c++"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026125709050",
+      "Version": "637",
+      "Name": "gcc-toolset-16-libgccjit"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026125709051",
+      "Version": "637",
+      "Name": "gcc-toolset-15-libasan-devel"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026125709053",
+      "Version": "637",
+      "Name": "gcc-toolset-16-libstdc++-devel"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026125709054",
+      "Version": "637",
+      "Name": "gcc-toolset-15-libgccjit"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026125709055",
+      "Version": "637",
+      "Name": "gcc-toolset-16-libgdiagnostics-devel"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026125709056",
+      "Version": "637",
+      "Name": "gcc-toolset-16-offload-nvptx"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026125709059",
+      "Version": "637",
+      "Name": "gcc-toolset-16-gcc-gfortran"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026125709060",
@@ -13841,44 +13676,44 @@
       "Name": "gcc-toolset-16-libubsan-devel"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:2026125709061",
+      "ID": "oval:com.redhat.cve:obj:2026125709063",
       "Version": "637",
-      "Name": "gcc-toolset-15-gcc-c++"
+      "Name": "gcc-toolset-15-libstdc++-devel"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:2026125709062",
+      "ID": "oval:com.redhat.cve:obj:2026125709065",
+      "Version": "637",
+      "Name": "gcc-toolset-16-libquadmath-devel"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026125709067",
       "Version": "637",
       "Name": "gcc-toolset-16-libasan-devel"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:2026125709064",
-      "Version": "637",
-      "Name": "gcc-toolset-16-libatomic-devel"
-    },
-    {
       "ID": "oval:com.redhat.cve:obj:2026125709068",
       "Version": "637",
-      "Name": "gcc-toolset-16-liblsan-devel"
+      "Name": "gcc-toolset-15-libubsan-devel"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:2026125709072",
+      "ID": "oval:com.redhat.cve:obj:2026125709069",
       "Version": "637",
-      "Name": "gcc-toolset-15-liblsan-devel"
+      "Name": "gcc-toolset-15-offload-nvptx"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:2026125709073",
+      "ID": "oval:com.redhat.cve:obj:2026125709071",
       "Version": "637",
-      "Name": "gcc-toolset-15-gcc-plugin-devel"
+      "Name": "gcc-toolset-16-libtsan-devel"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:2026125709075",
+      "ID": "oval:com.redhat.cve:obj:2026125709074",
       "Version": "637",
-      "Name": "gcc-toolset-16-gcc-gfortran"
+      "Name": "gcc-toolset-15-libgccjit-devel"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:2026125709077",
+      "ID": "oval:com.redhat.cve:obj:2026125939002",
       "Version": "637",
-      "Name": "gcc-toolset-16-gcc"
+      "Name": "valkey-rdma"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202612610008",
@@ -13901,69 +13736,14 @@
       "Name": "rhc-worker-playbook"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:2026127029001",
+      "ID": "oval:com.redhat.cve:obj:2026127014001",
       "Version": "637",
-      "Name": "freeradius-rest"
+      "Name": "gstreamer1"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:2026127029002",
+      "ID": "oval:com.redhat.cve:obj:2026127014002",
       "Version": "637",
-      "Name": "freeradius-sqlite"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026127029003",
-      "Version": "637",
-      "Name": "freeradius-doc"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026127029004",
-      "Version": "637",
-      "Name": "python3-freeradius"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026127029005",
-      "Version": "637",
-      "Name": "freeradius-ldap"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026127029006",
-      "Version": "637",
-      "Name": "freeradius"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026127029007",
-      "Version": "637",
-      "Name": "freeradius-mysql"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026127029008",
-      "Version": "637",
-      "Name": "freeradius-unixODBC"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026127029009",
-      "Version": "637",
-      "Name": "freeradius-devel"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026127029010",
-      "Version": "637",
-      "Name": "freeradius-krb5"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026127029011",
-      "Version": "637",
-      "Name": "freeradius-postgresql"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026127029012",
-      "Version": "637",
-      "Name": "freeradius-perl"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026127029013",
-      "Version": "637",
-      "Name": "freeradius-utils"
+      "Name": "gstreamer1-devel"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026132049001",
@@ -13974,6 +13754,86 @@
       "ID": "oval:com.redhat.cve:obj:2026132049002",
       "Version": "637",
       "Name": "lldpd-devel"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026132787001",
+      "Version": "637",
+      "Name": "NetworkManager-ovs"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026132787002",
+      "Version": "637",
+      "Name": "NetworkManager-team"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026132787003",
+      "Version": "637",
+      "Name": "NetworkManager-wwan"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026132787004",
+      "Version": "637",
+      "Name": "NetworkManager-cloud-setup"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026132787005",
+      "Version": "637",
+      "Name": "NetworkManager-ppp"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026132787006",
+      "Version": "637",
+      "Name": "NetworkManager-adsl"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026132787007",
+      "Version": "637",
+      "Name": "NetworkManager"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026132787008",
+      "Version": "637",
+      "Name": "NetworkManager-libnm-devel"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026132787009",
+      "Version": "637",
+      "Name": "NetworkManager-config-server"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026132787010",
+      "Version": "637",
+      "Name": "NetworkManager-dispatcher-routing-rules"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026132787011",
+      "Version": "637",
+      "Name": "NetworkManager-wifi"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026132787012",
+      "Version": "637",
+      "Name": "NetworkManager-config-connectivity-redhat"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026132787013",
+      "Version": "637",
+      "Name": "NetworkManager-tui"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026132787014",
+      "Version": "637",
+      "Name": "NetworkManager-bluetooth"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026132787015",
+      "Version": "637",
+      "Name": "NetworkManager-libnm"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026132787016",
+      "Version": "637",
+      "Name": "NetworkManager-initscripts-updown"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026132857001",
@@ -14061,6 +13921,16 @@
       "Name": "pipewire-utils"
     },
     {
+      "ID": "oval:com.redhat.cve:obj:2026133166001",
+      "Version": "637",
+      "Name": "mod_auth_mellon-diagnostics"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026133166002",
+      "Version": "637",
+      "Name": "mod_auth_mellon"
+    },
+    {
       "ID": "oval:com.redhat.cve:obj:2026133475001",
       "Version": "637",
       "Name": "corosync-vqsim"
@@ -14086,31 +13956,6 @@
       "Name": "certmonger"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:2026133842001",
-      "Version": "637",
-      "Name": "flatpak-devel"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026133842002",
-      "Version": "637",
-      "Name": "flatpak-libs"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026133842003",
-      "Version": "637",
-      "Name": "flatpak-session-helper"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026133842004",
-      "Version": "637",
-      "Name": "flatpak"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026133842005",
-      "Version": "637",
-      "Name": "flatpak-selinux"
-    },
-    {
       "ID": "oval:com.redhat.cve:obj:202613503001",
       "Version": "637",
       "Name": "antlr-C++"
@@ -14123,12 +13968,17 @@
     {
       "ID": "oval:com.redhat.cve:obj:202613573001",
       "Version": "637",
-      "Name": "llvm-static"
+      "Name": "lld"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202613573002",
+      "Version": "637",
+      "Name": "libomp"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202613573003",
       "Version": "637",
-      "Name": "lldb"
+      "Name": "python3-clang"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202613573004",
@@ -14138,42 +13988,42 @@
     {
       "ID": "oval:com.redhat.cve:obj:202613573005",
       "Version": "637",
-      "Name": "lld-devel"
+      "Name": "llvm-test"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202613573006",
       "Version": "637",
-      "Name": "llvm-test"
+      "Name": "lld-libs"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202613573007",
       "Version": "637",
-      "Name": "clang-libs"
+      "Name": "llvm-toolset"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202613573008",
       "Version": "637",
-      "Name": "llvm-filesystem"
+      "Name": "lldb-devel"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202613573009",
       "Version": "637",
-      "Name": "llvm-toolset"
+      "Name": "llvm-static"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202613573010",
       "Version": "637",
-      "Name": "git-clang-format"
+      "Name": "clang-tools-extra"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202613573011",
       "Version": "637",
-      "Name": "lld-libs"
+      "Name": "python3-lldb"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202613573012",
       "Version": "637",
-      "Name": "libomp"
+      "Name": "python3-lit"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202613573013",
@@ -14183,32 +14033,27 @@
     {
       "ID": "oval:com.redhat.cve:obj:202613573014",
       "Version": "637",
-      "Name": "llvm-devel"
+      "Name": "git-clang-format"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202613573015",
       "Version": "637",
-      "Name": "python3-clang"
+      "Name": "clang-libs"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202613573016",
       "Version": "637",
-      "Name": "llvm-doc"
+      "Name": "libomp-devel"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202613573017",
       "Version": "637",
-      "Name": "clang-tools-extra"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202613573018",
-      "Version": "637",
-      "Name": "lldb-devel"
+      "Name": "clang-resource-filesystem"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202613573019",
       "Version": "637",
-      "Name": "python3-lit"
+      "Name": "lldb"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202613573020",
@@ -14218,37 +14063,77 @@
     {
       "ID": "oval:com.redhat.cve:obj:202613573021",
       "Version": "637",
-      "Name": "libomp-devel"
+      "Name": "llvm-filesystem"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202613573022",
       "Version": "637",
-      "Name": "lld"
+      "Name": "lld-devel"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202613573023",
       "Version": "637",
-      "Name": "llvm-googletest"
+      "Name": "clang-analyzer"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202613573024",
       "Version": "637",
-      "Name": "python3-lldb"
+      "Name": "llvm-googletest"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202613573025",
       "Version": "637",
-      "Name": "llvm"
+      "Name": "llvm-doc"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202613573026",
       "Version": "637",
-      "Name": "clang-analyzer"
+      "Name": "llvm-devel"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202613573027",
       "Version": "637",
-      "Name": "clang-resource-filesystem"
+      "Name": "llvm"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026136413001",
+      "Version": "637",
+      "Name": "appstream-compose-devel"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026136413002",
+      "Version": "637",
+      "Name": "appstream"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026136413003",
+      "Version": "637",
+      "Name": "appstream-qt-devel"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026136413004",
+      "Version": "637",
+      "Name": "appstream-qt"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026136413005",
+      "Version": "637",
+      "Name": "appstream-compose"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026136413006",
+      "Version": "637",
+      "Name": "appstream-devel"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026136440002",
+      "Version": "637",
+      "Name": "python3.14-pip-wheel"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026136440003",
+      "Version": "637",
+      "Name": "python3.14-pip"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026137070001",
@@ -14301,24 +14186,44 @@
       "Name": "awscli2"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:2026140038007",
+      "ID": "oval:com.redhat.cve:obj:2026137818001",
+      "Version": "637",
+      "Name": "corosync-qnetd"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026137818002",
+      "Version": "637",
+      "Name": "corosync-qdevice"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026137977001",
+      "Version": "637",
+      "Name": "nmap-ncat"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026137977002",
+      "Version": "637",
+      "Name": "nmap"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026140038005",
       "Version": "637",
       "Name": "gcc-toolset-16-binutils-devel"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:2026140038013",
+      "ID": "oval:com.redhat.cve:obj:2026140038006",
       "Version": "637",
-      "Name": "gcc-toolset-16-binutils-gprofng"
+      "Name": "gcc-toolset-16-binutils-gold"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:2026140038015",
+      "ID": "oval:com.redhat.cve:obj:2026140038017",
       "Version": "637",
       "Name": "gcc-toolset-16-binutils"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:2026140038019",
+      "ID": "oval:com.redhat.cve:obj:2026140038018",
       "Version": "637",
-      "Name": "gcc-toolset-16-binutils-gold"
+      "Name": "gcc-toolset-16-binutils-gprofng"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026140039001",
@@ -14328,7 +14233,7 @@
     {
       "ID": "oval:com.redhat.cve:obj:2026140039002",
       "Version": "637",
-      "Name": "libproxy-devel"
+      "Name": "libproxy-gnome"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026140039003",
@@ -14338,17 +14243,97 @@
     {
       "ID": "oval:com.redhat.cve:obj:2026140039004",
       "Version": "637",
-      "Name": "libproxy-gnome"
+      "Name": "python3-libproxy"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026140039005",
       "Version": "637",
-      "Name": "python3-libproxy"
+      "Name": "libproxy-devel"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026140039006",
       "Version": "637",
       "Name": "libproxy-webkitgtk4"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026141180001",
+      "Version": "637",
+      "Name": "libmodulemd"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026141180002",
+      "Version": "637",
+      "Name": "libmodulemd-devel"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026141180003",
+      "Version": "637",
+      "Name": "python3-libmodulemd"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026142105001",
+      "Version": "637",
+      "Name": "python-jwcrypto"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026142105002",
+      "Version": "637",
+      "Name": "python3-jwcrypto"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026142107001",
+      "Version": "637",
+      "Name": "gvnc"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026142107002",
+      "Version": "637",
+      "Name": "gtk-vnc2-devel"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026142107003",
+      "Version": "637",
+      "Name": "gtk-vnc2"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026142107004",
+      "Version": "637",
+      "Name": "gvnc-devel"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026142639001",
+      "Version": "637",
+      "Name": "yara"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026142639002",
+      "Version": "637",
+      "Name": "yara-devel"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026144604001",
+      "Version": "637",
+      "Name": "postgis-upgrade"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026144604002",
+      "Version": "637",
+      "Name": "postgis"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026144604003",
+      "Version": "637",
+      "Name": "postgis-client"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026144604004",
+      "Version": "637",
+      "Name": "postgis-utils"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026144604005",
+      "Version": "637",
+      "Name": "postgis-docs"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202614461001",
@@ -14361,9 +14346,84 @@
       "Name": "mtr"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202614741001",
+      "ID": "oval:com.redhat.cve:obj:2026144711001",
       "Version": "637",
-      "Name": "perl-HTTP-Date"
+      "Name": "subscription-manager"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026144711002",
+      "Version": "637",
+      "Name": "subscription-manager-plugin-ostree"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026144711003",
+      "Version": "637",
+      "Name": "python3-subscription-manager-rhsm"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026144711004",
+      "Version": "637",
+      "Name": "python3-cloud-what"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026144711005",
+      "Version": "637",
+      "Name": "libdnf-plugin-subscription-manager"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026144963036",
+      "Version": "637",
+      "Name": "python3-docutils"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026147725001",
+      "Version": "637",
+      "Name": "tftp"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026147725002",
+      "Version": "637",
+      "Name": "tftp-server"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026149375001",
+      "Version": "637",
+      "Name": "librepo"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026149375002",
+      "Version": "637",
+      "Name": "librepo-devel"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026149375003",
+      "Version": "637",
+      "Name": "python3-librepo"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026149759001",
+      "Version": "637",
+      "Name": "evince-nautilus"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026149759002",
+      "Version": "637",
+      "Name": "evince-previewer"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026149759003",
+      "Version": "637",
+      "Name": "evince-libs"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026149759004",
+      "Version": "637",
+      "Name": "evince"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026149759005",
+      "Version": "637",
+      "Name": "evince-thumbnailer"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202615059001",
@@ -14429,6 +14489,51 @@
       "ID": "oval:com.redhat.cve:obj:202615059013",
       "Version": "637",
       "Name": "systemd-devel"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026154191001",
+      "Version": "637",
+      "Name": "cryptsetup-libs"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026154191002",
+      "Version": "637",
+      "Name": "cryptsetup"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026154191003",
+      "Version": "637",
+      "Name": "cryptsetup-devel"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026154191004",
+      "Version": "637",
+      "Name": "veritysetup"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026154191005",
+      "Version": "637",
+      "Name": "integritysetup"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026155100001",
+      "Version": "637",
+      "Name": "libsolv-devel"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026155100002",
+      "Version": "637",
+      "Name": "libsolv-tools"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026155100003",
+      "Version": "637",
+      "Name": "python3-solv"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026155100004",
+      "Version": "637",
+      "Name": "libsolv"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202615534001",
@@ -15586,39 +15691,29 @@
       "Name": "gdk-pixbuf2-xlib-devel"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202618107001",
+      "ID": "oval:com.redhat.cve:obj:202618725001",
       "Version": "637",
-      "Name": "python3-criu"
+      "Name": "iscsi-initiator-utils-iscsiuio"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202618107002",
+      "ID": "oval:com.redhat.cve:obj:202618725002",
       "Version": "637",
-      "Name": "crit"
+      "Name": "python3-iscsi-initiator-utils"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202618107003",
+      "ID": "oval:com.redhat.cve:obj:202618725003",
       "Version": "637",
-      "Name": "criu"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202618107004",
-      "Version": "637",
-      "Name": "criu-libs"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202618107005",
-      "Version": "637",
-      "Name": "criu-devel"
+      "Name": "iscsi-initiator-utils"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202618739001",
       "Version": "637",
-      "Name": "popt"
+      "Name": "popt-devel"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202618739002",
       "Version": "637",
-      "Name": "popt-devel"
+      "Name": "popt"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202619079001",
@@ -15676,14 +15771,34 @@
       "Name": "insights-core-selinux"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:20261940001",
+      "ID": "oval:com.redhat.cve:obj:202619567001",
       "Version": "637",
-      "Name": "gstreamer1"
+      "Name": "libudisks2-devel"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:20261940002",
+      "ID": "oval:com.redhat.cve:obj:202619567002",
       "Version": "637",
-      "Name": "gstreamer1-devel"
+      "Name": "udisks2-lsm"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202619567003",
+      "Version": "637",
+      "Name": "udisks2"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202619567004",
+      "Version": "637",
+      "Name": "libudisks2"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202619567005",
+      "Version": "637",
+      "Name": "udisks2-lvm2"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202619567006",
+      "Version": "637",
+      "Name": "udisks2-iscsi"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202619617001",
@@ -15693,17 +15808,17 @@
     {
       "ID": "oval:com.redhat.cve:obj:202619617002",
       "Version": "637",
-      "Name": "device-mapper"
+      "Name": "lvm2-lockd"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202619617003",
       "Version": "637",
-      "Name": "device-mapper-devel"
+      "Name": "lvm2-devel"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202619617004",
       "Version": "637",
-      "Name": "lvm2-devel"
+      "Name": "lvm2-libs"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202619617005",
@@ -15713,32 +15828,32 @@
     {
       "ID": "oval:com.redhat.cve:obj:202619617006",
       "Version": "637",
-      "Name": "lvm2-lockd"
+      "Name": "device-mapper-devel"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202619617007",
       "Version": "637",
-      "Name": "lvm2"
+      "Name": "device-mapper-event-libs"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202619617008",
       "Version": "637",
-      "Name": "device-mapper-event-libs"
+      "Name": "lvm2-dbusd"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202619617009",
       "Version": "637",
-      "Name": "device-mapper-libs"
+      "Name": "device-mapper"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202619617010",
       "Version": "637",
-      "Name": "lvm2-libs"
+      "Name": "device-mapper-libs"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202619617011",
       "Version": "637",
-      "Name": "lvm2-dbusd"
+      "Name": "lvm2"
     },
     {
       "ID": "oval:com.redhat.cve:obj:20262007001",
@@ -15808,32 +15923,32 @@
     {
       "ID": "oval:com.redhat.cve:obj:202622791001",
       "Version": "637",
-      "Name": "opencryptoki-icsftok"
+      "Name": "opencryptoki-swtok"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202622791002",
       "Version": "637",
-      "Name": "opencryptoki-ccatok"
+      "Name": "opencryptoki-libs"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202622791003",
       "Version": "637",
-      "Name": "opencryptoki-ep11tok"
+      "Name": "opencryptoki-ccatok"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202622791004",
       "Version": "637",
-      "Name": "opencryptoki-swtok"
+      "Name": "opencryptoki-icatok"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202622791005",
       "Version": "637",
-      "Name": "opencryptoki-libs"
+      "Name": "opencryptoki-devel"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202622791006",
       "Version": "637",
-      "Name": "opencryptoki-devel"
+      "Name": "opencryptoki-ep11tok"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202622791007",
@@ -15843,7 +15958,7 @@
     {
       "ID": "oval:com.redhat.cve:obj:202622791008",
       "Version": "637",
-      "Name": "opencryptoki-icatok"
+      "Name": "opencryptoki-icsftok"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202623679001",
@@ -15881,17 +15996,7 @@
       "Name": "alsa-lib-devel"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202625645024",
-      "Version": "637",
-      "Name": "python3.14-pip"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202625645060",
-      "Version": "637",
-      "Name": "python3.14-pip-wheel"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202625727042",
+      "ID": "oval:com.redhat.cve:obj:202625727038",
       "Version": "637",
       "Name": "time"
     },
@@ -16166,84 +16271,14 @@
       "Name": "ocaml-ocamldoc"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202629111001",
+      "ID": "oval:com.redhat.cve:obj:202628532002",
       "Version": "637",
-      "Name": "NetworkManager-initscripts-updown"
+      "Name": "frr10-selinux"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202629111002",
+      "ID": "oval:com.redhat.cve:obj:202628532004",
       "Version": "637",
-      "Name": "NetworkManager-bluetooth"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202629111003",
-      "Version": "637",
-      "Name": "NetworkManager-adsl"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202629111004",
-      "Version": "637",
-      "Name": "NetworkManager-config-server"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202629111005",
-      "Version": "637",
-      "Name": "NetworkManager-libnm-devel"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202629111006",
-      "Version": "637",
-      "Name": "NetworkManager-wwan"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202629111007",
-      "Version": "637",
-      "Name": "NetworkManager-cloud-setup"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202629111008",
-      "Version": "637",
-      "Name": "NetworkManager-wifi"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202629111009",
-      "Version": "637",
-      "Name": "NetworkManager-dispatcher-routing-rules"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202629111010",
-      "Version": "637",
-      "Name": "NetworkManager-tui"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202629111011",
-      "Version": "637",
-      "Name": "NetworkManager-config-connectivity-redhat"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202629111012",
-      "Version": "637",
-      "Name": "NetworkManager-libnm"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202629111013",
-      "Version": "637",
-      "Name": "NetworkManager-ovs"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202629111014",
-      "Version": "637",
-      "Name": "NetworkManager"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202629111015",
-      "Version": "637",
-      "Name": "NetworkManager-ppp"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202629111016",
-      "Version": "637",
-      "Name": "NetworkManager-team"
+      "Name": "frr10"
     },
     {
       "ID": "oval:com.redhat.cve:obj:20263172001",
@@ -16251,39 +16286,39 @@
       "Name": "pgvector"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202632282001",
+      "ID": "oval:com.redhat.cve:obj:202632282002",
       "Version": "637",
       "Name": "osbuild-selinux"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202632282002",
-      "Version": "637",
-      "Name": "osbuild-luks2"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202632282003",
-      "Version": "637",
-      "Name": "osbuild-lvm2"
-    },
-    {
       "ID": "oval:com.redhat.cve:obj:202632282004",
-      "Version": "637",
-      "Name": "python3-osbuild"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202632282006",
       "Version": "637",
       "Name": "osbuild"
     },
     {
+      "ID": "oval:com.redhat.cve:obj:202632282005",
+      "Version": "637",
+      "Name": "osbuild-ostree"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202632282006",
+      "Version": "637",
+      "Name": "python3-osbuild"
+    },
+    {
       "ID": "oval:com.redhat.cve:obj:202632282007",
+      "Version": "637",
+      "Name": "osbuild-luks2"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202632282008",
       "Version": "637",
       "Name": "osbuild-depsolve-dnf"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202632282009",
       "Version": "637",
-      "Name": "osbuild-ostree"
+      "Name": "osbuild-lvm2"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202632775001",
@@ -16301,7 +16336,7 @@
       "Name": "pcm"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202633818002",
+      "ID": "oval:com.redhat.cve:obj:202633818007",
       "Version": "637",
       "Name": "delve"
     },
@@ -16341,27 +16376,27 @@
       "Name": "lcms2-devel"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202641907013",
-      "Version": "637",
-      "Name": "uuid-dce"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202641907021",
-      "Version": "637",
-      "Name": "uuid-devel"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202641907030",
-      "Version": "637",
-      "Name": "uuid-c++"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202641907031",
+      "ID": "oval:com.redhat.cve:obj:202641907010",
       "Version": "637",
       "Name": "uuid"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202641988027",
+      "ID": "oval:com.redhat.cve:obj:202641907012",
+      "Version": "637",
+      "Name": "uuid-devel"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202641907024",
+      "Version": "637",
+      "Name": "uuid-dce"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202641907028",
+      "Version": "637",
+      "Name": "uuid-c++"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202641988024",
       "Version": "637",
       "Name": "mdevctl"
     },
@@ -16406,6 +16441,21 @@
       "Name": "libXpm-devel"
     },
     {
+      "ID": "oval:com.redhat.cve:obj:202643954001",
+      "Version": "637",
+      "Name": "cracklib-devel"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202643954002",
+      "Version": "637",
+      "Name": "cracklib-dicts"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202643954003",
+      "Version": "637",
+      "Name": "cracklib"
+    },
+    {
       "ID": "oval:com.redhat.cve:obj:202644235001",
       "Version": "637",
       "Name": "librabbitmq-tools"
@@ -16419,6 +16469,86 @@
       "ID": "oval:com.redhat.cve:obj:202644235003",
       "Version": "637",
       "Name": "librabbitmq-devel"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202644605001",
+      "Version": "637",
+      "Name": "rpm-plugin-selinux"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202644605002",
+      "Version": "637",
+      "Name": "rpm-sign-libs"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202644605003",
+      "Version": "637",
+      "Name": "rpm-plugin-syslog"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202644605004",
+      "Version": "637",
+      "Name": "rpm-plugin-fapolicyd"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202644605005",
+      "Version": "637",
+      "Name": "rpm-build-libs"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202644605006",
+      "Version": "637",
+      "Name": "rpm-sign"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202644605007",
+      "Version": "637",
+      "Name": "rpm"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202644605010",
+      "Version": "637",
+      "Name": "rpm-devel"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202644605011",
+      "Version": "637",
+      "Name": "rpm-apidocs"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202644605012",
+      "Version": "637",
+      "Name": "python3-rpm"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202644605013",
+      "Version": "637",
+      "Name": "rpm-libs"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202644605014",
+      "Version": "637",
+      "Name": "rpm-build"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202644605015",
+      "Version": "637",
+      "Name": "rpm-plugin-audit"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202644605016",
+      "Version": "637",
+      "Name": "rpm-cron"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202644605017",
+      "Version": "637",
+      "Name": "rpm-plugin-ima"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202644605018",
+      "Version": "637",
+      "Name": "rpm-plugin-systemd-inhibit"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202645191001",
@@ -16536,12 +16666,12 @@
       "Name": "capstone-devel"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202649264017",
+      "ID": "oval:com.redhat.cve:obj:202649264023",
       "Version": "637",
       "Name": "python-oauthlib"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202649264054",
+      "ID": "oval:com.redhat.cve:obj:202649264056",
       "Version": "637",
       "Name": "python3-oauthlib"
     },
@@ -16646,16 +16776,6 @@
       "Name": "spice-vdagent"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202658058001",
-      "Version": "637",
-      "Name": "nmap"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202658058002",
-      "Version": "637",
-      "Name": "nmap-ncat"
-    },
-    {
       "ID": "oval:com.redhat.cve:obj:20265958001",
       "Version": "637",
       "Name": "sed"
@@ -16681,31 +16801,6 @@
       "Name": "perl-Date-Manip"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202663729001",
-      "Version": "637",
-      "Name": "evince-previewer"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202663729026",
-      "Version": "637",
-      "Name": "evince-nautilus"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202663729191",
-      "Version": "637",
-      "Name": "evince-libs"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202663729258",
-      "Version": "637",
-      "Name": "evince"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202663729298",
-      "Version": "637",
-      "Name": "evince-thumbnailer"
-    },
-    {
       "ID": "oval:com.redhat.cve:obj:20266390001",
       "Version": "637",
       "Name": "nano"
@@ -16721,14 +16816,14 @@
       "Name": "perl-Net-DNS-Nameserver"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202664846019",
-      "Version": "637",
-      "Name": "ssh-key-dir"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202664846030",
+      "ID": "oval:com.redhat.cve:obj:202664846001",
       "Version": "637",
       "Name": "zram-generator"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202664846032",
+      "Version": "637",
+      "Name": "ssh-key-dir"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202665698043",
@@ -16743,7 +16838,7 @@
     {
       "ID": "oval:com.redhat.cve:obj:202667693002",
       "Version": "637",
-      "Name": "gnutls-c++"
+      "Name": "gnutls-devel"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202667693003",
@@ -16753,22 +16848,22 @@
     {
       "ID": "oval:com.redhat.cve:obj:202667693004",
       "Version": "637",
-      "Name": "gnutls-devel"
+      "Name": "gnutls-utils"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202667693005",
       "Version": "637",
-      "Name": "gnutls-utils"
+      "Name": "gnutls-c++"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202668494001",
       "Version": "637",
-      "Name": "pki-jackson-core"
+      "Name": "jackson-core"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202668494002",
       "Version": "637",
-      "Name": "jackson-core"
+      "Name": "pki-jackson-core"
     },
     {
       "ID": "oval:com.redhat.cve:obj:20266862001",
@@ -16846,6 +16941,31 @@
       "Name": "swtpm-libs"
     },
     {
+      "ID": "oval:com.redhat.cve:obj:202676925001",
+      "Version": "637",
+      "Name": "flatpak-selinux"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202676925002",
+      "Version": "637",
+      "Name": "flatpak-session-helper"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202676925003",
+      "Version": "637",
+      "Name": "flatpak-devel"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202676925004",
+      "Version": "637",
+      "Name": "flatpak"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202676925005",
+      "Version": "637",
+      "Name": "flatpak-libs"
+    },
+    {
       "ID": "oval:com.redhat.cve:obj:202677643001",
       "Version": "637",
       "Name": "xapian-core-devel"
@@ -16886,36 +17006,6 @@
       "Name": "python3-podman"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202680179001",
-      "Version": "637",
-      "Name": "python3-jwcrypto"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202680179002",
-      "Version": "637",
-      "Name": "python-jwcrypto"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202682327001",
-      "Version": "637",
-      "Name": "libsolv"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202682327002",
-      "Version": "637",
-      "Name": "python3-solv"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202682327003",
-      "Version": "637",
-      "Name": "libsolv-tools"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202682327004",
-      "Version": "637",
-      "Name": "libsolv-devel"
-    },
-    {
       "ID": "oval:com.redhat.cve:obj:20268368001",
       "Version": "637",
       "Name": "perl-libwww-perl"
@@ -16939,16 +17029,6 @@
       "ID": "oval:com.redhat.cve:obj:202685769001",
       "Version": "637",
       "Name": "libtpms"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202688340001",
-      "Version": "637",
-      "Name": "yara-devel"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202688340002",
-      "Version": "637",
-      "Name": "yara"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202688859001",
@@ -17021,6 +17101,41 @@
       "Name": "libnfsidmap"
     },
     {
+      "ID": "oval:com.redhat.cve:obj:202689147001",
+      "Version": "637",
+      "Name": "python3-net-snmp"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202689147002",
+      "Version": "637",
+      "Name": "net-snmp-libs"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202689147003",
+      "Version": "637",
+      "Name": "net-snmp-perl"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202689147004",
+      "Version": "637",
+      "Name": "net-snmp-utils"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202689147005",
+      "Version": "637",
+      "Name": "net-snmp-devel"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202689147006",
+      "Version": "637",
+      "Name": "net-snmp"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202689147007",
+      "Version": "637",
+      "Name": "net-snmp-agent-libs"
+    },
+    {
       "ID": "oval:com.redhat.cve:obj:202692382001",
       "Version": "637",
       "Name": "usbredir-server"
@@ -17036,49 +17151,34 @@
       "Name": "usbredir-devel"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202692822001",
-      "Version": "637",
-      "Name": "libmodulemd"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202692822002",
-      "Version": "637",
-      "Name": "libmodulemd-devel"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202692822003",
-      "Version": "637",
-      "Name": "python3-libmodulemd"
-    },
-    {
       "ID": "oval:com.redhat.cve:obj:202692877001",
-      "Version": "637",
-      "Name": "jaxb-rngom"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202692877002",
-      "Version": "637",
-      "Name": "jaxb-xsom"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202692877003",
-      "Version": "637",
-      "Name": "jaxb-xjc"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202692877004",
       "Version": "637",
       "Name": "jaxb-relaxng-datatype"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202692877005",
+      "ID": "oval:com.redhat.cve:obj:202692877002",
       "Version": "637",
       "Name": "jaxb-txw2"
     },
     {
+      "ID": "oval:com.redhat.cve:obj:202692877003",
+      "Version": "637",
+      "Name": "jaxb-xsom"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202692877004",
+      "Version": "637",
+      "Name": "jaxb-xjc"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202692877005",
+      "Version": "637",
+      "Name": "jaxb-rngom"
+    },
+    {
       "ID": "oval:com.redhat.cve:obj:202692877006",
       "Version": "637",
-      "Name": "jaxb-core"
+      "Name": "jaxb-codemodel"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202692877007",
@@ -17088,7 +17188,7 @@
     {
       "ID": "oval:com.redhat.cve:obj:202692877008",
       "Version": "637",
-      "Name": "jaxb-codemodel"
+      "Name": "jaxb-core"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202693433001",
@@ -17146,6 +17246,16 @@
       "Name": "libstoragemgmt-smis-plugin"
     },
     {
+      "ID": "oval:com.redhat.cve:obj:202693515013",
+      "Version": "637",
+      "Name": "xorg-x11-server-Xwayland-devel"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202693515018",
+      "Version": "637",
+      "Name": "xorg-x11-server-Xwayland"
+    },
+    {
       "ID": "oval:com.redhat.cve:obj:202693544001",
       "Version": "637",
       "Name": "libXi"
@@ -17154,6 +17264,16 @@
       "ID": "oval:com.redhat.cve:obj:202693544002",
       "Version": "637",
       "Name": "libXi-devel"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202696516001",
+      "Version": "637",
+      "Name": "scap-security-guide"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202696516002",
+      "Version": "637",
+      "Name": "scap-security-guide-doc"
     },
     {
       "ID": "oval:com.redhat.rhba:obj:20228256001",
@@ -17631,6 +17751,76 @@
       "Name": "libwebp-devel"
     },
     {
+      "ID": "oval:com.redhat.rhsa:obj:20232120001",
+      "Version": "637",
+      "Name": "libreswan"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:20232166001",
+      "Version": "638",
+      "Name": "freeradius"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:20232166002",
+      "Version": "638",
+      "Name": "freeradius-devel"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:20232166003",
+      "Version": "638",
+      "Name": "freeradius-doc"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:20232166004",
+      "Version": "638",
+      "Name": "freeradius-krb5"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:20232166005",
+      "Version": "638",
+      "Name": "freeradius-ldap"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:20232166006",
+      "Version": "638",
+      "Name": "freeradius-mysql"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:20232166007",
+      "Version": "638",
+      "Name": "freeradius-perl"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:20232166008",
+      "Version": "638",
+      "Name": "freeradius-postgresql"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:20232166009",
+      "Version": "638",
+      "Name": "freeradius-rest"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:20232166010",
+      "Version": "638",
+      "Name": "freeradius-sqlite"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:20232166011",
+      "Version": "638",
+      "Name": "freeradius-unixODBC"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:20232166012",
+      "Version": "638",
+      "Name": "freeradius-utils"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:20232166013",
+      "Version": "638",
+      "Name": "python3-freeradius"
+    },
+    {
       "ID": "oval:com.redhat.rhsa:obj:20232234001",
       "Version": "639",
       "Name": "sysstat"
@@ -17669,41 +17859,6 @@
       "ID": "oval:com.redhat.rhsa:obj:20232417026",
       "Version": "639",
       "Name": "php-pecl-zip"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:20232444001",
-      "Version": "638",
-      "Name": "net-snmp"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:20232444002",
-      "Version": "638",
-      "Name": "net-snmp-agent-libs"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:20232444003",
-      "Version": "638",
-      "Name": "net-snmp-devel"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:20232444004",
-      "Version": "638",
-      "Name": "net-snmp-libs"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:20232444005",
-      "Version": "638",
-      "Name": "net-snmp-perl"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:20232444006",
-      "Version": "638",
-      "Name": "net-snmp-utils"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:20232444007",
-      "Version": "638",
-      "Name": "python3-net-snmp"
     },
     {
       "ID": "oval:com.redhat.rhsa:obj:20232487001",
@@ -17824,31 +17979,6 @@
       "ID": "oval:com.redhat.rhsa:obj:20234411001",
       "Version": "637",
       "Name": "cjose"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:20234708001",
-      "Version": "642",
-      "Name": "libdnf-plugin-subscription-manager"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:20234708002",
-      "Version": "642",
-      "Name": "python3-cloud-what"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:20234708003",
-      "Version": "642",
-      "Name": "python3-subscription-manager-rhsm"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:20234708004",
-      "Version": "642",
-      "Name": "subscription-manager"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:20234708005",
-      "Version": "642",
-      "Name": "subscription-manager-plugin-ostree"
     },
     {
       "ID": "oval:com.redhat.rhsa:obj:20235061001",
@@ -18516,6 +18646,11 @@
       "Name": "postfix-sqlite"
     },
     {
+      "ID": "oval:com.redhat.rhsa:obj:20249423001",
+      "Version": "639",
+      "Name": "python3-dns"
+    },
+    {
       "ID": "oval:com.redhat.rhsa:obj:20249424001",
       "Version": "639",
       "Name": "tpm2-tools"
@@ -18711,36 +18846,6 @@
       "Name": "xterm-resize"
     },
     {
-      "ID": "oval:com.redhat.rhsa:obj:202515018001",
-      "Version": "638",
-      "Name": "libudisks2"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:202515018002",
-      "Version": "638",
-      "Name": "libudisks2-devel"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:202515018003",
-      "Version": "638",
-      "Name": "udisks2"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:202515018004",
-      "Version": "638",
-      "Name": "udisks2-iscsi"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:202515018005",
-      "Version": "638",
-      "Name": "udisks2-lsm"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:202515018006",
-      "Version": "638",
-      "Name": "udisks2-lvm2"
-    },
-    {
       "ID": "oval:com.redhat.rhsa:obj:202515798005",
       "Version": "639",
       "Name": "kpatch-patch-5_14_0-570_39_1"
@@ -18821,6 +18926,11 @@
       "Name": "kpatch-patch-5_14_0-611_9_1"
     },
     {
+      "ID": "oval:com.redhat.rhsa:obj:202523739001",
+      "Version": "637",
+      "Name": "mod_md"
+    },
+    {
       "ID": "oval:com.redhat.rhsa:obj:20253048005",
       "Version": "637",
       "Name": "kpatch-patch-5_14_0-503_26_1"
@@ -18869,31 +18979,6 @@
       "ID": "oval:com.redhat.rhsa:obj:20259517001",
       "Version": "637",
       "Name": "perl-File-Find-Rule"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:20260493004",
-      "Version": "637",
-      "Name": "postgis"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:20260493005",
-      "Version": "637",
-      "Name": "postgis-client"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:20260493006",
-      "Version": "637",
-      "Name": "postgis-docs"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:20260493007",
-      "Version": "637",
-      "Name": "postgis-upgrade"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:20260493008",
-      "Version": "637",
-      "Name": "postgis-utils"
     },
     {
       "ID": "oval:com.redhat.rhsa:obj:20260771001",
@@ -18954,6 +19039,116 @@
       "ID": "oval:com.redhat.rhsa:obj:2026104735010",
       "Version": "639",
       "Name": "v8-13.6-devel"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026104787001",
+      "Version": "637",
+      "Name": "json-glib"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026104787002",
+      "Version": "637",
+      "Name": "json-glib-devel"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026105997001",
+      "Version": "637",
+      "Name": "libfontenc"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026105997002",
+      "Version": "637",
+      "Name": "libfontenc-devel"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026106006001",
+      "Version": "637",
+      "Name": "python3-markdown"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026106710001",
+      "Version": "637",
+      "Name": "clevis"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026106710002",
+      "Version": "637",
+      "Name": "clevis-dracut"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026106710003",
+      "Version": "637",
+      "Name": "clevis-luks"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026106710004",
+      "Version": "637",
+      "Name": "clevis-pin-pkcs11"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026106710005",
+      "Version": "637",
+      "Name": "clevis-systemd"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026106710006",
+      "Version": "637",
+      "Name": "clevis-udisks2"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026107906001",
+      "Version": "637",
+      "Name": "perl-HTTP-Date"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026109348001",
+      "Version": "637",
+      "Name": "libzstd"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026109348002",
+      "Version": "637",
+      "Name": "libzstd-devel"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026109348003",
+      "Version": "637",
+      "Name": "zstd"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026110569002",
+      "Version": "638",
+      "Name": "kpatch-patch-5_14_0-741_27_1"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026111464001",
+      "Version": "637",
+      "Name": "libluksmeta"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026111464002",
+      "Version": "637",
+      "Name": "libluksmeta-devel"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026111464003",
+      "Version": "637",
+      "Name": "luksmeta"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026112866001",
+      "Version": "638",
+      "Name": "gdm"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026112866002",
+      "Version": "638",
+      "Name": "gdm-devel"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026112866003",
+      "Version": "638",
+      "Name": "gdm-pam-extensions-devel"
     },
     {
       "ID": "oval:com.redhat.rhsa:obj:202614819001",
@@ -19039,11 +19234,6 @@
       "ID": "oval:com.redhat.rhsa:obj:20262042004",
       "Version": "639",
       "Name": "python3-brotli"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:202626297001",
-      "Version": "638",
-      "Name": "hplip"
     },
     {
       "ID": "oval:com.redhat.rhsa:obj:202626533001",
@@ -19421,16 +19611,6 @@
       "Name": "perl-XML-Parser"
     },
     {
-      "ID": "oval:com.redhat.rhsa:obj:202680663001",
-      "Version": "637",
-      "Name": "tftp"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:202680663002",
-      "Version": "637",
-      "Name": "tftp-server"
-    },
-    {
       "ID": "oval:com.redhat.rhsa:obj:202681452005",
       "Version": "638",
       "Name": "kpatch-patch-5_14_0-687_42_1"
@@ -19444,16 +19624,6 @@
       "ID": "oval:com.redhat.rhsa:obj:202681517002",
       "Version": "637",
       "Name": "gd-devel"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:202682882002",
-      "Version": "642",
-      "Name": "hplip-libs"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:202682882003",
-      "Version": "642",
-      "Name": "libsane-hpaio"
     },
     {
       "ID": "oval:com.redhat.rhsa:obj:202684588001",
@@ -19656,21 +19826,6 @@
       "Name": "bouncycastle"
     },
     {
-      "ID": "oval:com.redhat.unaffected:obj:202016125001",
-      "Version": "635",
-      "Name": "gdm"
-    },
-    {
-      "ID": "oval:com.redhat.unaffected:obj:202016125002",
-      "Version": "635",
-      "Name": "gdm-devel"
-    },
-    {
-      "ID": "oval:com.redhat.unaffected:obj:202016125003",
-      "Version": "635",
-      "Name": "gdm-pam-extensions-devel"
-    },
-    {
       "ID": "oval:com.redhat.unaffected:obj:202018032001",
       "Version": "635",
       "Name": "graphviz-python3"
@@ -19784,11 +19939,6 @@
       "ID": "oval:com.redhat.unaffected:obj:202036325002",
       "Version": "635",
       "Name": "jansson"
-    },
-    {
-      "ID": "oval:com.redhat.unaffected:obj:20206923003",
-      "Version": "635",
-      "Name": "hplip-common"
     },
     {
       "ID": "oval:com.redhat.unaffected:obj:20208184001",
@@ -19916,16 +20066,6 @@
       "Name": "libsepol-utils"
     },
     {
-      "ID": "oval:com.redhat.unaffected:obj:20213639001",
-      "Version": "635",
-      "Name": "mod_auth_mellon-diagnostics"
-    },
-    {
-      "ID": "oval:com.redhat.unaffected:obj:20213639002",
-      "Version": "635",
-      "Name": "mod_auth_mellon"
-    },
-    {
       "ID": "oval:com.redhat.unaffected:obj:202136770001",
       "Version": "635",
       "Name": "perl-Encode-devel"
@@ -20014,31 +20154,6 @@
       "ID": "oval:com.redhat.unaffected:obj:20214048012",
       "Version": "635",
       "Name": "openblas-devel"
-    },
-    {
-      "ID": "oval:com.redhat.unaffected:obj:20214122001",
-      "Version": "635",
-      "Name": "cryptsetup-libs"
-    },
-    {
-      "ID": "oval:com.redhat.unaffected:obj:20214122002",
-      "Version": "635",
-      "Name": "cryptsetup-devel"
-    },
-    {
-      "ID": "oval:com.redhat.unaffected:obj:20214122003",
-      "Version": "635",
-      "Name": "integritysetup"
-    },
-    {
-      "ID": "oval:com.redhat.unaffected:obj:20214122004",
-      "Version": "635",
-      "Name": "cryptsetup"
-    },
-    {
-      "ID": "oval:com.redhat.unaffected:obj:20214122005",
-      "Version": "635",
-      "Name": "veritysetup"
     },
     {
       "ID": "oval:com.redhat.unaffected:obj:202142523001",
@@ -20296,19 +20411,9 @@
       "Name": "rust-srpm-macros"
     },
     {
-      "ID": "oval:com.redhat.unaffected:obj:202435195003",
-      "Version": "635",
-      "Name": "scap-security-guide-doc"
-    },
-    {
-      "ID": "oval:com.redhat.unaffected:obj:202435195005",
-      "Version": "635",
-      "Name": "scap-security-guide"
-    },
-    {
       "ID": "oval:com.redhat.unaffected:obj:202435325001",
       "Version": "635",
-      "Name": "libyaml"
+      "Name": "libyaml-devel"
     },
     {
       "ID": "oval:com.redhat.unaffected:obj:202435325002",
@@ -20318,7 +20423,7 @@
     {
       "ID": "oval:com.redhat.unaffected:obj:202435325003",
       "Version": "635",
-      "Name": "libyaml-devel"
+      "Name": "libyaml"
     },
     {
       "ID": "oval:com.redhat.unaffected:obj:202436600001",
@@ -20343,22 +20448,22 @@
     {
       "ID": "oval:com.redhat.unaffected:obj:20246345001",
       "Version": "635",
-      "Name": "python3.11-setuptools-rust"
+      "Name": "python3-setuptools_scm"
     },
     {
       "ID": "oval:com.redhat.unaffected:obj:20246345002",
       "Version": "635",
-      "Name": "python3-setuptools_scm+toml"
+      "Name": "python3.12-setuptools-rust"
     },
     {
       "ID": "oval:com.redhat.unaffected:obj:20246345003",
       "Version": "635",
-      "Name": "python3-setuptools_scm"
+      "Name": "python3-setuptools_scm+toml"
     },
     {
       "ID": "oval:com.redhat.unaffected:obj:20246345004",
       "Version": "635",
-      "Name": "python3.12-setuptools-rust"
+      "Name": "python3.11-setuptools-rust"
     },
     {
       "ID": "oval:com.redhat.unaffected:obj:20246655001",
@@ -20431,12 +20536,12 @@
       "Name": "python3-ply"
     },
     {
-      "ID": "oval:com.redhat.unaffected:obj:2026102010001",
+      "ID": "oval:com.redhat.unaffected:obj:2026102010004",
       "Version": "635",
       "Name": "gcc-toolset-16"
     },
     {
-      "ID": "oval:com.redhat.unaffected:obj:2026102010002",
+      "ID": "oval:com.redhat.unaffected:obj:2026102010032",
       "Version": "635",
       "Name": "gcc-toolset-16-runtime"
     },
@@ -20471,9 +20576,19 @@
       "Name": "perl-Mozilla-CA"
     },
     {
-      "ID": "oval:com.redhat.unaffected:obj:2026130506001",
+      "ID": "oval:com.redhat.unaffected:obj:2026130505001",
       "Version": "635",
       "Name": "virglrenderer"
+    },
+    {
+      "ID": "oval:com.redhat.unaffected:obj:2026141380001",
+      "Version": "635",
+      "Name": "telnet"
+    },
+    {
+      "ID": "oval:com.redhat.unaffected:obj:2026141380002",
+      "Version": "635",
+      "Name": "telnet-server"
     },
     {
       "ID": "oval:com.redhat.unaffected:obj:202618495001",
@@ -20703,27 +20818,27 @@
     {
       "ID": "oval:com.redhat.unaffected:obj:202624049002",
       "Version": "635",
-      "Name": "python3.14-setuptools"
+      "Name": "python-wheel"
     },
     {
       "ID": "oval:com.redhat.unaffected:obj:202624049003",
       "Version": "635",
-      "Name": "python3.14-setuptools-wheel"
+      "Name": "python3.14-setuptools"
     },
     {
       "ID": "oval:com.redhat.unaffected:obj:202624049004",
+      "Version": "635",
+      "Name": "python3.11-wheel"
+    },
+    {
+      "ID": "oval:com.redhat.unaffected:obj:202624049005",
       "Version": "635",
       "Name": "python3.11-wheel-wheel"
     },
     {
       "ID": "oval:com.redhat.unaffected:obj:202624049006",
       "Version": "635",
-      "Name": "python3.11-wheel"
-    },
-    {
-      "ID": "oval:com.redhat.unaffected:obj:202624049007",
-      "Version": "635",
-      "Name": "python-wheel"
+      "Name": "python3.14-setuptools-wheel"
     },
     {
       "ID": "oval:com.redhat.unaffected:obj:202624260001",

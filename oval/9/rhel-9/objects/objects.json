@@ -1326,6 +1326,111 @@
       "Name": "oci-delta"
     },
     {
+      "ID": "oval:com.redhat.rhba:obj:202699646001",
+      "Version": "637",
+      "Name": "python3.14"
+    },
+    {
+      "ID": "oval:com.redhat.rhba:obj:202699646002",
+      "Version": "637",
+      "Name": "python3.14-debug"
+    },
+    {
+      "ID": "oval:com.redhat.rhba:obj:202699646003",
+      "Version": "637",
+      "Name": "python3.14-devel"
+    },
+    {
+      "ID": "oval:com.redhat.rhba:obj:202699646004",
+      "Version": "637",
+      "Name": "python3.14-freethreading"
+    },
+    {
+      "ID": "oval:com.redhat.rhba:obj:202699646005",
+      "Version": "637",
+      "Name": "python3.14-freethreading-debug"
+    },
+    {
+      "ID": "oval:com.redhat.rhba:obj:202699646006",
+      "Version": "637",
+      "Name": "python3.14-freethreading-devel"
+    },
+    {
+      "ID": "oval:com.redhat.rhba:obj:202699646007",
+      "Version": "637",
+      "Name": "python3.14-freethreading-idle"
+    },
+    {
+      "ID": "oval:com.redhat.rhba:obj:202699646008",
+      "Version": "637",
+      "Name": "python3.14-freethreading-libs"
+    },
+    {
+      "ID": "oval:com.redhat.rhba:obj:202699646009",
+      "Version": "637",
+      "Name": "python3.14-freethreading-test"
+    },
+    {
+      "ID": "oval:com.redhat.rhba:obj:202699646010",
+      "Version": "637",
+      "Name": "python3.14-freethreading-tkinter"
+    },
+    {
+      "ID": "oval:com.redhat.rhba:obj:202699646011",
+      "Version": "637",
+      "Name": "python3.14-idle"
+    },
+    {
+      "ID": "oval:com.redhat.rhba:obj:202699646012",
+      "Version": "637",
+      "Name": "python3.14-libs"
+    },
+    {
+      "ID": "oval:com.redhat.rhba:obj:202699646013",
+      "Version": "637",
+      "Name": "python3.14-test"
+    },
+    {
+      "ID": "oval:com.redhat.rhba:obj:202699646014",
+      "Version": "637",
+      "Name": "python3.14-tkinter"
+    },
+    {
+      "ID": "oval:com.redhat.rhba:obj:202699648001",
+      "Version": "637",
+      "Name": "python3.12"
+    },
+    {
+      "ID": "oval:com.redhat.rhba:obj:202699648002",
+      "Version": "637",
+      "Name": "python3.12-debug"
+    },
+    {
+      "ID": "oval:com.redhat.rhba:obj:202699648003",
+      "Version": "637",
+      "Name": "python3.12-devel"
+    },
+    {
+      "ID": "oval:com.redhat.rhba:obj:202699648004",
+      "Version": "637",
+      "Name": "python3.12-idle"
+    },
+    {
+      "ID": "oval:com.redhat.rhba:obj:202699648005",
+      "Version": "637",
+      "Name": "python3.12-libs"
+    },
+    {
+      "ID": "oval:com.redhat.rhba:obj:202699648006",
+      "Version": "637",
+      "Name": "python3.12-test"
+    },
+    {
+      "ID": "oval:com.redhat.rhba:obj:202699648007",
+      "Version": "637",
+      "Name": "python3.12-tkinter"
+    },
+    {
       "ID": "oval:com.redhat.rhea:obj:20236562001",
       "Version": "637",
       "Name": "nginx"
@@ -10221,41 +10326,6 @@
       "Name": "rubygem-pg-doc"
     },
     {
-      "ID": "oval:com.redhat.rhsa:obj:202410978001",
-      "Version": "638",
-      "Name": "python3.12"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:202410978002",
-      "Version": "638",
-      "Name": "python3.12-debug"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:202410978003",
-      "Version": "638",
-      "Name": "python3.12-devel"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:202410978004",
-      "Version": "638",
-      "Name": "python3.12-idle"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:202410978005",
-      "Version": "638",
-      "Name": "python3.12-libs"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:202410978006",
-      "Version": "638",
-      "Name": "python3.12-test"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:202410978007",
-      "Version": "638",
-      "Name": "python3.12-tkinter"
-    },
-    {
       "ID": "oval:com.redhat.rhsa:obj:202411123001",
       "Version": "638",
       "Name": "gstreamer1-plugins-base"
@@ -13566,6 +13636,11 @@
       "Name": "python3-urwid"
     },
     {
+      "ID": "oval:com.redhat.rhsa:obj:2026104711036",
+      "Version": "638",
+      "Name": "fence-agents-nutanix-ahv"
+    },
+    {
       "ID": "oval:com.redhat.rhsa:obj:2026104732001",
       "Version": "637",
       "Name": "python3-pyasn1"
@@ -13574,6 +13649,11 @@
       "ID": "oval:com.redhat.rhsa:obj:2026104732002",
       "Version": "637",
       "Name": "python3-pyasn1-modules"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026104733010",
+      "Version": "639",
+      "Name": "v8-14.6-devel"
     },
     {
       "ID": "oval:com.redhat.rhsa:obj:2026104735010",
@@ -13589,6 +13669,431 @@
       "ID": "oval:com.redhat.rhsa:obj:2026104758002",
       "Version": "637",
       "Name": "perl-Net-DNS-Nameserver"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026104787001",
+      "Version": "637",
+      "Name": "json-glib"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026104787002",
+      "Version": "637",
+      "Name": "json-glib-devel"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026105997001",
+      "Version": "637",
+      "Name": "libfontenc"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026105997002",
+      "Version": "637",
+      "Name": "libfontenc-devel"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026106006001",
+      "Version": "637",
+      "Name": "python3-markdown"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026106115001",
+      "Version": "637",
+      "Name": "aopalliance"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026106115002",
+      "Version": "637",
+      "Name": "apache-commons-cli"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026106115003",
+      "Version": "637",
+      "Name": "apache-commons-codec"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026106115004",
+      "Version": "637",
+      "Name": "apache-commons-io"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026106115005",
+      "Version": "637",
+      "Name": "atinject"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026106115006",
+      "Version": "637",
+      "Name": "google-guice"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026106115007",
+      "Version": "637",
+      "Name": "guava"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026106115008",
+      "Version": "637",
+      "Name": "httpcomponents-client"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026106115009",
+      "Version": "637",
+      "Name": "httpcomponents-core"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026106115010",
+      "Version": "637",
+      "Name": "jakarta-annotations"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026106115011",
+      "Version": "637",
+      "Name": "jansi"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026106115012",
+      "Version": "637",
+      "Name": "jcl-over-slf4j"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026106115013",
+      "Version": "637",
+      "Name": "jsr-305"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026106115014",
+      "Version": "637",
+      "Name": "maven"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026106115015",
+      "Version": "637",
+      "Name": "maven-lib"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026106115016",
+      "Version": "637",
+      "Name": "maven-openjdk11"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026106115017",
+      "Version": "637",
+      "Name": "maven-openjdk17"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026106115018",
+      "Version": "637",
+      "Name": "maven-openjdk21"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026106115019",
+      "Version": "637",
+      "Name": "maven-openjdk25"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026106115020",
+      "Version": "637",
+      "Name": "maven-openjdk8"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026106115021",
+      "Version": "637",
+      "Name": "maven-resolver"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026106115022",
+      "Version": "637",
+      "Name": "maven-shared-utils"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026106115023",
+      "Version": "637",
+      "Name": "maven-unbound"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026106115024",
+      "Version": "637",
+      "Name": "maven-wagon"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026106115025",
+      "Version": "637",
+      "Name": "plexus-cipher"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026106115026",
+      "Version": "637",
+      "Name": "plexus-classworlds"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026106115027",
+      "Version": "637",
+      "Name": "plexus-containers-component-annotations"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026106115028",
+      "Version": "637",
+      "Name": "plexus-interpolation"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026106115029",
+      "Version": "637",
+      "Name": "plexus-sec-dispatcher"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026106115030",
+      "Version": "637",
+      "Name": "plexus-utils"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026106115031",
+      "Version": "637",
+      "Name": "sisu"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026106115032",
+      "Version": "637",
+      "Name": "slf4j"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026106120001",
+      "Version": "637",
+      "Name": "libmodulemd"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026106120002",
+      "Version": "637",
+      "Name": "libmodulemd-devel"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026106120003",
+      "Version": "637",
+      "Name": "python3-libmodulemd"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026106710001",
+      "Version": "637",
+      "Name": "clevis"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026106710002",
+      "Version": "637",
+      "Name": "clevis-dracut"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026106710003",
+      "Version": "637",
+      "Name": "clevis-luks"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026106710004",
+      "Version": "637",
+      "Name": "clevis-pin-pkcs11"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026106710005",
+      "Version": "637",
+      "Name": "clevis-systemd"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026106710006",
+      "Version": "637",
+      "Name": "clevis-udisks2"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026106714001",
+      "Version": "637",
+      "Name": "frr10"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026106714002",
+      "Version": "637",
+      "Name": "frr10-selinux"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026106861001",
+      "Version": "639",
+      "Name": "insights-core"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026106861002",
+      "Version": "639",
+      "Name": "insights-core-selinux"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026107496001",
+      "Version": "639",
+      "Name": "postgresql-odbc"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026107906001",
+      "Version": "637",
+      "Name": "perl-HTTP-Date"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026107909001",
+      "Version": "637",
+      "Name": "perl-Text-CSV_XS"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026109348001",
+      "Version": "637",
+      "Name": "libzstd"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026109348002",
+      "Version": "637",
+      "Name": "libzstd-devel"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026109348003",
+      "Version": "637",
+      "Name": "zstd"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026109890001",
+      "Version": "637",
+      "Name": "iscsi-initiator-utils"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026109890002",
+      "Version": "637",
+      "Name": "iscsi-initiator-utils-iscsiuio"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026109890003",
+      "Version": "637",
+      "Name": "python3-iscsi-initiator-utils"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026110564003",
+      "Version": "641",
+      "Name": "valkey-rdma"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026110569002",
+      "Version": "638",
+      "Name": "kpatch-patch-5_14_0-741_27_1"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026110677001",
+      "Version": "637",
+      "Name": "netpbm"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026110677002",
+      "Version": "637",
+      "Name": "netpbm-devel"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026110677003",
+      "Version": "637",
+      "Name": "netpbm-doc"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026110677004",
+      "Version": "637",
+      "Name": "netpbm-progs"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026111464001",
+      "Version": "637",
+      "Name": "libluksmeta"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026111464002",
+      "Version": "637",
+      "Name": "libluksmeta-devel"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026111464003",
+      "Version": "637",
+      "Name": "luksmeta"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026112623001",
+      "Version": "638",
+      "Name": "aspnetcore-runtime-11.0"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026112623002",
+      "Version": "638",
+      "Name": "aspnetcore-runtime-dbg-11.0"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026112623003",
+      "Version": "638",
+      "Name": "aspnetcore-targeting-pack-11.0"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026112623004",
+      "Version": "638",
+      "Name": "dotnet-apphost-pack-11.0"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026112623006",
+      "Version": "638",
+      "Name": "dotnet-hostfxr-11.0"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026112623007",
+      "Version": "638",
+      "Name": "dotnet-runtime-11.0"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026112623008",
+      "Version": "638",
+      "Name": "dotnet-runtime-dbg-11.0"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026112623009",
+      "Version": "638",
+      "Name": "dotnet-sdk-11.0"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026112623010",
+      "Version": "638",
+      "Name": "dotnet-sdk-11.0-source-built-artifacts"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026112623011",
+      "Version": "638",
+      "Name": "dotnet-sdk-aot-11.0"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026112623012",
+      "Version": "638",
+      "Name": "dotnet-sdk-dbg-11.0"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026112623013",
+      "Version": "638",
+      "Name": "dotnet-targeting-pack-11.0"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026112623014",
+      "Version": "638",
+      "Name": "dotnet-templates-11.0"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026112760001",
+      "Version": "639",
+      "Name": "image-builder"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026112866001",
+      "Version": "638",
+      "Name": "gdm"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026112866002",
+      "Version": "638",
+      "Name": "gdm-devel"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026112866003",
+      "Version": "638",
+      "Name": "gdm-pam-extensions-devel"
     },
     {
       "ID": "oval:com.redhat.rhsa:obj:202611504001",
@@ -13621,9 +14126,9 @@
       "Name": "PackageKit-gtk3-module"
     },
     {
-      "ID": "oval:com.redhat.rhsa:obj:20261239036",
+      "ID": "oval:com.redhat.rhsa:obj:2026115469001",
       "Version": "637",
-      "Name": "fence-agents-nutanix-ahv"
+      "Name": "patch"
     },
     {
       "ID": "oval:com.redhat.rhsa:obj:20261359001",
@@ -13644,11 +14149,6 @@
       "ID": "oval:com.redhat.rhsa:obj:20261359004",
       "Version": "637",
       "Name": "gcc-toolset-15-binutils-gprofng"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:202613671001",
-      "Version": "638",
-      "Name": "image-builder"
     },
     {
       "ID": "oval:com.redhat.rhsa:obj:202614819001",
@@ -13704,21 +14204,6 @@
       "ID": "oval:com.redhat.rhsa:obj:202618599005",
       "Version": "638",
       "Name": "p11-kit-trust"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:202618824001",
-      "Version": "637",
-      "Name": "libluksmeta"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:202618824002",
-      "Version": "637",
-      "Name": "libluksmeta-devel"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:202618824003",
-      "Version": "637",
-      "Name": "luksmeta"
     },
     {
       "ID": "oval:com.redhat.rhsa:obj:202618868001",
@@ -13831,76 +14316,6 @@
       "Name": "uuidd"
     },
     {
-      "ID": "oval:com.redhat.rhsa:obj:202619176001",
-      "Version": "639",
-      "Name": "python3.14"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:202619176002",
-      "Version": "639",
-      "Name": "python3.14-debug"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:202619176003",
-      "Version": "639",
-      "Name": "python3.14-devel"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:202619176004",
-      "Version": "639",
-      "Name": "python3.14-freethreading"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:202619176005",
-      "Version": "639",
-      "Name": "python3.14-freethreading-debug"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:202619176006",
-      "Version": "639",
-      "Name": "python3.14-freethreading-devel"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:202619176007",
-      "Version": "639",
-      "Name": "python3.14-freethreading-idle"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:202619176008",
-      "Version": "639",
-      "Name": "python3.14-freethreading-libs"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:202619176009",
-      "Version": "639",
-      "Name": "python3.14-freethreading-test"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:202619176010",
-      "Version": "639",
-      "Name": "python3.14-freethreading-tkinter"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:202619176011",
-      "Version": "639",
-      "Name": "python3.14-idle"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:202619176012",
-      "Version": "639",
-      "Name": "python3.14-libs"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:202619176013",
-      "Version": "639",
-      "Name": "python3.14-test"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:202619176014",
-      "Version": "639",
-      "Name": "python3.14-tkinter"
-    },
-    {
       "ID": "oval:com.redhat.rhsa:obj:202619178001",
       "Version": "640",
       "Name": "crun"
@@ -13914,11 +14329,6 @@
       "ID": "oval:com.redhat.rhsa:obj:202619357007",
       "Version": "637",
       "Name": "krb5-xrealmauthz"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:202619366001",
-      "Version": "637",
-      "Name": "python3-markdown"
     },
     {
       "ID": "oval:com.redhat.rhsa:obj:202619367001",
@@ -13969,16 +14379,6 @@
       "ID": "oval:com.redhat.rhsa:obj:202622553002",
       "Version": "638",
       "Name": "libexif-devel"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:202624370001",
-      "Version": "637",
-      "Name": "frr10"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:202624370002",
-      "Version": "637",
-      "Name": "frr10-selinux"
     },
     {
       "ID": "oval:com.redhat.rhsa:obj:202625049024",
@@ -14204,166 +14604,6 @@
       "ID": "oval:com.redhat.rhsa:obj:202638497004",
       "Version": "637",
       "Name": "gegl04-tools"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:202638500001",
-      "Version": "637",
-      "Name": "aopalliance"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:202638500002",
-      "Version": "637",
-      "Name": "apache-commons-cli"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:202638500003",
-      "Version": "637",
-      "Name": "apache-commons-codec"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:202638500004",
-      "Version": "637",
-      "Name": "apache-commons-io"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:202638500005",
-      "Version": "637",
-      "Name": "atinject"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:202638500006",
-      "Version": "637",
-      "Name": "google-guice"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:202638500007",
-      "Version": "637",
-      "Name": "guava"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:202638500008",
-      "Version": "637",
-      "Name": "httpcomponents-client"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:202638500009",
-      "Version": "637",
-      "Name": "httpcomponents-core"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:202638500010",
-      "Version": "637",
-      "Name": "jakarta-annotations"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:202638500011",
-      "Version": "637",
-      "Name": "jansi"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:202638500012",
-      "Version": "637",
-      "Name": "jcl-over-slf4j"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:202638500013",
-      "Version": "637",
-      "Name": "jsr-305"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:202638500014",
-      "Version": "637",
-      "Name": "maven"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:202638500015",
-      "Version": "637",
-      "Name": "maven-lib"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:202638500016",
-      "Version": "637",
-      "Name": "maven-openjdk11"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:202638500017",
-      "Version": "637",
-      "Name": "maven-openjdk17"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:202638500018",
-      "Version": "637",
-      "Name": "maven-openjdk21"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:202638500019",
-      "Version": "637",
-      "Name": "maven-openjdk25"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:202638500020",
-      "Version": "637",
-      "Name": "maven-openjdk8"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:202638500021",
-      "Version": "637",
-      "Name": "maven-resolver"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:202638500022",
-      "Version": "637",
-      "Name": "maven-shared-utils"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:202638500023",
-      "Version": "637",
-      "Name": "maven-unbound"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:202638500024",
-      "Version": "637",
-      "Name": "maven-wagon"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:202638500025",
-      "Version": "637",
-      "Name": "plexus-cipher"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:202638500026",
-      "Version": "637",
-      "Name": "plexus-classworlds"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:202638500027",
-      "Version": "637",
-      "Name": "plexus-containers-component-annotations"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:202638500028",
-      "Version": "637",
-      "Name": "plexus-interpolation"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:202638500029",
-      "Version": "637",
-      "Name": "plexus-sec-dispatcher"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:202638500030",
-      "Version": "637",
-      "Name": "plexus-utils"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:202638500031",
-      "Version": "637",
-      "Name": "sisu"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:202638500032",
-      "Version": "637",
-      "Name": "slf4j"
     },
     {
       "ID": "oval:com.redhat.rhsa:obj:202638512001",
@@ -14629,21 +14869,6 @@
       "ID": "oval:com.redhat.rhsa:obj:202650141003",
       "Version": "639",
       "Name": "sg3_utils-libs"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:202653844001",
-      "Version": "637",
-      "Name": "iscsi-initiator-utils"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:202653844002",
-      "Version": "637",
-      "Name": "iscsi-initiator-utils-iscsiuio"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:202653844003",
-      "Version": "637",
-      "Name": "python3-iscsi-initiator-utils"
     },
     {
       "ID": "oval:com.redhat.rhsa:obj:202653847001",
@@ -15126,11 +15351,6 @@
       "Name": "cockpit-podman"
     },
     {
-      "ID": "oval:com.redhat.rhsa:obj:202697855010",
-      "Version": "641",
-      "Name": "v8-14.6-devel"
-    },
-    {
       "ID": "oval:com.redhat.rhsa:obj:202697867001",
       "Version": "640",
       "Name": "sos"
@@ -15356,71 +15576,6 @@
       "Name": "qt5-qtdeclarative-static"
     },
     {
-      "ID": "oval:com.redhat.rhsa:obj:202699170001",
-      "Version": "638",
-      "Name": "aspnetcore-runtime-11.0"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:202699170002",
-      "Version": "638",
-      "Name": "aspnetcore-runtime-dbg-11.0"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:202699170003",
-      "Version": "638",
-      "Name": "aspnetcore-targeting-pack-11.0"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:202699170004",
-      "Version": "638",
-      "Name": "dotnet-apphost-pack-11.0"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:202699170006",
-      "Version": "638",
-      "Name": "dotnet-hostfxr-11.0"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:202699170007",
-      "Version": "638",
-      "Name": "dotnet-runtime-11.0"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:202699170008",
-      "Version": "638",
-      "Name": "dotnet-runtime-dbg-11.0"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:202699170009",
-      "Version": "638",
-      "Name": "dotnet-sdk-11.0"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:202699170010",
-      "Version": "638",
-      "Name": "dotnet-sdk-11.0-source-built-artifacts"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:202699170011",
-      "Version": "638",
-      "Name": "dotnet-sdk-aot-11.0"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:202699170012",
-      "Version": "638",
-      "Name": "dotnet-sdk-dbg-11.0"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:202699170013",
-      "Version": "638",
-      "Name": "dotnet-targeting-pack-11.0"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:202699170014",
-      "Version": "638",
-      "Name": "dotnet-templates-11.0"
-    },
-    {
       "ID": "oval:com.redhat.rhsa:obj:202699215001",
       "Version": "637",
       "Name": "perl-CGI"
@@ -15628,7 +15783,7 @@
       }
     },
     {
-      "ID": "oval:com.redhat.rhsa:obj:202638500033",
+      "ID": "oval:com.redhat.rhsa:obj:2026106115033",
       "Version": "637",
       "Filepath": {
         "Text": "/etc/dnf/modules.d/maven.module",

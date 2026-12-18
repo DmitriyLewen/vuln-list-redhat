@@ -5063,12 +5063,12 @@
     {
       "ID": "oval:com.redhat.cve:obj:202137533001",
       "Version": "637",
-      "Name": "rh-maven36-apache-commons-net"
+      "Name": "rh-maven36-apache-commons-net-javadoc"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202137533002",
       "Version": "637",
-      "Name": "rh-maven36-apache-commons-net-javadoc"
+      "Name": "rh-maven36-apache-commons-net"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202137714001",
@@ -5103,32 +5103,32 @@
     {
       "ID": "oval:com.redhat.cve:obj:202225883001",
       "Version": "637",
-      "Name": "rh-nodejs14-nodejs-full-i18n"
+      "Name": "rh-nodejs14-nodejs"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202225883002",
       "Version": "637",
-      "Name": "rh-nodejs14-nodejs"
+      "Name": "rh-nodejs14-nodejs-docs"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202225883003",
       "Version": "637",
-      "Name": "rh-nodejs14-nodejs-devel"
+      "Name": "rh-nodejs14-npm"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202225883004",
       "Version": "637",
-      "Name": "rh-nodejs14-nodejs-docs"
+      "Name": "rh-nodejs14-nodejs-nodemon"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202225883005",
       "Version": "637",
-      "Name": "rh-nodejs14-nodejs-nodemon"
+      "Name": "rh-nodejs14-nodejs-full-i18n"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202225883006",
       "Version": "637",
-      "Name": "rh-nodejs14-npm"
+      "Name": "rh-nodejs14-nodejs-devel"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202231081001",
@@ -8011,7 +8011,7 @@
       "Name": "rh-python34-python-bson"
     },
     {
-      "ID": "oval:com.redhat.unaffected:obj:20137440013",
+      "ID": "oval:com.redhat.unaffected:obj:20137440011",
       "Version": "635",
       "Name": "rh-python34-python-setuptools"
     },

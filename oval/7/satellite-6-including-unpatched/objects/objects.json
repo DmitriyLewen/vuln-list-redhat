@@ -218,12 +218,12 @@
     {
       "ID": "oval:com.redhat.cve:obj:201925781001",
       "Version": "637",
-      "Name": "python-markdown"
+      "Name": "python3-markdown"
     },
     {
       "ID": "oval:com.redhat.cve:obj:201925781002",
       "Version": "637",
-      "Name": "python3-markdown"
+      "Name": "python-markdown"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202010108001",
@@ -403,17 +403,17 @@
     {
       "ID": "oval:com.redhat.cve:obj:202224785001",
       "Version": "637",
-      "Name": "qpid-dispatch-router"
+      "Name": "qpid-dispatch-tools"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202224785002",
       "Version": "637",
-      "Name": "qpid-dispatch-tools"
+      "Name": "qpid-dispatch"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202224785003",
       "Version": "637",
-      "Name": "qpid-dispatch"
+      "Name": "qpid-dispatch-router"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202224836001",
@@ -558,37 +558,37 @@
     {
       "ID": "oval:com.redhat.cve:obj:202240896001",
       "Version": "637",
-      "Name": "python3-pygments"
+      "Name": "python-pygments"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202240896002",
       "Version": "637",
-      "Name": "python-pygments"
+      "Name": "python3-pygments"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202240899001",
       "Version": "637",
-      "Name": "python-future"
+      "Name": "python3-future"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202240899002",
       "Version": "637",
-      "Name": "python3-future"
+      "Name": "python2-future"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202240899003",
       "Version": "637",
-      "Name": "future"
+      "Name": "python-future"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202240899004",
       "Version": "637",
-      "Name": "python2-future"
+      "Name": "future"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202241717001",
       "Version": "637",
-      "Name": "foreman_ygg_worker"
+      "Name": "yggdrasil"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202241717002",
@@ -598,7 +598,7 @@
     {
       "ID": "oval:com.redhat.cve:obj:202241717003",
       "Version": "637",
-      "Name": "yggdrasil"
+      "Name": "foreman_ygg_worker"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202244566001",
@@ -671,7 +671,7 @@
       "Name": "satellite_client_6/yggdrasil"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202339325004",
+      "ID": "oval:com.redhat.cve:obj:202339325002",
       "Version": "637",
       "Name": "satellite_client_6/foreman_ygg_worker"
     },
@@ -698,12 +698,12 @@
     {
       "ID": "oval:com.redhat.cve:obj:202344270002",
       "Version": "637",
-      "Name": "nodejs-css-minimizer-webpack-plugin"
+      "Name": "nodejs-optimize-css-assets-webpack-plugin"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202344270003",
       "Version": "637",
-      "Name": "nodejs-optimize-css-assets-webpack-plugin"
+      "Name": "nodejs-css-minimizer-webpack-plugin"
     },
     {
       "ID": "oval:com.redhat.cve:obj:20234785001",
@@ -748,12 +748,12 @@
     {
       "ID": "oval:com.redhat.cve:obj:202412224001",
       "Version": "637",
-      "Name": "python3.12-maturin"
+      "Name": "python-maturin"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202412224002",
       "Version": "637",
-      "Name": "python-maturin"
+      "Name": "python3.12-maturin"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202412801001",
@@ -953,47 +953,47 @@
     {
       "ID": "oval:com.redhat.cve:obj:20249355002",
       "Version": "637",
-      "Name": "qpid-proton-c-docs"
+      "Name": "qpid-proton-cpp"
     },
     {
       "ID": "oval:com.redhat.cve:obj:20249355003",
       "Version": "637",
-      "Name": "rubygem-qpid_proton"
+      "Name": "qpid-proton-c-docs"
     },
     {
       "ID": "oval:com.redhat.cve:obj:20249355004",
       "Version": "637",
-      "Name": "python-qpid-proton"
+      "Name": "qpid-proton-c-devel"
     },
     {
       "ID": "oval:com.redhat.cve:obj:20249355005",
       "Version": "637",
-      "Name": "qpid-proton-c-devel"
+      "Name": "qpid-proton-cpp-docs"
     },
     {
       "ID": "oval:com.redhat.cve:obj:20249355006",
       "Version": "637",
-      "Name": "qpid-proton-c"
+      "Name": "qpid-proton"
     },
     {
       "ID": "oval:com.redhat.cve:obj:20249355007",
       "Version": "637",
-      "Name": "qpid-proton-cpp-docs"
+      "Name": "qpid-proton-c"
     },
     {
       "ID": "oval:com.redhat.cve:obj:20249355008",
       "Version": "637",
-      "Name": "qpid-proton-cpp"
+      "Name": "rubygem-qpid_proton"
     },
     {
       "ID": "oval:com.redhat.cve:obj:20249355009",
       "Version": "637",
-      "Name": "qpid-proton"
+      "Name": "qpid-proton-cpp-devel"
     },
     {
       "ID": "oval:com.redhat.cve:obj:20249355010",
       "Version": "637",
-      "Name": "qpid-proton-cpp-devel"
+      "Name": "python-qpid-proton"
     },
     {
       "ID": "oval:com.redhat.cve:obj:20249355011",
@@ -1013,62 +1013,62 @@
     {
       "ID": "oval:com.redhat.cve:obj:202513465001",
       "Version": "637",
-      "Name": "satellite/iop-advisor-frontend-rhel9"
+      "Name": "satellite/iop-host-inventory-frontend-rhel9"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202513465002",
       "Version": "637",
-      "Name": "nodejs-patternfly-react"
+      "Name": "nodejs-babel-preset-env"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202513465003",
       "Version": "637",
-      "Name": "nodejs-patternfly-react-charts"
+      "Name": "nodejs-babel-plugin-transform-class-properties"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202513465004",
       "Version": "637",
-      "Name": "nodejs-babel-plugin-transform-class-properties"
+      "Name": "nodejs-patternfly-react-extensions"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202513465005",
       "Version": "637",
-      "Name": "nodejs-babel-preset-env"
+      "Name": "nodejs-openshift-dynamic-plugin-sdk"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202513465006",
       "Version": "637",
-      "Name": "nodejs-yup"
+      "Name": "nodejs-patternfly-react-charts"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202513465007",
       "Version": "637",
-      "Name": "satellite/iop-remediations-rhel9"
+      "Name": "satellite/iop-advisor-frontend-rhel9"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202513465008",
       "Version": "637",
-      "Name": "satellite/iop-host-inventory-frontend-rhel9"
+      "Name": "nodejs-yup"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202513465009",
       "Version": "637",
-      "Name": "nodejs-formik"
+      "Name": "nodejs-patternfly-react"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202513465010",
       "Version": "637",
-      "Name": "satellite/iop-vulnerability-frontend-rhel9"
+      "Name": "nodejs-formik"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202513465011",
       "Version": "637",
-      "Name": "nodejs-patternfly-react-extensions"
+      "Name": "satellite/iop-vulnerability-frontend-rhel9"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202513465012",
       "Version": "637",
-      "Name": "nodejs-openshift-dynamic-plugin-sdk"
+      "Name": "satellite/iop-remediations-rhel9"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202515444001",
@@ -1098,12 +1098,12 @@
     {
       "ID": "oval:com.redhat.cve:obj:202545768001",
       "Version": "637",
-      "Name": "python3-pyjwt"
+      "Name": "python-pyjwt"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202545768002",
       "Version": "637",
-      "Name": "python-pyjwt"
+      "Name": "python3-pyjwt"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202547273001",
@@ -1111,7 +1111,7 @@
       "Name": "satellite/iop-advisor-engine-rhel9"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202558186003",
+      "ID": "oval:com.redhat.cve:obj:202558186001",
       "Version": "637",
       "Name": "satellite/iop-ingress-rhel9"
     },
@@ -1138,12 +1138,12 @@
     {
       "ID": "oval:com.redhat.cve:obj:202562718001",
       "Version": "637",
-      "Name": "redhat-user-workloads/iop-advisor-frontend-sat-6-18"
+      "Name": "redhat-user-workloads/iop-host-inventory-frontend-sat-6-18"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202562718002",
       "Version": "637",
-      "Name": "redhat-user-workloads/iop-host-inventory-frontend-sat-6-18"
+      "Name": "redhat-user-workloads/iop-advisor-frontend-sat-6-18"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202562727002",
@@ -1196,17 +1196,12 @@
       "Name": "tfm-rubygem-amazing_print"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202571406001",
-      "Version": "637",
-      "Name": "rubygem-nokogiri"
-    },
-    {
       "ID": "oval:com.redhat.cve:obj:20260980001",
       "Version": "637",
       "Name": "rubygem-rubyipmi"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:2026100689004",
+      "ID": "oval:com.redhat.cve:obj:2026100689001",
       "Version": "637",
       "Name": "python3.12-gitpython"
     },
@@ -1296,7 +1291,7 @@
       "Name": "nodejs-compression-webpack-plugin"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:2026111497003",
+      "ID": "oval:com.redhat.cve:obj:2026111497001",
       "Version": "637",
       "Name": "python3.12-brotli"
     },
@@ -1311,7 +1306,7 @@
       "Name": "python-opentelemetry_exporter_otlp_proto_http"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:2026112390002",
+      "ID": "oval:com.redhat.cve:obj:2026112390001",
       "Version": "637",
       "Name": "python3.12-pillow"
     },
@@ -1328,12 +1323,12 @@
     {
       "ID": "oval:com.redhat.cve:obj:2026114136001",
       "Version": "637",
-      "Name": "python3-djangorestframework"
+      "Name": "python-djangorestframework"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026114136002",
       "Version": "637",
-      "Name": "python-djangorestframework"
+      "Name": "python3-djangorestframework"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026114603001",
@@ -1344,6 +1339,11 @@
       "ID": "oval:com.redhat.cve:obj:2026114603003",
       "Version": "637",
       "Name": "python3.12-opentelemetry_api"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026114605002",
+      "Version": "637",
+      "Name": "satellite/foreman-mcp-server-rhel10"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026115834001",
@@ -1364,6 +1364,16 @@
       "ID": "oval:com.redhat.cve:obj:2026119051001",
       "Version": "637",
       "Name": "nodejs-webpack-cli"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026119380001",
+      "Version": "637",
+      "Name": "python3-pulpcore"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026119380002",
+      "Version": "637",
+      "Name": "python-pulpcore"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202612405001",
@@ -1391,16 +1401,6 @@
       "Name": "rubygem-addressable"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202612701001",
-      "Version": "637",
-      "Name": "python3-pulpcore"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202612701002",
-      "Version": "637",
-      "Name": "python-pulpcore"
-    },
-    {
       "ID": "oval:com.redhat.cve:obj:2026133276002",
       "Version": "637",
       "Name": "python3.12-pydantic"
@@ -1411,6 +1411,31 @@
       "Name": "python3.12-pydantic-core"
     },
     {
+      "ID": "oval:com.redhat.cve:obj:2026140015001",
+      "Version": "637",
+      "Name": "rubygem-websocket-driver"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026141598001",
+      "Version": "637",
+      "Name": "python-wcmatch"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026141598002",
+      "Version": "637",
+      "Name": "python3.12-wcmatch"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026144963001",
+      "Version": "637",
+      "Name": "python3.12-docutils"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026144963002",
+      "Version": "637",
+      "Name": "python-docutils"
+    },
+    {
       "ID": "oval:com.redhat.cve:obj:20261530001",
       "Version": "637",
       "Name": "rubygem-fog-kubevirt"
@@ -1419,6 +1444,11 @@
       "ID": "oval:com.redhat.cve:obj:20261531001",
       "Version": "637",
       "Name": "rubygem-foreman_kubevirt"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026155028001",
+      "Version": "637",
+      "Name": "rubygem-smart_proxy_container_gateway"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202617495001",
@@ -1456,12 +1486,12 @@
       "Name": "python-dotenv"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202629063002",
+      "ID": "oval:com.redhat.cve:obj:202629063003",
       "Version": "637",
       "Name": "nodejs-connected-react-router"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:20262950010",
+      "ID": "oval:com.redhat.cve:obj:20262950003",
       "Version": "637",
       "Name": "nodejs-babel-preset-react"
     },
@@ -1511,7 +1541,7 @@
       "Name": "redhat-user-workloads/iop-advisor-engine"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202641907005",
+      "ID": "oval:com.redhat.cve:obj:202641907002",
       "Version": "637",
       "Name": "nodejs-unleash-proxy-client"
     },
@@ -1546,12 +1576,12 @@
       "Name": "rubygem-excon"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202654273001",
+      "ID": "oval:com.redhat.cve:obj:202654273002",
       "Version": "637",
       "Name": "python-aiohttp-xmlrpc"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202654273004",
+      "ID": "oval:com.redhat.cve:obj:202654273003",
       "Version": "637",
       "Name": "python3-aiohttp-xmlrpc"
     },
@@ -1616,6 +1646,11 @@
       "Name": "rubygem-faraday-net_http_persistent"
     },
     {
+      "ID": "oval:com.redhat.cve:obj:202654522003",
+      "Version": "637",
+      "Name": "rubygem-msgpack"
+    },
+    {
       "ID": "oval:com.redhat.cve:obj:202654619001",
       "Version": "637",
       "Name": "rubygem-sqlite3"
@@ -1626,24 +1661,34 @@
       "Name": "rubygem-concurrent-ruby"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202659884002",
+      "ID": "oval:com.redhat.cve:obj:202657235001",
+      "Version": "637",
+      "Name": "rubygem-nokogiri"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202659884001",
       "Version": "637",
       "Name": "python-pyasn1"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202659886002",
+      "ID": "oval:com.redhat.cve:obj:202659886001",
       "Version": "637",
       "Name": "python3.12-pyasn1"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202659886004",
+      "ID": "oval:com.redhat.cve:obj:202659886005",
       "Version": "637",
       "Name": "python-pyasn1-modules"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202661666001",
+      "ID": "oval:com.redhat.cve:obj:202662980001",
       "Version": "637",
-      "Name": "rubygem-websocket-driver"
+      "Name": "python-bracex"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202662980002",
+      "Version": "637",
+      "Name": "python3.12-bracex"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202667319002",
@@ -1676,14 +1721,14 @@
       "Name": "rubygem-loofah"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202678678001",
-      "Version": "637",
-      "Name": "python-smmap"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202678678006",
+      "ID": "oval:com.redhat.cve:obj:202678678002",
       "Version": "637",
       "Name": "python-gitdb"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202678678003",
+      "Version": "637",
+      "Name": "python-smmap"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202692893001",
@@ -1701,7 +1746,7 @@
       "Name": "python3-tablib"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202697687007",
+      "ID": "oval:com.redhat.cve:obj:202697687005",
       "Version": "637",
       "Name": "python3.12-urllib3"
     },
@@ -1858,12 +1903,12 @@
     {
       "ID": "oval:com.redhat.unaffected:obj:20220235001",
       "Version": "635",
-      "Name": "subscription-manager"
+      "Name": "python3-subscription-manager-rhsm"
     },
     {
       "ID": "oval:com.redhat.unaffected:obj:20220235002",
       "Version": "635",
-      "Name": "python3-subscription-manager-rhsm"
+      "Name": "subscription-manager"
     },
     {
       "ID": "oval:com.redhat.unaffected:obj:20221278001",
@@ -1901,7 +1946,7 @@
       "Name": "nodejs-babel-cli"
     },
     {
-      "ID": "oval:com.redhat.unaffected:obj:202238900002",
+      "ID": "oval:com.redhat.unaffected:obj:202238900003",
       "Version": "635",
       "Name": "nodejs-decode-uri-component"
     },
@@ -2026,7 +2071,7 @@
       "Name": "nodejs-babel-core"
     },
     {
-      "ID": "oval:com.redhat.unaffected:obj:202566471001",
+      "ID": "oval:com.redhat.unaffected:obj:202566471002",
       "Version": "635",
       "Name": "satellite/iop-gateway-rhel9"
     },
@@ -2041,11 +2086,6 @@
       "Name": "nodejs-babel-loader"
     },
     {
-      "ID": "oval:com.redhat.unaffected:obj:2026103871001",
-      "Version": "635",
-      "Name": "rubygem-pulp_python_client"
-    },
-    {
       "ID": "oval:com.redhat.unaffected:obj:2026115717001",
       "Version": "635",
       "Name": "rubygem-builder"
@@ -2056,19 +2096,19 @@
       "Name": "org.hibernate.orm.c3p0/hibernate-c3p0"
     },
     {
-      "ID": "oval:com.redhat.unaffected:obj:202628390001",
+      "ID": "oval:com.redhat.unaffected:obj:202628390002",
       "Version": "635",
       "Name": "redhat-user-workloads/iop-vmaas-sat-6-18"
+    },
+    {
+      "ID": "oval:com.redhat.unaffected:obj:202628390003",
+      "Version": "635",
+      "Name": "redhat-user-workloads/iop-host-inventory-sat-6-18"
     },
     {
       "ID": "oval:com.redhat.unaffected:obj:202628390004",
       "Version": "635",
       "Name": "redhat-user-workloads/iop-vulnerability-engine-sat-6-18"
-    },
-    {
-      "ID": "oval:com.redhat.unaffected:obj:202628390005",
-      "Version": "635",
-      "Name": "redhat-user-workloads/iop-host-inventory-sat-6-18"
     },
     {
       "ID": "oval:com.redhat.unaffected:obj:202633195003",
@@ -2121,7 +2161,7 @@
       "Name": "tfm-pulpcore-python-lxml"
     },
     {
-      "ID": "oval:com.redhat.unaffected:obj:202653663004",
+      "ID": "oval:com.redhat.unaffected:obj:202653663006",
       "Version": "635",
       "Name": "nodejs-react-router-bootstrap"
     },

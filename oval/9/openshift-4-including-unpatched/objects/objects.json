@@ -161,14 +161,14 @@
       "Name": "openshift4/ose-baremetal-runtimecfg-rhel9"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202120206001",
+      "ID": "oval:com.redhat.cve:obj:202120206002",
       "Version": "637",
-      "Name": "buildah"
+      "Name": "containernetworking-plugins"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202120206003",
       "Version": "637",
-      "Name": "containernetworking-plugins"
+      "Name": "buildah"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202120270001",
@@ -206,7 +206,7 @@
       "Name": "python-urllib3"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202129482003",
+      "ID": "oval:com.redhat.cve:obj:202129482002",
       "Version": "637",
       "Name": "skopeo"
     },
@@ -236,14 +236,14 @@
       "Name": "crun"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:20223064001",
+      "ID": "oval:com.redhat.cve:obj:20223064002",
       "Version": "637",
-      "Name": "butane"
+      "Name": "atomic-openshift-service-idler"
     },
     {
       "ID": "oval:com.redhat.cve:obj:20223064003",
       "Version": "637",
-      "Name": "atomic-openshift-service-idler"
+      "Name": "butane"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202234749001",
@@ -258,17 +258,17 @@
     {
       "ID": "oval:com.redhat.cve:obj:202246146001",
       "Version": "637",
-      "Name": "openshift4/ose-prometheus-node-exporter-rhel9"
+      "Name": "openshift4/ose-prometheus-alertmanager-rhel9"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202246146002",
       "Version": "637",
-      "Name": "openshift4/ose-prometheus-alertmanager-rhel9"
+      "Name": "rhacm2/kube-state-metrics-rhel9"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202246146003",
       "Version": "637",
-      "Name": "rhacm2/kube-state-metrics-rhel9"
+      "Name": "openshift4/ose-prometheus-node-exporter-rhel9"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202247085001",
@@ -306,7 +306,7 @@
       "Name": "openshift4/ose-azure-cluster-api-controllers-rhel8"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202325809003",
+      "ID": "oval:com.redhat.cve:obj:202325809002",
       "Version": "637",
       "Name": "runc"
     },
@@ -346,14 +346,14 @@
       "Name": "python-gevent"
     },
     {
+      "ID": "oval:com.redhat.cve:obj:202345803001",
+      "Version": "637",
+      "Name": "openshift4/baremetal-hardware-event-proxy-rhel8"
+    },
+    {
       "ID": "oval:com.redhat.cve:obj:202353159001",
       "Version": "637",
       "Name": "kata-containers"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202354404001",
-      "Version": "637",
-      "Name": "openshift4/ose-monitoring-plugin-rhel9"
     },
     {
       "ID": "oval:com.redhat.cve:obj:20241135001",
@@ -418,87 +418,87 @@
     {
       "ID": "oval:com.redhat.cve:obj:202445336001",
       "Version": "637",
-      "Name": "microshift-olm"
+      "Name": "microshift-greenboot"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202445336004",
+      "ID": "oval:com.redhat.cve:obj:202445336003",
       "Version": "637",
-      "Name": "microshift-olm-release-info"
+      "Name": "ose-aws-ecr-image-credential-provider"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202445336005",
       "Version": "637",
-      "Name": "microshift-gateway-api"
+      "Name": "microshift-olm"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202445336007",
       "Version": "637",
-      "Name": "microshift-greenboot"
+      "Name": "microshift-ai-model-serving-release-info"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202445336010",
-      "Version": "637",
-      "Name": "microshift-cert-manager"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202445336012",
-      "Version": "637",
-      "Name": "microshift-ai-model-serving"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202445336013",
-      "Version": "637",
-      "Name": "microshift-selinux"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202445336014",
-      "Version": "637",
-      "Name": "microshift-low-latency"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202445336015",
-      "Version": "637",
-      "Name": "microshift-networking"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202445336017",
-      "Version": "637",
-      "Name": "microshift-multus-release-info"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202445336018",
+      "ID": "oval:com.redhat.cve:obj:202445336008",
       "Version": "637",
       "Name": "microshift-observability"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202445336019",
-      "Version": "637",
-      "Name": "microshift-sriov-release-info"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202445336020",
+      "ID": "oval:com.redhat.cve:obj:202445336010",
       "Version": "637",
       "Name": "microshift-multus"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202445336021",
-      "Version": "637",
-      "Name": "microshift-sriov"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202445336025",
+      "ID": "oval:com.redhat.cve:obj:202445336011",
       "Version": "637",
       "Name": "microshift-release-info"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202445336026",
+      "ID": "oval:com.redhat.cve:obj:202445336013",
+      "Version": "637",
+      "Name": "microshift-networking"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202445336014",
+      "Version": "637",
+      "Name": "microshift-ai-model-serving"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202445336015",
+      "Version": "637",
+      "Name": "microshift-low-latency"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202445336016",
+      "Version": "637",
+      "Name": "ose-gcp-gcr-image-credential-provider"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202445336020",
       "Version": "637",
       "Name": "microshift-gateway-api-release-info"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202445336027",
+      "ID": "oval:com.redhat.cve:obj:202445336022",
       "Version": "637",
       "Name": "microshift"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202445336024",
+      "Version": "637",
+      "Name": "microshift-selinux"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202445336025",
+      "Version": "637",
+      "Name": "microshift-olm-release-info"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202445336026",
+      "Version": "637",
+      "Name": "microshift-cert-manager"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202445336027",
+      "Version": "637",
+      "Name": "ose-azure-acr-image-credential-provider"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202445336028",
@@ -508,27 +508,27 @@
     {
       "ID": "oval:com.redhat.cve:obj:202445336029",
       "Version": "637",
-      "Name": "microshift-ai-model-serving-release-info"
+      "Name": "microshift-sriov"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202445336030",
+      "Version": "637",
+      "Name": "microshift-sriov-release-info"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202445336031",
+      "Version": "637",
+      "Name": "microshift-gateway-api"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202445336033",
+      "Version": "637",
+      "Name": "microshift-multus-release-info"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202445337001",
       "Version": "637",
       "Name": "ose-oauth-proxy"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202445341009",
-      "Version": "637",
-      "Name": "ose-gcp-gcr-image-credential-provider"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202445341025",
-      "Version": "637",
-      "Name": "ose-aws-ecr-image-credential-provider"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202445341034",
-      "Version": "637",
-      "Name": "ose-azure-acr-image-credential-provider"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202445497001",
@@ -543,17 +543,17 @@
     {
       "ID": "oval:com.redhat.cve:obj:202458384001",
       "Version": "637",
-      "Name": "python-pep517"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202458384002",
-      "Version": "637",
-      "Name": "python-tornado"
+      "Name": "python-flit"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202458384003",
       "Version": "637",
-      "Name": "python-flit"
+      "Name": "python-tornado"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202458384004",
+      "Version": "637",
+      "Name": "python-pep517"
     },
     {
       "ID": "oval:com.redhat.cve:obj:20248244015",
@@ -598,15 +598,20 @@
     {
       "ID": "oval:com.redhat.cve:obj:202512816001",
       "Version": "637",
-      "Name": "openshift4/ose-networking-console-plugin-rhel9"
+      "Name": "openshift4/ose-monitoring-plugin-rhel9"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202512816002",
       "Version": "637",
-      "Name": "openshift4/ose-console-rhel9"
+      "Name": "openshift4/ose-networking-console-plugin-rhel9"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202512816003",
+      "Version": "637",
+      "Name": "openshift4/ose-console-rhel9"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202512816004",
       "Version": "637",
       "Name": "openshift4/nmstate-console-plugin-rhel9"
     },
@@ -621,7 +626,7 @@
       "Name": "openshift4/ose-agent-installer-ui-rhel9"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202513465001",
+      "ID": "oval:com.redhat.cve:obj:202513465006",
       "Version": "637",
       "Name": "openshift4/ose-monitoring-plugin-rhel8"
     },
@@ -651,9 +656,129 @@
       "Name": "openshift4/ose-prometheus"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202527516001",
+      "ID": "oval:com.redhat.cve:obj:202521614001",
       "Version": "637",
-      "Name": "python-jinja2"
+      "Name": "openshift4/ose-agent-installer-api-server-rhel9"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202521614003",
+      "Version": "637",
+      "Name": "openshift4/ose-ovn-kubernetes-rhel9"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202521614004",
+      "Version": "637",
+      "Name": "openshift4/ose-agent-installer-csr-approver-rhel9"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202521614005",
+      "Version": "637",
+      "Name": "openshift4/ose-baremetal-installer-rhel9"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202521614006",
+      "Version": "637",
+      "Name": "openshift4/ose-secrets-store-csi-mustgather-rhel9"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202521614007",
+      "Version": "637",
+      "Name": "openshift4/ose-cli-artifacts-rhel9"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202521614008",
+      "Version": "637",
+      "Name": "openshift4/cnf-tests-rhel8"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202521614009",
+      "Version": "637",
+      "Name": "openshift4/ose-local-storage-mustgather-rhel9"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202521614010",
+      "Version": "637",
+      "Name": "openshift4/lifecycle-agent-rhel9-operator"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202521614011",
+      "Version": "637",
+      "Name": "ose-olm-catalogd-rhel9"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202521614012",
+      "Version": "637",
+      "Name": "openshift4/ose-deployer-rhel9"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202521614013",
+      "Version": "637",
+      "Name": "openshift4/ose-tools-rhel9"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202521614014",
+      "Version": "637",
+      "Name": "openshift4/microshift-bootc-rhel9"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202521614016",
+      "Version": "637",
+      "Name": "openshift4/ptp-must-gather-rhel9"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202529781001",
+      "Version": "637",
+      "Name": "openshift4/ose-agent-installer-orchestrator-rhel8"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202529781003",
+      "Version": "637",
+      "Name": "openshift4/ose-installer-rhel9"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202529781004",
+      "Version": "637",
+      "Name": "openshift4/ose-installer-altinfra-rhel8"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202529781005",
+      "Version": "637",
+      "Name": "openshift4/ose-installer"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202529781006",
+      "Version": "637",
+      "Name": "openshift4/ose-insights-rhel9-operator"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202529781007",
+      "Version": "637",
+      "Name": "openshift4/o-cloud-manager-rhel9-operator"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202529781008",
+      "Version": "637",
+      "Name": "openshift4/ose-installer-altinfra-rhel9"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202529781009",
+      "Version": "637",
+      "Name": "openshift4/ose-agent-installer-orchestrator-rhel9"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202529781010",
+      "Version": "637",
+      "Name": "openshift4/ose-baremetal-installer-rhel8"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202529781011",
+      "Version": "637",
+      "Name": "openshift4/ose-baremetal-rhel9-operator"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202529781012",
+      "Version": "637",
+      "Name": "openshift4/ose-baremetal-rhel8-operator"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202529923001",
@@ -686,14 +811,9 @@
       "Name": "openstack-ironic"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202547273001",
+      "ID": "oval:com.redhat.cve:obj:202547273002",
       "Version": "637",
       "Name": "python-setuptools"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202547908002",
-      "Version": "637",
-      "Name": "openshift4/ose-agent-installer-api-server-rhel9"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202547908003",
@@ -916,11 +1036,6 @@
       "Name": "openshift4/ose-csi-driver-shared-resource-rhel9"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202547912047",
-      "Version": "637",
-      "Name": "openshift4/ose-tools-rhel9"
-    },
-    {
       "ID": "oval:com.redhat.cve:obj:202547912048",
       "Version": "637",
       "Name": "openshift4/ose-cluster-openshift-controller-manager-rhel9-operator"
@@ -934,11 +1049,6 @@
       "ID": "oval:com.redhat.cve:obj:202547912050",
       "Version": "637",
       "Name": "openshift4/ose-aws-efs-csi-driver-rhel9-operator"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202547912051",
-      "Version": "637",
-      "Name": "openshift4/ose-insights-rhel9-operator"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202547912052",
@@ -1241,11 +1351,6 @@
       "Name": "openshift4/topology-aware-lifecycle-manager-aztp-rhel9"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202547912116",
-      "Version": "637",
-      "Name": "openshift4/ose-baremetal-installer-rhel9"
-    },
-    {
       "ID": "oval:com.redhat.cve:obj:202547912117",
       "Version": "637",
       "Name": "openshift4/ose-olm-operator-controller-rhel9"
@@ -1279,11 +1384,6 @@
       "ID": "oval:com.redhat.cve:obj:202547912123",
       "Version": "637",
       "Name": "openshift4/ose-ibmcloud-cluster-api-controllers-rhel9"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202547912124",
-      "Version": "637",
-      "Name": "openshift4/ose-secrets-store-csi-mustgather-rhel9"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202547912125",
@@ -1381,11 +1481,6 @@
       "Name": "openshift4/ose-csi-external-attacher-rhel9"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202547912146",
-      "Version": "637",
-      "Name": "openshift4/ose-agent-installer-orchestrator-rhel9"
-    },
-    {
       "ID": "oval:com.redhat.cve:obj:202547912147",
       "Version": "637",
       "Name": "openshift4/ose-olm-catalogd-rhel9"
@@ -1444,11 +1539,6 @@
       "ID": "oval:com.redhat.cve:obj:202547912159",
       "Version": "637",
       "Name": "openshift4/ose-azure-cluster-api-controllers-rhel9"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202547912160",
-      "Version": "637",
-      "Name": "openshift4/ose-local-storage-mustgather-rhel9"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202547912161",
@@ -1531,16 +1621,6 @@
       "Name": "openshift4/ose-support-log-gather-rhel9-operator"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202547912177",
-      "Version": "637",
-      "Name": "openshift4/ose-installer-altinfra-rhel9"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202547912178",
-      "Version": "637",
-      "Name": "openshift4/ose-agent-installer-csr-approver-rhel9"
-    },
-    {
       "ID": "oval:com.redhat.cve:obj:202547912179",
       "Version": "637",
       "Name": "openshift4/ose-console-rhel9-operator"
@@ -1564,21 +1644,6 @@
       "ID": "oval:com.redhat.cve:obj:202547912184",
       "Version": "637",
       "Name": "openshift4/ose-configmap-reloader-rhel9"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202547912185",
-      "Version": "637",
-      "Name": "openshift4/lifecycle-agent-rhel9-operator"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202547912186",
-      "Version": "637",
-      "Name": "openshift4/ose-installer-rhel9"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202547912188",
-      "Version": "637",
-      "Name": "openshift4/ose-cli-artifacts-rhel9"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202547912189",
@@ -1644,11 +1709,6 @@
       "ID": "oval:com.redhat.cve:obj:202547912201",
       "Version": "637",
       "Name": "openshift4/ose-csi-external-snapshotter-rhel9"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202547912202",
-      "Version": "637",
-      "Name": "openshift4/ose-ovn-kubernetes-rhel9"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202547912203",
@@ -1726,34 +1786,9 @@
       "Name": "openshift4/ose-gcp-cluster-api-controllers-rhel9"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202548431001",
-      "Version": "637",
-      "Name": "redhat-user-workloads/ztp-site-generate-4-16"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202548431002",
+      "ID": "oval:com.redhat.cve:obj:202550181002",
       "Version": "637",
       "Name": "openshift4/ztp-site-generate-rhel8"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202548431003",
-      "Version": "637",
-      "Name": "openshift4/cnf-tests-rhel8"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202548431004",
-      "Version": "637",
-      "Name": "redhat-user-workloads/ztp-site-generate-4-15"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202548431005",
-      "Version": "637",
-      "Name": "redhat-user-workloads/cnf-tests-4-15"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202550181001",
-      "Version": "637",
-      "Name": "openshift4/microshift-bootc-rhel9"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202550181004",
@@ -1846,34 +1881,24 @@
       "Name": "openshift4/ose-coredns-rhel9"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202562718001",
+      "ID": "oval:com.redhat.cve:obj:202562718002",
       "Version": "637",
       "Name": "openshift3/ose-console"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202564718007",
+      "ID": "oval:com.redhat.cve:obj:202564718004",
       "Version": "637",
       "Name": "openshift4/nmstate-console-plugin-rhel8"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202566418001",
-      "Version": "637",
-      "Name": "openshift4/ose-cluster-baremetal-operator-rhel9"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202566418005",
-      "Version": "637",
-      "Name": "openshift4/ose-baremetal-rhel9-operator"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202566418009",
+      "ID": "oval:com.redhat.cve:obj:202566418004",
       "Version": "637",
       "Name": "openshift4/ose-ironic-static-ip-manager-rhel9"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202566506004",
+      "ID": "oval:com.redhat.cve:obj:202566418005",
       "Version": "637",
-      "Name": "openshift4/ptp-must-gather-rhel9"
+      "Name": "openshift4/ose-cluster-baremetal-operator-rhel9"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202566560001",
@@ -1916,17 +1941,12 @@
       "Name": "openshift4/ose-aws-cluster-api-controllers-rhel8"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:20258556010",
-      "Version": "637",
-      "Name": "openshift4/o-cloud-manager-rhel9-operator"
-    },
-    {
       "ID": "oval:com.redhat.cve:obj:20258556011",
       "Version": "637",
       "Name": "openshift4/o-cloud-manager-operator-bundle"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:20258869004",
+      "ID": "oval:com.redhat.cve:obj:20258869001",
       "Version": "637",
       "Name": "openshift4/ose-dpu-intel-ipu-vsp-rhel9"
     },
@@ -1946,12 +1966,12 @@
       "Name": "openshift4/ose-kubevirt-cloud-controller-manager-rhel8"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:2026105042001",
+      "ID": "oval:com.redhat.cve:obj:2026106454001",
       "Version": "637",
       "Name": "openshift4/ose-kuryr-cni-rhel8"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:2026105042002",
+      "ID": "oval:com.redhat.cve:obj:2026106454002",
       "Version": "637",
       "Name": "openshift4/ose-kuryr-controller-rhel8"
     },
@@ -1996,6 +2016,11 @@
       "Name": "python-sure"
     },
     {
+      "ID": "oval:com.redhat.cve:obj:2026111361001",
+      "Version": "637",
+      "Name": "ose-crio-credential-provider"
+    },
+    {
       "ID": "oval:com.redhat.cve:obj:2026112906001",
       "Version": "637",
       "Name": "python-filelock"
@@ -2006,24 +2031,19 @@
       "Name": "python-dulwich"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:2026114236002",
-      "Version": "637",
-      "Name": "ose-crio-credential-provider"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026114605003",
+      "ID": "oval:com.redhat.cve:obj:2026114605002",
       "Version": "637",
       "Name": "python-dns"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026114613001",
-      "Version": "637",
-      "Name": "python-msgpack"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026115449001",
       "Version": "637",
       "Name": "libslirp"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026115521002",
+      "Version": "637",
+      "Name": "crun-wasm"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026115567001",
@@ -2036,7 +2056,12 @@
       "Name": "coreos-installer-bootinfra"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:2026118669002",
+      "ID": "oval:com.redhat.cve:obj:2026116586002",
+      "Version": "637",
+      "Name": "openshift4/ose-cli"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026118669001",
       "Version": "637",
       "Name": "python-oauthlib"
     },
@@ -2046,7 +2071,12 @@
       "Name": "python-pyasn1"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:2026122116003",
+      "ID": "oval:com.redhat.cve:obj:2026119614001",
+      "Version": "637",
+      "Name": "criu"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026122116002",
       "Version": "637",
       "Name": "openshift4/driver-toolkit-rhel8"
     },
@@ -2066,9 +2096,14 @@
       "Name": "openshift4/ose-cluster-network-operator"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:2026140094002",
+      "ID": "oval:com.redhat.cve:obj:2026140094004",
       "Version": "637",
       "Name": "openshift4/ose-cluster-openshift-apiserver-operator"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026144963001",
+      "Version": "637",
+      "Name": "python-docutils"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202614684001",
@@ -2076,24 +2111,34 @@
       "Name": "conmon-rs"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202615792001",
+      "ID": "oval:com.redhat.cve:obj:2026154130001",
+      "Version": "637",
+      "Name": "openshift4/ose-openshift-controller-manager-rhel8"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202615789002",
       "Version": "637",
       "Name": "openshift4/ose-secrets-store-csi-mustgather-rhel8"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202615792003",
-      "Version": "637",
-      "Name": "openshift4/ose-csi-driver-shared-resource-mustgather-rhel8"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202615792004",
+      "ID": "oval:com.redhat.cve:obj:202615789004",
       "Version": "637",
       "Name": "openshift-kni/commatrix"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202615792005",
+      "ID": "oval:com.redhat.cve:obj:202615789005",
+      "Version": "637",
+      "Name": "openshift4/numaresources-must-gather-rhel9"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202615792001",
       "Version": "637",
       "Name": "openshift4/microshift-bootc-rhel10"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202615792006",
+      "Version": "637",
+      "Name": "openshift4/ose-csi-driver-shared-resource-mustgather-rhel8"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202616277001",
@@ -2106,14 +2151,24 @@
       "Name": "dracut"
     },
     {
+      "ID": "oval:com.redhat.cve:obj:202617106001",
+      "Version": "637",
+      "Name": "openshift4/ose-machine-os-images-rhel9"
+    },
+    {
       "ID": "oval:com.redhat.cve:obj:20261784002",
       "Version": "637",
       "Name": "openshift4/ose-cluster-ingress-operator"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202618107003",
+      "ID": "oval:com.redhat.cve:obj:202618107009",
       "Version": "637",
-      "Name": "criu"
+      "Name": "openshift4/ose-agent-installer-node-agent-rhel8"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202618107010",
+      "Version": "637",
+      "Name": "openshift4-dev-preview-beta/openperouter-rhel9-operator"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202619078002",
@@ -2121,29 +2176,14 @@
       "Name": "openshift4/ose-oauth-server-rhel8"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202619706001",
-      "Version": "637",
-      "Name": "openshift4/ose-installer"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202619706002",
+      "ID": "oval:com.redhat.cve:obj:202619706003",
       "Version": "637",
       "Name": "openshift4/ose-installer-artifacts"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202619706004",
-      "Version": "637",
-      "Name": "openshift4/ose-baremetal-installer-rhel8"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202619706005",
+      "ID": "oval:com.redhat.cve:obj:202619706008",
       "Version": "637",
       "Name": "openshift4/ose-agent-installer-csr-approver-rhel8"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202623831001",
-      "Version": "637",
-      "Name": "openshift4/numaresources-must-gather-rhel9"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202623831003",
@@ -2161,19 +2201,9 @@
       "Name": "openshift4/network-tools-rhel9"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202623831015",
-      "Version": "637",
-      "Name": "openshift4/ose-deployer-rhel9"
-    },
-    {
       "ID": "oval:com.redhat.cve:obj:202623831016",
       "Version": "637",
       "Name": "openshift4/ose-tools-rhel8"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202623831022",
-      "Version": "637",
-      "Name": "openshift4/ose-openshift-controller-manager-rhel8"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202623831027",
@@ -2186,359 +2216,329 @@
       "Name": "openshift4/ose-deployer"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202623831031",
-      "Version": "637",
-      "Name": "openshift4/ose-cli"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202624117008",
-      "Version": "637",
-      "Name": "openshift4/ose-machine-os-images-rhel9"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202625680002",
-      "Version": "637",
-      "Name": "openshift4/ose-alibaba-cloud-controller-manager-rhel9"
-    },
-    {
       "ID": "oval:com.redhat.cve:obj:202625680006",
-      "Version": "637",
-      "Name": "openshift4/ose-agent-installer-node-agent-rhel8"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202625680010",
-      "Version": "637",
-      "Name": "openshift4/ose-nutanix-machine-controllers-rhel8"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202625680016",
-      "Version": "637",
-      "Name": "openshift4/ose-sriov-network-webhook"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202625680018",
-      "Version": "637",
-      "Name": "openshift4/metallb-rhel8"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202625680021",
-      "Version": "637",
-      "Name": "openshift4/ose-vsphere-csi-driver-syncer-rhel8"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202625680028",
-      "Version": "637",
-      "Name": "openshift4/ose-powervs-block-csi-driver-rhel8"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202625680029",
-      "Version": "637",
-      "Name": "openshift4/ose-ovirt-machine-controllers-rhel8"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202625680035",
       "Version": "637",
       "Name": "openshift4/ose-node-feature-discovery-rhel9"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202625680042",
-      "Version": "637",
-      "Name": "openshift4/ose-machine-api-provider-gcp-rhel8"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202625680043",
-      "Version": "637",
-      "Name": "openshift4/ose-powervs-machine-controllers-rhel8"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202625680051",
-      "Version": "637",
-      "Name": "openshift4/ose-sriov-network-config-daemon"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202625680053",
-      "Version": "637",
-      "Name": "openshift4/ose-machine-api-provider-openstack-rhel8"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202625680054",
-      "Version": "637",
-      "Name": "openshift4/ose-ibmcloud-cluster-api-controllers-rhel8"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202625680060",
-      "Version": "637",
-      "Name": "openshift4/ose-vsphere-csi-driver-rhel8"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202625680062",
-      "Version": "637",
-      "Name": "openshift4/ose-openstack-machine-controllers"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202625680067",
-      "Version": "637",
-      "Name": "openshift4/ose-network-metrics-daemon-rhel8"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202625680077",
-      "Version": "637",
-      "Name": "openshift4/ose-alibaba-cloud-controller-manager-rhel8"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202625680079",
-      "Version": "637",
-      "Name": "openshift4/ose-aws-ebs-csi-driver-rhel8"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202625680081",
-      "Version": "637",
-      "Name": "openshift4/ose-installer-altinfra-rhel8"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202625680089",
-      "Version": "637",
-      "Name": "openshift4/ose-cluster-capi-rhel8-operator"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202625680093",
-      "Version": "637",
-      "Name": "openshift4/ose-openstack-cluster-api-controllers-rhel8"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202625680094",
-      "Version": "637",
-      "Name": "openshift4/ose-nutanix-cloud-controller-manager-rhel8"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202625680097",
-      "Version": "637",
-      "Name": "openshift4/ose-dpu-marvell-cp-agent-rhel9"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202625680099",
-      "Version": "637",
-      "Name": "openshift4/ose-ptp-rhel9-operator"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202625680100",
-      "Version": "637",
-      "Name": "openshift4/ose-azure-file-csi-driver-rhel8"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202625680101",
-      "Version": "637",
-      "Name": "openshift4/ose-cluster-node-tuning-operator"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202625680102",
-      "Version": "637",
-      "Name": "openshift4/ose-ptp-operator"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202625680103",
-      "Version": "637",
-      "Name": "openshift4/ose-cloud-event-proxy-rhel8"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202625680104",
-      "Version": "637",
-      "Name": "openshift4/ose-openstack-cloud-controller-manager-rhel8"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202625680105",
-      "Version": "637",
-      "Name": "openshift4/ose-azure-cloud-node-manager-rhel8"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202625680107",
-      "Version": "637",
-      "Name": "openshift4/ose-libvirt-machine-controllers"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202625680108",
-      "Version": "637",
-      "Name": "openshift4/ose-local-storage-mustgather-rhel8"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202625680110",
-      "Version": "637",
-      "Name": "openshift4/ose-sriov-network-operator"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202625680118",
-      "Version": "637",
-      "Name": "openshift4/ose-oauth-proxy"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202625680123",
-      "Version": "637",
-      "Name": "openshift4/ose-node-feature-discovery"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202625680128",
-      "Version": "637",
-      "Name": "openshift4-dev-preview-beta/openperouter-edge-rhel10-operator"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202625680130",
-      "Version": "637",
-      "Name": "openshift4-dev-preview-beta/openperouter-rhel9-operator"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202625680132",
-      "Version": "637",
-      "Name": "openshift4/ose-libvirt-machine-controllers-rhel9"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202625680137",
-      "Version": "637",
-      "Name": "openshift4/ose-multus-cni"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202625680138",
-      "Version": "637",
-      "Name": "openshift4/ose-local-storage-operator"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202625680139",
-      "Version": "637",
-      "Name": "openshift4/ose-cluster-control-plane-machine-set-operator-rhel8"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202625680141",
-      "Version": "637",
-      "Name": "openshift4/ose-baremetal-machine-controllers"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202625680145",
-      "Version": "637",
-      "Name": "openshift4/ose-agent-installer-orchestrator-rhel8"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202625680147",
-      "Version": "637",
-      "Name": "openshift4/ose-dpu-network-resources-injector-rhel9"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202625680150",
-      "Version": "637",
-      "Name": "openshift4/ose-dpu-marvell-vsp-rhel9"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202625680157",
-      "Version": "637",
-      "Name": "openshift4/aws-node-termination-handler-rhel9"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202625680158",
-      "Version": "637",
-      "Name": "openshift4/ose-openstack-cinder-csi-driver-rhel8"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202625680159",
-      "Version": "637",
-      "Name": "openshift4/ose-gcp-cluster-api-controllers-rhel8"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202625680161",
-      "Version": "637",
-      "Name": "openshift4/ose-alibaba-machine-controllers-rhel9"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202625680163",
-      "Version": "637",
-      "Name": "openshift4/ose-machine-api-provider-azure-rhel8"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202625680164",
-      "Version": "637",
-      "Name": "openshift4/ose-dpu-intel-netsec-vsp-rhel9"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202625680167",
-      "Version": "637",
-      "Name": "openshift4/ose-azure-disk-csi-driver-rhel8"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202625680169",
-      "Version": "637",
-      "Name": "openshift4/ose-azure-cloud-controller-manager-rhel8"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202625680170",
-      "Version": "637",
-      "Name": "openshift4/ose-csi-driver-nfs-rhel8"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202625680171",
-      "Version": "637",
-      "Name": "openshift4/ose-sdn-rhel9"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202625680172",
-      "Version": "637",
-      "Name": "openshift4-dev-preview-beta/openperouter-operator-bundle"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202625680173",
-      "Version": "637",
-      "Name": "openshift4/ose-alibaba-machine-controllers-rhel8"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202625680176",
-      "Version": "637",
-      "Name": "openshift4/ose-cluster-api-rhel8"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202625680181",
-      "Version": "637",
-      "Name": "openshift4/ose-hyperkube"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202625680183",
-      "Version": "637",
-      "Name": "openshift4/ose-machine-api-operator"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202625680186",
-      "Version": "637",
-      "Name": "openshift4/ose-local-storage-diskmaker"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202625680187",
-      "Version": "637",
-      "Name": "openshift4/ose-openshift-apiserver-rhel7"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202625680189",
-      "Version": "637",
-      "Name": "openshift4/ose-ibmcloud-machine-controllers-rhel8"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202625680192",
-      "Version": "637",
-      "Name": "openshift4/ose-ibm-vpc-block-csi-driver-rhel9"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202625680194",
-      "Version": "637",
-      "Name": "openshift4/ose-vsphere-cluster-api-controllers-rhel8"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202625680197",
-      "Version": "637",
-      "Name": "openshift4/ose-csi-driver-manila-rhel8"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202625680204",
+      "ID": "oval:com.redhat.cve:obj:202625680007",
       "Version": "637",
       "Name": "openshift4/ose-machine-api-provider-aws-rhel8"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202625680205",
+      "ID": "oval:com.redhat.cve:obj:202625680009",
+      "Version": "637",
+      "Name": "openshift4/ose-dpu-marvell-vsp-rhel9"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202625680013",
+      "Version": "637",
+      "Name": "openshift4/ose-nutanix-cloud-controller-manager-rhel8"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202625680015",
+      "Version": "637",
+      "Name": "openshift4/ose-azure-disk-csi-driver-rhel8"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202625680018",
+      "Version": "637",
+      "Name": "openshift4/ose-network-metrics-daemon-rhel8"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202625680021",
+      "Version": "637",
+      "Name": "openshift4/ose-local-storage-operator"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202625680022",
+      "Version": "637",
+      "Name": "openshift4-dev-preview-beta/openperouter-edge-rhel10-operator"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202625680030",
+      "Version": "637",
+      "Name": "openshift4/ose-multus-cni"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202625680033",
+      "Version": "637",
+      "Name": "openshift4-dev-preview-beta/openperouter-operator-bundle"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202625680035",
+      "Version": "637",
+      "Name": "openshift4/ose-cluster-api-rhel8"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202625680036",
+      "Version": "637",
+      "Name": "openshift4/ose-node-feature-discovery"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202625680039",
+      "Version": "637",
+      "Name": "openshift4/ose-vsphere-cluster-api-controllers-rhel8"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202625680041",
+      "Version": "637",
+      "Name": "openshift4/ose-csi-driver-nfs-rhel8"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202625680044",
+      "Version": "637",
+      "Name": "openshift4/ose-vsphere-csi-driver-rhel8"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202625680046",
+      "Version": "637",
+      "Name": "openshift4/ose-ptp-rhel9-operator"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202625680047",
+      "Version": "637",
+      "Name": "openshift4/ose-powervs-block-csi-driver-rhel8"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202625680048",
+      "Version": "637",
+      "Name": "openshift4/ose-vsphere-csi-driver-syncer-rhel8"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202625680049",
+      "Version": "637",
+      "Name": "openshift4/metallb-rhel8"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202625680050",
+      "Version": "637",
+      "Name": "openshift4/ose-openstack-cloud-controller-manager-rhel8"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202625680051",
+      "Version": "637",
+      "Name": "openshift4/ose-ibmcloud-cluster-api-controllers-rhel8"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202625680053",
+      "Version": "637",
+      "Name": "openshift4/ose-sriov-network-config-daemon"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202625680060",
+      "Version": "637",
+      "Name": "openshift4/ose-libvirt-machine-controllers-rhel9"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202625680061",
+      "Version": "637",
+      "Name": "openshift4/ose-dpu-network-resources-injector-rhel9"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202625680063",
+      "Version": "637",
+      "Name": "openshift4/ose-cloud-event-proxy-rhel8"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202625680070",
+      "Version": "637",
+      "Name": "openshift4/aws-node-termination-handler-rhel9"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202625680075",
+      "Version": "637",
+      "Name": "openshift4/ose-local-storage-mustgather-rhel8"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202625680079",
+      "Version": "637",
+      "Name": "openshift4/ose-openshift-apiserver-rhel7"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202625680080",
+      "Version": "637",
+      "Name": "openshift4/ose-dpu-marvell-cp-agent-rhel9"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202625680084",
+      "Version": "637",
+      "Name": "openshift4/ose-ptp-operator"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202625680085",
+      "Version": "637",
+      "Name": "openshift4/ose-sdn-rhel9"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202625680088",
+      "Version": "637",
+      "Name": "openshift4/ose-oauth-proxy"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202625680090",
+      "Version": "637",
+      "Name": "openshift4/ose-azure-cloud-node-manager-rhel8"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202625680092",
+      "Version": "637",
+      "Name": "openshift4/ose-hyperkube"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202625680098",
+      "Version": "637",
+      "Name": "openshift4/ose-azure-cloud-controller-manager-rhel8"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202625680102",
+      "Version": "637",
+      "Name": "openshift4/ose-openstack-cinder-csi-driver-rhel8"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202625680108",
+      "Version": "637",
+      "Name": "openshift4/ose-csi-driver-manila-rhel8"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202625680110",
+      "Version": "637",
+      "Name": "openshift4/ose-libvirt-machine-controllers"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202625680115",
+      "Version": "637",
+      "Name": "openshift4/ose-azure-file-csi-driver-rhel8"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202625680118",
+      "Version": "637",
+      "Name": "openshift4/ose-ovirt-machine-controllers-rhel8"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202625680119",
+      "Version": "637",
+      "Name": "openshift4/ose-alibaba-cloud-controller-manager-rhel9"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202625680120",
+      "Version": "637",
+      "Name": "openshift4/ose-aws-ebs-csi-driver-rhel8"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202625680121",
+      "Version": "637",
+      "Name": "openshift4/ose-local-storage-diskmaker"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202625680125",
+      "Version": "637",
+      "Name": "openshift4/ose-machine-api-provider-gcp-rhel8"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202625680128",
+      "Version": "637",
+      "Name": "openshift4/ose-dpu-intel-netsec-vsp-rhel9"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202625680136",
+      "Version": "637",
+      "Name": "openshift4/ose-openstack-cluster-api-controllers-rhel8"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202625680137",
+      "Version": "637",
+      "Name": "openshift4/ose-machine-api-operator"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202625680145",
+      "Version": "637",
+      "Name": "openshift4/ose-sriov-network-operator"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202625680147",
+      "Version": "637",
+      "Name": "openshift4/ose-openstack-machine-controllers"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202625680149",
+      "Version": "637",
+      "Name": "openshift4/ose-machine-api-provider-openstack-rhel8"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202625680151",
+      "Version": "637",
+      "Name": "openshift4/ose-cluster-node-tuning-operator"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202625680153",
+      "Version": "637",
+      "Name": "openshift4/ose-machine-api-provider-azure-rhel8"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202625680155",
+      "Version": "637",
+      "Name": "openshift4/ose-alibaba-machine-controllers-rhel9"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202625680157",
+      "Version": "637",
+      "Name": "openshift4/ose-ibm-vpc-block-csi-driver-rhel9"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202625680165",
+      "Version": "637",
+      "Name": "openshift4/ose-cluster-control-plane-machine-set-operator-rhel8"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202625680170",
+      "Version": "637",
+      "Name": "openshift4/ose-cluster-capi-rhel8-operator"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202625680173",
+      "Version": "637",
+      "Name": "openshift4/ose-nutanix-machine-controllers-rhel8"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202625680177",
+      "Version": "637",
+      "Name": "openshift4/ose-powervs-machine-controllers-rhel8"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202625680183",
+      "Version": "637",
+      "Name": "openshift4/ose-ibmcloud-machine-controllers-rhel8"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202625680188",
+      "Version": "637",
+      "Name": "openshift4/ose-alibaba-cloud-controller-manager-rhel8"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202625680195",
+      "Version": "637",
+      "Name": "openshift4/ose-baremetal-machine-controllers"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202625680196",
+      "Version": "637",
+      "Name": "openshift4/ose-alibaba-machine-controllers-rhel8"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202625680199",
+      "Version": "637",
+      "Name": "openshift4/ose-sriov-network-webhook"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202625680203",
       "Version": "637",
       "Name": "openshift4/ose-csi-external-provisioner-rhel8"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202625680204",
+      "Version": "637",
+      "Name": "openshift4/ose-gcp-cluster-api-controllers-rhel8"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202626958002",
@@ -2586,7 +2586,22 @@
       "Name": "openshift4/ose-ironic-agent-rhel8"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202645409001",
+      "ID": "oval:com.redhat.cve:obj:202643869001",
+      "Version": "637",
+      "Name": "redhat-user-workloads/cnf-tests-4-15"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202643869003",
+      "Version": "637",
+      "Name": "redhat-user-workloads/ztp-site-generate-4-16"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202643869004",
+      "Version": "637",
+      "Name": "redhat-user-workloads/ztp-site-generate-4-15"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202645409003",
       "Version": "637",
       "Name": "python-idna"
     },
@@ -2608,27 +2623,27 @@
     {
       "ID": "oval:com.redhat.cve:obj:202648050001",
       "Version": "637",
-      "Name": "openshift4/ose-powervs-cloud-controller-manager-rhel8"
+      "Name": "openshift4/ose-powervs-block-csi-driver-operator-rhel8"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202648050002",
       "Version": "637",
-      "Name": "openshift4/ose-powervs-block-csi-driver-operator-rhel8"
+      "Name": "openshift4/ose-powervs-cloud-controller-manager-rhel8"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202649478002",
+      "ID": "oval:com.redhat.cve:obj:202649478007",
       "Version": "637",
       "Name": "openshift4/ose-must-gather"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202649478018",
-      "Version": "637",
-      "Name": "openshift4/ptp-must-gather-rhel8"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202649478030",
+      "ID": "oval:com.redhat.cve:obj:202649478039",
       "Version": "637",
       "Name": "openshift4/network-tools-rhel8"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202649478040",
+      "Version": "637",
+      "Name": "openshift4/ptp-must-gather-rhel8"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202650149001",
@@ -2656,6 +2671,16 @@
       "Name": "openstack-ironic-python-agent"
     },
     {
+      "ID": "oval:com.redhat.cve:obj:202654522001",
+      "Version": "637",
+      "Name": "python-msgpack"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202659879001",
+      "Version": "637",
+      "Name": "openshift4/ose-cluster-update-console-plugin-rhel9"
+    },
+    {
       "ID": "oval:com.redhat.cve:obj:202661712036",
       "Version": "637",
       "Name": "openshift4/ose-ovn-kubernetes"
@@ -2673,30 +2698,25 @@
     {
       "ID": "oval:com.redhat.cve:obj:202671201001",
       "Version": "637",
-      "Name": "openshift4/ose-baremetal-rhel8-operator"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202671201003",
-      "Version": "637",
-      "Name": "python-ironic-prometheus-exporter"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202671201006",
-      "Version": "637",
-      "Name": "python-ironicclient"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202671201007",
-      "Version": "637",
-      "Name": "openstack-ironic-inspector"
+      "Name": "python-ironic-lib"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202671201008",
       "Version": "637",
-      "Name": "python-ironic-lib"
+      "Name": "python-ironicclient"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202673499002",
+      "ID": "oval:com.redhat.cve:obj:202671201010",
+      "Version": "637",
+      "Name": "python-ironic-prometheus-exporter"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202671201012",
+      "Version": "637",
+      "Name": "openstack-ironic-inspector"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202673499001",
       "Version": "637",
       "Name": "openshift4/ose-etcd"
     },
@@ -2706,7 +2726,7 @@
       "Name": "openshift4/metallb-operator-rhel8"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202682976002",
+      "ID": "oval:com.redhat.cve:obj:202682976001",
       "Version": "637",
       "Name": "openshift4/ose-image-customization-controller-rhel8"
     },
@@ -2736,7 +2756,7 @@
       "Name": "nss-altfiles"
     },
     {
-      "ID": "oval:com.redhat.unaffected:obj:202011023004",
+      "ID": "oval:com.redhat.unaffected:obj:202011023003",
       "Version": "635",
       "Name": "python-coverage"
     },
@@ -2746,7 +2766,7 @@
       "Name": "flac"
     },
     {
-      "ID": "oval:com.redhat.unaffected:obj:202028362002",
+      "ID": "oval:com.redhat.unaffected:obj:202028362001",
       "Version": "635",
       "Name": "machine-config-daemon"
     },
@@ -2761,49 +2781,49 @@
       "Name": "ansible-runner"
     },
     {
-      "ID": "oval:com.redhat.unaffected:obj:20214238002",
-      "Version": "635",
-      "Name": "openshift4/ose-grafana"
-    },
-    {
-      "ID": "oval:com.redhat.unaffected:obj:20214238005",
-      "Version": "635",
-      "Name": "openshift4/ose-cluster-platform-operators-manager-rhel8"
-    },
-    {
       "ID": "oval:com.redhat.unaffected:obj:20214238007",
-      "Version": "635",
-      "Name": "openshift4/special-resource-rhel8-operator"
-    },
-    {
-      "ID": "oval:com.redhat.unaffected:obj:20214238017",
-      "Version": "635",
-      "Name": "openshift4/bare-metal-event-relay-rhel8-operator"
-    },
-    {
-      "ID": "oval:com.redhat.unaffected:obj:20214238021",
-      "Version": "635",
-      "Name": "openshift4/topology-aware-lifecycle-manager-rhel8-operator"
-    },
-    {
-      "ID": "oval:com.redhat.unaffected:obj:20214238022",
-      "Version": "635",
-      "Name": "openshift-tech-preview/metallb-rhel8"
-    },
-    {
-      "ID": "oval:com.redhat.unaffected:obj:20214238024",
       "Version": "635",
       "Name": "openshift4/ose-gcp-filestore-csi-driver-rhel8"
     },
     {
-      "ID": "oval:com.redhat.unaffected:obj:20214238025",
+      "ID": "oval:com.redhat.unaffected:obj:20214238008",
+      "Version": "635",
+      "Name": "openshift4/topology-aware-lifecycle-manager-rhel8-operator"
+    },
+    {
+      "ID": "oval:com.redhat.unaffected:obj:20214238009",
+      "Version": "635",
+      "Name": "openshift4/special-resource-rhel8-operator"
+    },
+    {
+      "ID": "oval:com.redhat.unaffected:obj:20214238014",
       "Version": "635",
       "Name": "openshift4/ose-operator-marketplace"
     },
     {
-      "ID": "oval:com.redhat.unaffected:obj:20214238033",
+      "ID": "oval:com.redhat.unaffected:obj:20214238015",
       "Version": "635",
       "Name": "openshift4/bare-metal-event-relay-operator-bundle"
+    },
+    {
+      "ID": "oval:com.redhat.unaffected:obj:20214238023",
+      "Version": "635",
+      "Name": "openshift4/ose-cluster-platform-operators-manager-rhel8"
+    },
+    {
+      "ID": "oval:com.redhat.unaffected:obj:20214238027",
+      "Version": "635",
+      "Name": "openshift4/bare-metal-event-relay-rhel8-operator"
+    },
+    {
+      "ID": "oval:com.redhat.unaffected:obj:20214238030",
+      "Version": "635",
+      "Name": "openshift4/ose-grafana"
+    },
+    {
+      "ID": "oval:com.redhat.unaffected:obj:20214238031",
+      "Version": "635",
+      "Name": "openshift-tech-preview/metallb-rhel8"
     },
     {
       "ID": "oval:com.redhat.unaffected:obj:20221343001",
@@ -2838,17 +2858,17 @@
     {
       "ID": "oval:com.redhat.unaffected:obj:202345288001",
       "Version": "635",
-      "Name": "ibm-powervs-block-csi-driver"
+      "Name": "openshift4/ose-cluster-nfd-operator"
     },
     {
-      "ID": "oval:com.redhat.unaffected:obj:202345288002",
+      "ID": "oval:com.redhat.unaffected:obj:202345288003",
       "Version": "635",
-      "Name": "cluster-version-operator"
+      "Name": "ibm-powervs-block-csi-driver"
     },
     {
       "ID": "oval:com.redhat.unaffected:obj:202345288004",
       "Version": "635",
-      "Name": "openshift4/ose-cluster-nfd-operator"
+      "Name": "cluster-version-operator"
     },
     {
       "ID": "oval:com.redhat.unaffected:obj:202352323001",
@@ -2861,54 +2881,14 @@
       "Name": "openvswitch3.3"
     },
     {
+      "ID": "oval:com.redhat.unaffected:obj:202422195001",
+      "Version": "635",
+      "Name": "python-jinja2"
+    },
+    {
       "ID": "oval:com.redhat.unaffected:obj:202422195002",
       "Version": "635",
       "Name": "openshift4-aws-iso"
-    },
-    {
-      "ID": "oval:com.redhat.unaffected:obj:202424786005",
-      "Version": "635",
-      "Name": "openshift4/metallb-rhel9"
-    },
-    {
-      "ID": "oval:com.redhat.unaffected:obj:202424786007",
-      "Version": "635",
-      "Name": "openshift4/ose-csi-driver-shared-resource-operator-rhel8"
-    },
-    {
-      "ID": "oval:com.redhat.unaffected:obj:202424786008",
-      "Version": "635",
-      "Name": "openshift4/ose-aws-efs-csi-driver-rhel8-operator"
-    },
-    {
-      "ID": "oval:com.redhat.unaffected:obj:202424786011",
-      "Version": "635",
-      "Name": "openshift4/ose-azure-file-csi-driver-operator-rhel9"
-    },
-    {
-      "ID": "oval:com.redhat.unaffected:obj:202424786014",
-      "Version": "635",
-      "Name": "openshift4/ose-openstack-cinder-csi-driver-rhel8-operator"
-    },
-    {
-      "ID": "oval:com.redhat.unaffected:obj:202424786015",
-      "Version": "635",
-      "Name": "openshift4/ose-azure-disk-csi-driver-rhel8-operator"
-    },
-    {
-      "ID": "oval:com.redhat.unaffected:obj:202424786017",
-      "Version": "635",
-      "Name": "openshift4/ose-vsphere-csi-driver-operator-rhel8"
-    },
-    {
-      "ID": "oval:com.redhat.unaffected:obj:202424786024",
-      "Version": "635",
-      "Name": "openshift4/ose-azure-file-csi-driver-operator-rhel8"
-    },
-    {
-      "ID": "oval:com.redhat.unaffected:obj:202424786031",
-      "Version": "635",
-      "Name": "openshift4/ose-csi-driver-manila-rhel8-operator"
     },
     {
       "ID": "oval:com.redhat.unaffected:obj:20246104001",
@@ -2916,14 +2896,24 @@
       "Name": "openshift4/ose-cluster-image-registry-operator"
     },
     {
-      "ID": "oval:com.redhat.unaffected:obj:20246104003",
+      "ID": "oval:com.redhat.unaffected:obj:20246104004",
       "Version": "635",
-      "Name": "openshift4/ose-ibm-vpc-block-csi-driver-operator-rhel8"
+      "Name": "openshift4/ose-ibm-vpc-node-label-updater-rhel8"
     },
     {
       "ID": "oval:com.redhat.unaffected:obj:20246104005",
       "Version": "635",
-      "Name": "openshift4/ose-ibm-vpc-node-label-updater-rhel8"
+      "Name": "openshift4/ose-ibm-vpc-block-csi-driver-operator-rhel8"
+    },
+    {
+      "ID": "oval:com.redhat.unaffected:obj:202515558022",
+      "Version": "635",
+      "Name": "openshift4/metallb-rhel9"
+    },
+    {
+      "ID": "oval:com.redhat.unaffected:obj:202529781011",
+      "Version": "635",
+      "Name": "openshift4/ose-cluster-baremetal-operator-rhel8"
     },
     {
       "ID": "oval:com.redhat.unaffected:obj:20254563003",
@@ -2936,19 +2926,34 @@
       "Name": "openshift4/ose-docker-registry"
     },
     {
-      "ID": "oval:com.redhat.unaffected:obj:202566418011",
+      "ID": "oval:com.redhat.unaffected:obj:202566418001",
       "Version": "635",
-      "Name": "openshift4/ose-cluster-update-keys-rhel9"
+      "Name": "openshift4/ose-egress-router-rhel9"
     },
     {
-      "ID": "oval:com.redhat.unaffected:obj:202566418049",
+      "ID": "oval:com.redhat.unaffected:obj:202566418015",
       "Version": "635",
-      "Name": "openshift4/ose-vsphere-cloud-controller-manager-rhel9"
+      "Name": "openshift4/ose-ibm-cloud-controller-manager-rhel9"
     },
     {
-      "ID": "oval:com.redhat.unaffected:obj:202566418051",
+      "ID": "oval:com.redhat.unaffected:obj:202566418016",
       "Version": "635",
-      "Name": "openshift4/ose-multus-route-override-cni-rhel9"
+      "Name": "openshift4/ose-network-interface-bond-cni-rhel9"
+    },
+    {
+      "ID": "oval:com.redhat.unaffected:obj:202566418032",
+      "Version": "635",
+      "Name": "openshift4/ose-pod-rhel9"
+    },
+    {
+      "ID": "oval:com.redhat.unaffected:obj:202566418043",
+      "Version": "635",
+      "Name": "openshift4/ose-azure-file-csi-driver-operator-rhel9"
+    },
+    {
+      "ID": "oval:com.redhat.unaffected:obj:202566418061",
+      "Version": "635",
+      "Name": "openshift4/ose-keepalived-ipfailover-rhel9"
     },
     {
       "ID": "oval:com.redhat.unaffected:obj:202566418065",
@@ -2956,54 +2961,44 @@
       "Name": "openshift4/pf-status-relay-rhel9"
     },
     {
-      "ID": "oval:com.redhat.unaffected:obj:202566418081",
-      "Version": "635",
-      "Name": "openshift4/ose-egress-router-rhel9"
-    },
-    {
-      "ID": "oval:com.redhat.unaffected:obj:202566418083",
-      "Version": "635",
-      "Name": "openshift4/ose-network-interface-bond-cni-rhel9"
-    },
-    {
-      "ID": "oval:com.redhat.unaffected:obj:202566418087",
-      "Version": "635",
-      "Name": "openshift4/helloworld-operator-rhel9"
-    },
-    {
-      "ID": "oval:com.redhat.unaffected:obj:202566418135",
-      "Version": "635",
-      "Name": "openshift4/rdma-cni-rhel9"
-    },
-    {
-      "ID": "oval:com.redhat.unaffected:obj:202566418141",
-      "Version": "635",
-      "Name": "openshift4/ose-cluster-autoscaler-rhel9"
-    },
-    {
-      "ID": "oval:com.redhat.unaffected:obj:202566418143",
+      "ID": "oval:com.redhat.unaffected:obj:202566418106",
       "Version": "635",
       "Name": "openshift4/ose-egress-dns-proxy-rhel9"
     },
     {
-      "ID": "oval:com.redhat.unaffected:obj:202566418169",
-      "Version": "635",
-      "Name": "openshift4/ose-ibm-cloud-controller-manager-rhel9"
-    },
-    {
-      "ID": "oval:com.redhat.unaffected:obj:202566418194",
-      "Version": "635",
-      "Name": "openshift4/ose-keepalived-ipfailover-rhel9"
-    },
-    {
-      "ID": "oval:com.redhat.unaffected:obj:202566418231",
+      "ID": "oval:com.redhat.unaffected:obj:202566418153",
       "Version": "635",
       "Name": "openshift4/ose-egress-http-proxy-rhel9"
     },
     {
-      "ID": "oval:com.redhat.unaffected:obj:202566418235",
+      "ID": "oval:com.redhat.unaffected:obj:202566418183",
       "Version": "635",
-      "Name": "openshift4/ose-pod-rhel9"
+      "Name": "openshift4/helloworld-operator-rhel9"
+    },
+    {
+      "ID": "oval:com.redhat.unaffected:obj:202566418203",
+      "Version": "635",
+      "Name": "openshift4/ose-cluster-autoscaler-rhel9"
+    },
+    {
+      "ID": "oval:com.redhat.unaffected:obj:202566418218",
+      "Version": "635",
+      "Name": "openshift4/ose-vsphere-cloud-controller-manager-rhel9"
+    },
+    {
+      "ID": "oval:com.redhat.unaffected:obj:202566418220",
+      "Version": "635",
+      "Name": "openshift4/rdma-cni-rhel9"
+    },
+    {
+      "ID": "oval:com.redhat.unaffected:obj:202566418223",
+      "Version": "635",
+      "Name": "openshift4/ose-cluster-update-keys-rhel9"
+    },
+    {
+      "ID": "oval:com.redhat.unaffected:obj:202566418232",
+      "Version": "635",
+      "Name": "openshift4/ose-multus-route-override-cni-rhel9"
     },
     {
       "ID": "oval:com.redhat.unaffected:obj:20257195001",
@@ -3016,22 +3011,17 @@
       "Name": "openshift4/noderesourcetopology-scheduler-rhel9"
     },
     {
-      "ID": "oval:com.redhat.unaffected:obj:2026123876002",
+      "ID": "oval:com.redhat.unaffected:obj:2026123876001",
       "Version": "635",
       "Name": "containers-common"
     },
     {
-      "ID": "oval:com.redhat.unaffected:obj:202617106006",
+      "ID": "oval:com.redhat.unaffected:obj:2026146567003",
       "Version": "635",
-      "Name": "openshift4/numaresources-rhel9-operator"
+      "Name": "openshift/ose-rhel-coreos-10"
     },
     {
-      "ID": "oval:com.redhat.unaffected:obj:202617106008",
-      "Version": "635",
-      "Name": "openshift4/numaresources-rhel8-operator"
-    },
-    {
-      "ID": "oval:com.redhat.unaffected:obj:202627459002",
+      "ID": "oval:com.redhat.unaffected:obj:202627459003",
       "Version": "635",
       "Name": "python-redis"
     },
@@ -3053,25 +3043,25 @@
     {
       "ID": "oval:com.redhat.unaffected:obj:202642151004",
       "Version": "635",
-      "Name": "openshift4/ose-telemeter"
+      "Name": "openshift4/ose-prometheus-operator-admission-webhook-rhel8"
     },
     {
       "ID": "oval:com.redhat.unaffected:obj:202642151005",
       "Version": "635",
-      "Name": "openshift4/ose-cluster-monitoring-operator"
-    },
-    {
-      "ID": "oval:com.redhat.unaffected:obj:202642151008",
-      "Version": "635",
-      "Name": "openshift4/ose-prometheus-operator-admission-webhook-rhel8"
-    },
-    {
-      "ID": "oval:com.redhat.unaffected:obj:202642151009",
-      "Version": "635",
       "Name": "openshift4/ose-prometheus-operator"
     },
     {
-      "ID": "oval:com.redhat.unaffected:obj:202642151010",
+      "ID": "oval:com.redhat.unaffected:obj:202642151006",
+      "Version": "635",
+      "Name": "openshift4/ose-cluster-monitoring-operator"
+    },
+    {
+      "ID": "oval:com.redhat.unaffected:obj:202642151007",
+      "Version": "635",
+      "Name": "openshift4/ose-telemeter"
+    },
+    {
+      "ID": "oval:com.redhat.unaffected:obj:202642151009",
       "Version": "635",
       "Name": "openshift4/ose-prom-label-proxy"
     },
@@ -3081,7 +3071,7 @@
       "Name": "openshift4/ose-prometheus-config-reloader"
     },
     {
-      "ID": "oval:com.redhat.unaffected:obj:202642154001",
+      "ID": "oval:com.redhat.unaffected:obj:202642154015",
       "Version": "635",
       "Name": "openshift4/kube-metrics-server-rhel8"
     },
@@ -3094,6 +3084,11 @@
       "ID": "oval:com.redhat.unaffected:obj:202644889001",
       "Version": "635",
       "Name": "python-webob"
+    },
+    {
+      "ID": "oval:com.redhat.unaffected:obj:202646680014",
+      "Version": "635",
+      "Name": "openshift4/numaresources-rhel9-operator"
     },
     {
       "ID": "oval:com.redhat.unaffected:obj:202646680070",
@@ -3111,7 +3106,7 @@
       "Name": "openshift4/dpdk-base-rhel8"
     },
     {
-      "ID": "oval:com.redhat.unaffected:obj:202666792002",
+      "ID": "oval:com.redhat.unaffected:obj:202666792004",
       "Version": "635",
       "Name": "openshift4/topology-aware-lifecycle-manager-recovery-rhel8"
     },
@@ -3121,29 +3116,29 @@
       "Name": "openshift4/ose-clusterresourceoverride-rhel8-operator"
     },
     {
-      "ID": "oval:com.redhat.unaffected:obj:202678659011",
-      "Version": "635",
-      "Name": "openshift-kuryr"
-    },
-    {
-      "ID": "oval:com.redhat.unaffected:obj:202678659015",
-      "Version": "635",
-      "Name": "openshift4/ose-cluster-version-operator"
-    },
-    {
-      "ID": "oval:com.redhat.unaffected:obj:202678660002",
+      "ID": "oval:com.redhat.unaffected:obj:202678659002",
       "Version": "635",
       "Name": "openshift4/ose-vertical-pod-autoscaler-rhel8-operator"
     },
     {
-      "ID": "oval:com.redhat.unaffected:obj:202678660004",
+      "ID": "oval:com.redhat.unaffected:obj:202678659006",
       "Version": "635",
-      "Name": "openshift4/ose-vertical-pod-autoscaler-rhel8"
+      "Name": "openshift4/ose-clusterresourceoverride-rhel8"
     },
     {
-      "ID": "oval:com.redhat.unaffected:obj:202678660005",
+      "ID": "oval:com.redhat.unaffected:obj:202678659016",
+      "Version": "635",
+      "Name": "openshift-kuryr"
+    },
+    {
+      "ID": "oval:com.redhat.unaffected:obj:202678660010",
       "Version": "635",
       "Name": "openshift4/ose-gcp-pd-csi-driver-operator-rhel8"
+    },
+    {
+      "ID": "oval:com.redhat.unaffected:obj:202678660012",
+      "Version": "635",
+      "Name": "openshift4/ose-vertical-pod-autoscaler-rhel8"
     },
     {
       "ID": "oval:com.redhat.unaffected:obj:202681642001",
@@ -3151,7 +3146,7 @@
       "Name": "unbound"
     },
     {
-      "ID": "oval:com.redhat.unaffected:obj:202684304002",
+      "ID": "oval:com.redhat.unaffected:obj:202684304001",
       "Version": "635",
       "Name": "openshift4/ose-kube-rbac-proxy"
     }

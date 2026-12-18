@@ -33,12 +33,12 @@
     {
       "ID": "oval:com.redhat.cve:obj:202424790001",
       "Version": "637",
-      "Name": "snmp-notifier"
+      "Name": "rhceph/grafana-rhel9"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202424790002",
       "Version": "637",
-      "Name": "rhceph/grafana-rhel9"
+      "Name": "snmp-notifier"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202425621001",
@@ -101,14 +101,14 @@
       "Name": "brace-expansion"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:2026102554001",
+      "ID": "oval:com.redhat.cve:obj:202568121003",
       "Version": "637",
-      "Name": "liborc"
+      "Name": "thrift"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026102554002",
       "Version": "637",
-      "Name": "thrift"
+      "Name": "liborc"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202626081001",
@@ -116,7 +116,7 @@
       "Name": "rhceph/rhceph-haproxy-rhel9"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202633818001",
+      "ID": "oval:com.redhat.cve:obj:202633818002",
       "Version": "637",
       "Name": "libarrow"
     },

@@ -233316,6 +233316,18 @@
     },
     {
       "Check": "at least one",
+      "Comment": "firefox is earlier than 0:153.6.0-1.el7_9",
+      "ID": "oval:com.redhat.rhsa:tst:2026104665001",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20140741001"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026104665001"
+      }
+    },
+    {
+      "Check": "at least one",
       "Comment": "kernel-rt is earlier than 0:3.10.0-1160.170.1.rt56.1322.el7",
       "ID": "oval:com.redhat.rhsa:tst:2026104678001",
       "Version": "640",
@@ -235212,6 +235224,822 @@
     },
     {
       "Check": "at least one",
+      "Comment": "tigervnc is earlier than 0:1.8.0-36.el7_9.6",
+      "ID": "oval:com.redhat.rhsa:tst:2026105828001",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20152233001"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026105828001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "tigervnc-icons is earlier than 0:1.8.0-36.el7_9.6",
+      "ID": "oval:com.redhat.rhsa:tst:2026105828003",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20152233002"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026105828003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "tigervnc-license is earlier than 0:1.8.0-36.el7_9.6",
+      "ID": "oval:com.redhat.rhsa:tst:2026105828005",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20152233003"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026105828003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "tigervnc-server is earlier than 0:1.8.0-36.el7_9.6",
+      "ID": "oval:com.redhat.rhsa:tst:2026105828007",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20152233004"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026105828001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "tigervnc-server-applet is earlier than 0:1.8.0-36.el7_9.6",
+      "ID": "oval:com.redhat.rhsa:tst:2026105828009",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20152233005"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026105828003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "tigervnc-server-minimal is earlier than 0:1.8.0-36.el7_9.6",
+      "ID": "oval:com.redhat.rhsa:tst:2026105828011",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20152233006"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026105828001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "tigervnc-server-module is earlier than 0:1.8.0-36.el7_9.6",
+      "ID": "oval:com.redhat.rhsa:tst:2026105828013",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20152233007"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026105828004"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "xfsprogs is earlier than 0:4.5.0-22.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026106277001",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20152151001"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026106277001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "xfsprogs-devel is earlier than 0:4.5.0-22.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026106277003",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20152151002"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026106277001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "gdb is earlier than 0:7.6.1-120.1.el7_9",
+      "ID": "oval:com.redhat.rhsa:tst:2026106290001",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:2026106290001"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026106290001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "gdb is signed with Red Hat redhatrelease2 key",
+      "ID": "oval:com.redhat.rhsa:tst:2026106290002",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:2026106290001"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhba:ste:20150364002"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "gdb-doc is earlier than 0:7.6.1-120.1.el7_9",
+      "ID": "oval:com.redhat.rhsa:tst:2026106290003",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:2026106290002"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026106290003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "gdb-doc is signed with Red Hat redhatrelease2 key",
+      "ID": "oval:com.redhat.rhsa:tst:2026106290004",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:2026106290002"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhba:ste:20150364002"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "gdb-gdbserver is earlier than 0:7.6.1-120.1.el7_9",
+      "ID": "oval:com.redhat.rhsa:tst:2026106290005",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:2026106290003"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026106290001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "gdb-gdbserver is signed with Red Hat redhatrelease2 key",
+      "ID": "oval:com.redhat.rhsa:tst:2026106290006",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:2026106290003"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhba:ste:20150364002"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "rpm is earlier than 0:4.11.3-48.el7_9.2",
+      "ID": "oval:com.redhat.rhsa:tst:2026106406001",
+      "Version": "638",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20141976001"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026106406001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "rpm-apidocs is earlier than 0:4.11.3-48.el7_9.2",
+      "ID": "oval:com.redhat.rhsa:tst:2026106406003",
+      "Version": "638",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20141976002"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026106406003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "rpm-build is earlier than 0:4.11.3-48.el7_9.2",
+      "ID": "oval:com.redhat.rhsa:tst:2026106406005",
+      "Version": "638",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20141976003"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026106406001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "rpm-build-libs is earlier than 0:4.11.3-48.el7_9.2",
+      "ID": "oval:com.redhat.rhsa:tst:2026106406007",
+      "Version": "638",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20141976004"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026106406004"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "rpm-cron is earlier than 0:4.11.3-48.el7_9.2",
+      "ID": "oval:com.redhat.rhsa:tst:2026106406009",
+      "Version": "638",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20141976005"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026106406003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "rpm-devel is earlier than 0:4.11.3-48.el7_9.2",
+      "ID": "oval:com.redhat.rhsa:tst:2026106406011",
+      "Version": "638",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20141976006"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026106406004"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "rpm-libs is earlier than 0:4.11.3-48.el7_9.2",
+      "ID": "oval:com.redhat.rhsa:tst:2026106406013",
+      "Version": "638",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20141976007"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026106406004"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "rpm-plugin-systemd-inhibit is earlier than 0:4.11.3-48.el7_9.2",
+      "ID": "oval:com.redhat.rhsa:tst:2026106406015",
+      "Version": "638",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20214785008"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026106406001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "rpm-python is earlier than 0:4.11.3-48.el7_9.2",
+      "ID": "oval:com.redhat.rhsa:tst:2026106406017",
+      "Version": "638",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20141976008"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026106406001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "rpm-sign is earlier than 0:4.11.3-48.el7_9.2",
+      "ID": "oval:com.redhat.rhsa:tst:2026106406019",
+      "Version": "638",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20141976009"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026106406001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libgsf is earlier than 0:1.14.26-7.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026106603001",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152116029"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026106603001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libgsf-devel is earlier than 0:1.14.26-7.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026106603003",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152116030"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026106603001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "qt is earlier than 1:4.8.7-10.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026106708001",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20201172001"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026106708001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "qt-assistant is earlier than 1:4.8.7-10.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026106708003",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20201172002"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026106708003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "qt-config is earlier than 1:4.8.7-10.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026106708005",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20201172003"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026106708003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "qt-demos is earlier than 1:4.8.7-10.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026106708007",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20201172004"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026106708003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "qt-devel is earlier than 1:4.8.7-10.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026106708009",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20201172005"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026106708001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "qt-devel-private is earlier than 1:4.8.7-10.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026106708011",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20201172006"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026106708004"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "qt-doc is earlier than 1:4.8.7-10.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026106708013",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20201172007"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026106708004"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "qt-examples is earlier than 1:4.8.7-10.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026106708015",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20201172008"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026106708003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "qt-mysql is earlier than 1:4.8.7-10.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026106708017",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20201172009"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026106708001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "qt-odbc is earlier than 1:4.8.7-10.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026106708019",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20201172010"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026106708001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "qt-postgresql is earlier than 1:4.8.7-10.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026106708021",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20201172011"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026106708001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "qt-qdbusviewer is earlier than 1:4.8.7-10.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026106708023",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20201172012"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026106708003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "qt-qvfb is earlier than 1:4.8.7-10.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026106708025",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20201172013"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026106708003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "qt-x11 is earlier than 1:4.8.7-10.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026106708027",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20201172014"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026106708001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "firefox is earlier than 0:153.8.0-1.el7_9",
+      "ID": "oval:com.redhat.rhsa:tst:2026106927001",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20140741001"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026106927001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "bpftool is earlier than 0:3.10.0-1160.172.1.el7",
+      "ID": "oval:com.redhat.rhsa:tst:2026107000001",
+      "Version": "638",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20183083001"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026107000001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "kernel is earlier than 0:3.10.0-1160.172.1.el7",
+      "ID": "oval:com.redhat.rhsa:tst:2026107000003",
+      "Version": "638",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20140678001"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026107000001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "kernel-abi-whitelists is earlier than 0:3.10.0-1160.172.1.el7",
+      "ID": "oval:com.redhat.rhsa:tst:2026107000005",
+      "Version": "638",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20140678002"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026107000003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "kernel-bootwrapper is earlier than 0:3.10.0-1160.172.1.el7",
+      "ID": "oval:com.redhat.rhsa:tst:2026107000007",
+      "Version": "638",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20140678003"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026107000004"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "kernel-debug is earlier than 0:3.10.0-1160.172.1.el7",
+      "ID": "oval:com.redhat.rhsa:tst:2026107000009",
+      "Version": "638",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20140678004"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026107000001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "kernel-debug-devel is earlier than 0:3.10.0-1160.172.1.el7",
+      "ID": "oval:com.redhat.rhsa:tst:2026107000011",
+      "Version": "638",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20140678005"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026107000001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "kernel-devel is earlier than 0:3.10.0-1160.172.1.el7",
+      "ID": "oval:com.redhat.rhsa:tst:2026107000013",
+      "Version": "638",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20140678006"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026107000001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "kernel-doc is earlier than 0:3.10.0-1160.172.1.el7",
+      "ID": "oval:com.redhat.rhsa:tst:2026107000015",
+      "Version": "638",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20140678007"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026107000003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "kernel-kdump is earlier than 0:3.10.0-1160.172.1.el7",
+      "ID": "oval:com.redhat.rhsa:tst:2026107000017",
+      "Version": "638",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20140678009"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026107000005"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "kernel-kdump-devel is earlier than 0:3.10.0-1160.172.1.el7",
+      "ID": "oval:com.redhat.rhsa:tst:2026107000019",
+      "Version": "638",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20140678010"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026107000005"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "kernel-tools is earlier than 0:3.10.0-1160.172.1.el7",
+      "ID": "oval:com.redhat.rhsa:tst:2026107000021",
+      "Version": "638",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20140678011"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026107000006"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "kernel-tools-libs is earlier than 0:3.10.0-1160.172.1.el7",
+      "ID": "oval:com.redhat.rhsa:tst:2026107000023",
+      "Version": "638",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20140678012"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026107000006"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "kernel-tools-libs-devel is earlier than 0:3.10.0-1160.172.1.el7",
+      "ID": "oval:com.redhat.rhsa:tst:2026107000025",
+      "Version": "638",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20140678013"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026107000006"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "perf is earlier than 0:3.10.0-1160.172.1.el7",
+      "ID": "oval:com.redhat.rhsa:tst:2026107000027",
+      "Version": "638",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20140678014"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026107000001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "python-perf is earlier than 0:3.10.0-1160.172.1.el7",
+      "ID": "oval:com.redhat.rhsa:tst:2026107000029",
+      "Version": "638",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20140678015"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026107000001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "kernel-rt is earlier than 0:3.10.0-1160.172.1.rt56.1324.el7",
+      "ID": "oval:com.redhat.rhsa:tst:2026107001001",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20203527001"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026107001001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "kernel-rt-debug is earlier than 0:3.10.0-1160.172.1.rt56.1324.el7",
+      "ID": "oval:com.redhat.rhsa:tst:2026107001003",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20203527002"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026107001001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "kernel-rt-debug-devel is earlier than 0:3.10.0-1160.172.1.rt56.1324.el7",
+      "ID": "oval:com.redhat.rhsa:tst:2026107001005",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20203527003"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026107001001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "kernel-rt-devel is earlier than 0:3.10.0-1160.172.1.rt56.1324.el7",
+      "ID": "oval:com.redhat.rhsa:tst:2026107001007",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20203527005"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026107001001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "kernel-rt-doc is earlier than 0:3.10.0-1160.172.1.rt56.1324.el7",
+      "ID": "oval:com.redhat.rhsa:tst:2026107001009",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20203527006"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026107001003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "kernel-rt-trace is earlier than 0:3.10.0-1160.172.1.rt56.1324.el7",
+      "ID": "oval:com.redhat.rhsa:tst:2026107001011",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20203527008"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026107001001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "kernel-rt-trace-devel is earlier than 0:3.10.0-1160.172.1.rt56.1324.el7",
+      "ID": "oval:com.redhat.rhsa:tst:2026107001013",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20203527009"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026107001001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "qt5-qt3d is earlier than 0:5.9.7-1.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026107509001",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20192135017"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026104748001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "qt5-qt3d-devel is earlier than 0:5.9.7-1.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026107509003",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20192135018"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026104748001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "qt5-qt3d-doc is earlier than 0:5.9.7-1.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026107509005",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20192135019"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026107509003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "qt5-qt3d-examples is earlier than 0:5.9.7-1.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026107509007",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20192135020"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026104748003"
+      }
+    },
+    {
+      "Check": "at least one",
       "Comment": "kernel-rt is earlier than 0:3.10.0-1160.148.1.rt56.1300.el7",
       "ID": "oval:com.redhat.rhsa:tst:202610756001",
       "Version": "638",
@@ -235292,6 +236120,3078 @@
       },
       "State": {
         "StateRef": "oval:com.redhat.rhsa:ste:202610756001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "bpftool is earlier than 0:3.10.0-1160.173.1.el7",
+      "ID": "oval:com.redhat.rhsa:tst:2026108700001",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20183083001"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026108700001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "kernel is earlier than 0:3.10.0-1160.173.1.el7",
+      "ID": "oval:com.redhat.rhsa:tst:2026108700003",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20140678001"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026108700001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "kernel-abi-whitelists is earlier than 0:3.10.0-1160.173.1.el7",
+      "ID": "oval:com.redhat.rhsa:tst:2026108700005",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20140678002"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026108700003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "kernel-bootwrapper is earlier than 0:3.10.0-1160.173.1.el7",
+      "ID": "oval:com.redhat.rhsa:tst:2026108700007",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20140678003"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026108700004"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "kernel-debug is earlier than 0:3.10.0-1160.173.1.el7",
+      "ID": "oval:com.redhat.rhsa:tst:2026108700009",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20140678004"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026108700001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "kernel-debug-devel is earlier than 0:3.10.0-1160.173.1.el7",
+      "ID": "oval:com.redhat.rhsa:tst:2026108700011",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20140678005"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026108700001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "kernel-devel is earlier than 0:3.10.0-1160.173.1.el7",
+      "ID": "oval:com.redhat.rhsa:tst:2026108700013",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20140678006"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026108700001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "kernel-doc is earlier than 0:3.10.0-1160.173.1.el7",
+      "ID": "oval:com.redhat.rhsa:tst:2026108700015",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20140678007"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026108700003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "kernel-kdump is earlier than 0:3.10.0-1160.173.1.el7",
+      "ID": "oval:com.redhat.rhsa:tst:2026108700017",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20140678009"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026108700005"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "kernel-kdump-devel is earlier than 0:3.10.0-1160.173.1.el7",
+      "ID": "oval:com.redhat.rhsa:tst:2026108700019",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20140678010"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026108700005"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "kernel-tools is earlier than 0:3.10.0-1160.173.1.el7",
+      "ID": "oval:com.redhat.rhsa:tst:2026108700021",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20140678011"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026108700006"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "kernel-tools-libs is earlier than 0:3.10.0-1160.173.1.el7",
+      "ID": "oval:com.redhat.rhsa:tst:2026108700023",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20140678012"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026108700006"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "kernel-tools-libs-devel is earlier than 0:3.10.0-1160.173.1.el7",
+      "ID": "oval:com.redhat.rhsa:tst:2026108700025",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20140678013"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026108700006"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "perf is earlier than 0:3.10.0-1160.173.1.el7",
+      "ID": "oval:com.redhat.rhsa:tst:2026108700027",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20140678014"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026108700001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "python-perf is earlier than 0:3.10.0-1160.173.1.el7",
+      "ID": "oval:com.redhat.rhsa:tst:2026108700029",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20140678015"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026108700001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "kernel-rt is earlier than 0:3.10.0-1160.173.1.rt56.1325.el7",
+      "ID": "oval:com.redhat.rhsa:tst:2026109148001",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20203527001"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109148001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "kernel-rt-debug is earlier than 0:3.10.0-1160.173.1.rt56.1325.el7",
+      "ID": "oval:com.redhat.rhsa:tst:2026109148003",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20203527002"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109148001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "kernel-rt-debug-devel is earlier than 0:3.10.0-1160.173.1.rt56.1325.el7",
+      "ID": "oval:com.redhat.rhsa:tst:2026109148005",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20203527003"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109148001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "kernel-rt-devel is earlier than 0:3.10.0-1160.173.1.rt56.1325.el7",
+      "ID": "oval:com.redhat.rhsa:tst:2026109148007",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20203527005"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109148001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "kernel-rt-doc is earlier than 0:3.10.0-1160.173.1.rt56.1325.el7",
+      "ID": "oval:com.redhat.rhsa:tst:2026109148009",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20203527006"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109148003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "kernel-rt-trace is earlier than 0:3.10.0-1160.173.1.rt56.1325.el7",
+      "ID": "oval:com.redhat.rhsa:tst:2026109148011",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20203527008"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109148001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "kernel-rt-trace-devel is earlier than 0:3.10.0-1160.173.1.rt56.1325.el7",
+      "ID": "oval:com.redhat.rhsa:tst:2026109148013",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20203527009"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109148001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "openssh is earlier than 0:7.4p1-23.el7_9.5",
+      "ID": "oval:com.redhat.rhsa:tst:2026109233001",
+      "Version": "639",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20150425001"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109233001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "openssh-askpass is earlier than 0:7.4p1-23.el7_9.5",
+      "ID": "oval:com.redhat.rhsa:tst:2026109233003",
+      "Version": "639",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20150425002"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109233001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "openssh-cavs is earlier than 0:7.4p1-23.el7_9.5",
+      "ID": "oval:com.redhat.rhsa:tst:2026109233005",
+      "Version": "639",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20172029003"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109233001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "openssh-clients is earlier than 0:7.4p1-23.el7_9.5",
+      "ID": "oval:com.redhat.rhsa:tst:2026109233007",
+      "Version": "639",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20150425003"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109233001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "openssh-keycat is earlier than 0:7.4p1-23.el7_9.5",
+      "ID": "oval:com.redhat.rhsa:tst:2026109233009",
+      "Version": "639",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20150425004"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109233001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "openssh-ldap is earlier than 0:7.4p1-23.el7_9.5",
+      "ID": "oval:com.redhat.rhsa:tst:2026109233011",
+      "Version": "639",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20150425005"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109233001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "openssh-server is earlier than 0:7.4p1-23.el7_9.5",
+      "ID": "oval:com.redhat.rhsa:tst:2026109233013",
+      "Version": "639",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20150425006"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109233001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "openssh-server-sysvinit is earlier than 0:7.4p1-23.el7_9.5",
+      "ID": "oval:com.redhat.rhsa:tst:2026109233015",
+      "Version": "639",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20150425007"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109233001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "pam_ssh_agent_auth is earlier than 0:0.10.3-2.23.el7_9.5",
+      "ID": "oval:com.redhat.rhsa:tst:2026109233017",
+      "Version": "639",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20150425008"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109233003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "autocorr-af is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324001",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197049"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "autocorr-bg is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324003",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197050"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "autocorr-ca is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324005",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197051"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "autocorr-cs is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324007",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197052"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "autocorr-da is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324009",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197053"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "autocorr-de is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324011",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197054"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "autocorr-en is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324013",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197055"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "autocorr-es is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324015",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197056"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "autocorr-fa is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324017",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197057"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "autocorr-fi is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324019",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197058"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "autocorr-fr is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324021",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197059"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "autocorr-ga is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324023",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197060"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "autocorr-hr is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324025",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197061"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "autocorr-hu is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324027",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197062"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "autocorr-is is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324029",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197063"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "autocorr-it is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324031",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197064"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "autocorr-ja is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324033",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197065"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "autocorr-ko is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324035",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197066"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "autocorr-lb is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324037",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197067"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "autocorr-lt is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324039",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197068"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "autocorr-mn is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324041",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197069"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "autocorr-nl is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324043",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197070"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "autocorr-pl is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324045",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197071"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "autocorr-pt is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324047",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197072"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "autocorr-ro is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324049",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197073"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "autocorr-ru is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324051",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197074"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "autocorr-sk is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324053",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197075"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "autocorr-sl is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324055",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197076"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "autocorr-sr is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324057",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197077"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "autocorr-sv is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324059",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197078"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "autocorr-tr is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324061",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197079"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "autocorr-vi is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324063",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197080"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "autocorr-zh is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324065",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197081"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324067",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197082"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-base is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324069",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197083"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-bsh is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324071",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197084"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-calc is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324073",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197085"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-core is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324075",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197086"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-data is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324077",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20183054039"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-draw is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324079",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197087"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-emailmerge is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324081",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197088"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-filters is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324083",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197089"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-gdb-debug-support is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324085",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197090"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-glade is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324087",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197091"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-graphicfilter is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324089",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197092"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-gtk2 is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324091",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20183054046"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-gtk3 is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324093",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20183054047"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-help-ar is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324095",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20183054048"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-help-bg is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324097",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20183054049"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-help-bn is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324099",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20183054050"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-help-ca is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324101",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20183054051"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-help-cs is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324103",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20183054052"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-help-da is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324105",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20183054053"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-help-de is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324107",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20183054054"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-help-dz is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324109",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20183054055"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-help-el is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324111",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20183054056"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-help-es is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324113",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20183054057"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-help-et is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324115",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20183054058"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-help-eu is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324117",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20183054059"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-help-fi is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324119",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20183054060"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-help-fr is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324121",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20183054061"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-help-gl is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324123",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20183054062"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-help-gu is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324125",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20183054063"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-help-he is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324127",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20183054064"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-help-hi is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324129",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20183054065"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-help-hr is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324131",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20183054066"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-help-hu is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324133",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20183054067"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-help-id is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324135",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20183054068"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-help-it is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324137",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20183054069"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-help-ja is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324139",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20183054070"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-help-ko is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324141",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20183054071"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-help-lt is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324143",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20183054072"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-help-lv is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324145",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20183054073"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-help-nb is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324147",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20183054074"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-help-nl is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324149",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20183054075"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-help-nn is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324151",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20183054076"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-help-pl is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324153",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20183054077"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-help-pt-BR is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324155",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20183054078"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-help-pt-PT is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324157",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20183054079"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-help-ro is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324159",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20183054080"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-help-ru is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324161",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20183054081"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-help-si is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324163",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20183054082"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-help-sk is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324165",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20183054083"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-help-sl is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324167",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20183054084"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-help-sv is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324169",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20183054085"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-help-ta is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324171",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20183054086"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-help-tr is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324173",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20183054087"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-help-uk is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324175",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20183054088"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-help-zh-Hans is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324177",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20183054089"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-help-zh-Hant is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324179",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20183054090"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-impress is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324181",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197094"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-langpack-af is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324183",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197095"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-langpack-ar is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324185",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197096"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-langpack-as is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324187",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197097"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-langpack-bg is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324189",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197098"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-langpack-bn is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324191",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197099"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-langpack-br is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324193",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197100"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-langpack-ca is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324195",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197101"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-langpack-cs is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324197",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197102"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-langpack-cy is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324199",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197103"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-langpack-da is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324201",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197104"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-langpack-de is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324203",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197105"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-langpack-dz is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324205",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197106"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-langpack-el is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324207",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197107"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-langpack-en is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324209",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197108"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-langpack-es is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324211",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197109"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-langpack-et is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324213",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197110"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-langpack-eu is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324215",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197111"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-langpack-fa is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324217",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197112"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-langpack-fi is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324219",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197113"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-langpack-fr is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324221",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197114"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-langpack-ga is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324223",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197115"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-langpack-gl is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324225",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197116"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-langpack-gu is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324227",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197117"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-langpack-he is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324229",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197118"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-langpack-hi is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324231",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197119"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-langpack-hr is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324233",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197120"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-langpack-hu is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324235",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197121"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-langpack-id is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324237",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20183054119"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-langpack-it is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324239",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197122"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-langpack-ja is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324241",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197123"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-langpack-kk is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324243",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197124"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-langpack-kn is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324245",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197125"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-langpack-ko is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324247",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197126"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-langpack-lt is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324249",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197127"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-langpack-lv is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324251",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197128"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-langpack-mai is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324253",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197129"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-langpack-ml is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324255",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197130"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-langpack-mr is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324257",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197131"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-langpack-nb is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324259",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197132"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-langpack-nl is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324261",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197133"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-langpack-nn is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324263",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197134"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-langpack-nr is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324265",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197135"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-langpack-nso is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324267",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197136"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-langpack-or is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324269",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197137"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-langpack-pa is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324271",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197138"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-langpack-pl is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324273",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197139"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-langpack-pt-BR is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324275",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197140"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-langpack-pt-PT is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324277",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197141"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-langpack-ro is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324279",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197142"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-langpack-ru is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324281",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197143"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-langpack-si is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324283",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197144"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-langpack-sk is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324285",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197145"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-langpack-sl is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324287",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197146"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-langpack-sr is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324289",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197147"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-langpack-ss is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324291",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197148"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-langpack-st is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324293",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197149"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-langpack-sv is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324295",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197150"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-langpack-ta is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324297",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197151"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-langpack-te is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324299",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197152"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-langpack-th is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324301",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197153"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-langpack-tn is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324303",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197154"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-langpack-tr is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324305",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197155"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-langpack-ts is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324307",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197156"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-langpack-uk is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324309",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197157"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-langpack-ve is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324311",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197158"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-langpack-xh is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324313",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197159"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-langpack-zh-Hans is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324315",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197160"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-langpack-zh-Hant is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324317",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197161"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-langpack-zu is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324319",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197162"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-librelogo is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324321",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197163"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-math is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324323",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197164"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-nlpsolver is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324325",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197165"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-officebean is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324327",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197166"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-officebean-common is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324329",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20183054165"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-ogltrans is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324331",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197167"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-opensymbol-fonts is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324333",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197168"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-pdfimport is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324335",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197169"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-postgresql is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324337",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197170"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-pyuno is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324339",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197171"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-rhino is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324341",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197172"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-sdk is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324343",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197173"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-sdk-doc is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324345",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197174"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-ure is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324347",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197175"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-ure-common is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324349",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20183054175"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-wiki-publisher is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324351",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197176"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-writer is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324353",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197177"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-x11 is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324355",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20183054178"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreoffice-xsltfilter is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324357",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152197178"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreofficekit is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324359",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20171975130"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libreofficekit-devel is earlier than 1:5.3.6.1-28.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026109324361",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20171975131"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109324003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "gstreamer1-plugins-base is earlier than 0:1.10.4-4.el7_9.2",
+      "ID": "oval:com.redhat.rhsa:tst:2026109339001",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20172060013"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109339001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "gstreamer1-plugins-base-devel is earlier than 0:1.10.4-4.el7_9.2",
+      "ID": "oval:com.redhat.rhsa:tst:2026109339003",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20172060014"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109339001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "gstreamer1-plugins-base-devel-docs is earlier than 0:1.10.4-4.el7_9.2",
+      "ID": "oval:com.redhat.rhsa:tst:2026109339005",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20172060015"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109339003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "gstreamer1-plugins-base-tools is earlier than 0:1.10.4-4.el7_9.2",
+      "ID": "oval:com.redhat.rhsa:tst:2026109339007",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20172060016"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109339004"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "curl is earlier than 0:7.29.0-59.el7_9.3",
+      "ID": "oval:com.redhat.rhsa:tst:2026109352001",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20152159001"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109352001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libcurl is earlier than 0:7.29.0-59.el7_9.3",
+      "ID": "oval:com.redhat.rhsa:tst:2026109352003",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20152159002"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109352003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libcurl-devel is earlier than 0:7.29.0-59.el7_9.3",
+      "ID": "oval:com.redhat.rhsa:tst:2026109352005",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20152159003"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109352003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "krb5-devel is earlier than 0:1.15.1-55.el7_9.6",
+      "ID": "oval:com.redhat.rhsa:tst:2026109501001",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20192599001"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109501001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "krb5-libs is earlier than 0:1.15.1-55.el7_9.6",
+      "ID": "oval:com.redhat.rhsa:tst:2026109501003",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20192599002"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109501001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "krb5-pkinit is earlier than 0:1.15.1-55.el7_9.6",
+      "ID": "oval:com.redhat.rhsa:tst:2026109501005",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20192599003"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109501003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "krb5-server is earlier than 0:1.15.1-55.el7_9.6",
+      "ID": "oval:com.redhat.rhsa:tst:2026109501007",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20192599004"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109501003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "krb5-server-ldap is earlier than 0:1.15.1-55.el7_9.6",
+      "ID": "oval:com.redhat.rhsa:tst:2026109501009",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20192599005"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109501003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "krb5-workstation is earlier than 0:1.15.1-55.el7_9.6",
+      "ID": "oval:com.redhat.rhsa:tst:2026109501011",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20192599006"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109501003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libkadm5 is earlier than 0:1.15.1-55.el7_9.6",
+      "ID": "oval:com.redhat.rhsa:tst:2026109501013",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20192599007"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026109501001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "gstreamer-plugins-base is earlier than 0:0.10.36-12.el7_9",
+      "ID": "oval:com.redhat.rhsa:tst:2026111458001",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:2026111458001"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026111458001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "gstreamer-plugins-base is signed with Red Hat redhatrelease2 key",
+      "ID": "oval:com.redhat.rhsa:tst:2026111458002",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:2026111458001"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhba:ste:20150364002"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "gstreamer-plugins-base-devel is earlier than 0:0.10.36-12.el7_9",
+      "ID": "oval:com.redhat.rhsa:tst:2026111458003",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:2026111458002"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026111458001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "gstreamer-plugins-base-devel is signed with Red Hat redhatrelease2 key",
+      "ID": "oval:com.redhat.rhsa:tst:2026111458004",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:2026111458002"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhba:ste:20150364002"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "gstreamer-plugins-base-devel-docs is earlier than 0:0.10.36-12.el7_9",
+      "ID": "oval:com.redhat.rhsa:tst:2026111458005",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:2026111458003"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026111458003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "gstreamer-plugins-base-devel-docs is signed with Red Hat redhatrelease2 key",
+      "ID": "oval:com.redhat.rhsa:tst:2026111458006",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:2026111458003"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhba:ste:20150364002"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "gstreamer-plugins-base-tools is earlier than 0:0.10.36-12.el7_9",
+      "ID": "oval:com.redhat.rhsa:tst:2026111458007",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:2026111458004"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026111458004"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "gstreamer-plugins-base-tools is signed with Red Hat redhatrelease2 key",
+      "ID": "oval:com.redhat.rhsa:tst:2026111458008",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:2026111458004"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhba:ste:20150364002"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "bpftool is earlier than 0:3.10.0-1160.174.1.el7",
+      "ID": "oval:com.redhat.rhsa:tst:2026111662001",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20183083001"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026111662001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "kernel is earlier than 0:3.10.0-1160.174.1.el7",
+      "ID": "oval:com.redhat.rhsa:tst:2026111662003",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20140678001"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026111662001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "kernel-abi-whitelists is earlier than 0:3.10.0-1160.174.1.el7",
+      "ID": "oval:com.redhat.rhsa:tst:2026111662005",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20140678002"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026111662003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "kernel-bootwrapper is earlier than 0:3.10.0-1160.174.1.el7",
+      "ID": "oval:com.redhat.rhsa:tst:2026111662007",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20140678003"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026111662004"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "kernel-debug is earlier than 0:3.10.0-1160.174.1.el7",
+      "ID": "oval:com.redhat.rhsa:tst:2026111662009",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20140678004"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026111662001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "kernel-debug-devel is earlier than 0:3.10.0-1160.174.1.el7",
+      "ID": "oval:com.redhat.rhsa:tst:2026111662011",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20140678005"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026111662001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "kernel-devel is earlier than 0:3.10.0-1160.174.1.el7",
+      "ID": "oval:com.redhat.rhsa:tst:2026111662013",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20140678006"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026111662001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "kernel-doc is earlier than 0:3.10.0-1160.174.1.el7",
+      "ID": "oval:com.redhat.rhsa:tst:2026111662015",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20140678007"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026111662003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "kernel-kdump is earlier than 0:3.10.0-1160.174.1.el7",
+      "ID": "oval:com.redhat.rhsa:tst:2026111662017",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20140678009"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026111662005"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "kernel-kdump-devel is earlier than 0:3.10.0-1160.174.1.el7",
+      "ID": "oval:com.redhat.rhsa:tst:2026111662019",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20140678010"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026111662005"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "kernel-tools is earlier than 0:3.10.0-1160.174.1.el7",
+      "ID": "oval:com.redhat.rhsa:tst:2026111662021",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20140678011"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026111662006"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "kernel-tools-libs is earlier than 0:3.10.0-1160.174.1.el7",
+      "ID": "oval:com.redhat.rhsa:tst:2026111662023",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20140678012"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026111662006"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "kernel-tools-libs-devel is earlier than 0:3.10.0-1160.174.1.el7",
+      "ID": "oval:com.redhat.rhsa:tst:2026111662025",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20140678013"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026111662006"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "perf is earlier than 0:3.10.0-1160.174.1.el7",
+      "ID": "oval:com.redhat.rhsa:tst:2026111662027",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20140678014"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026111662001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "python-perf is earlier than 0:3.10.0-1160.174.1.el7",
+      "ID": "oval:com.redhat.rhsa:tst:2026111662029",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20140678015"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026111662001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "kernel-rt is earlier than 0:3.10.0-1160.174.1.rt56.1326.el7",
+      "ID": "oval:com.redhat.rhsa:tst:2026111663001",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20203527001"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026111663001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "kernel-rt-debug is earlier than 0:3.10.0-1160.174.1.rt56.1326.el7",
+      "ID": "oval:com.redhat.rhsa:tst:2026111663003",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20203527002"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026111663001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "kernel-rt-debug-devel is earlier than 0:3.10.0-1160.174.1.rt56.1326.el7",
+      "ID": "oval:com.redhat.rhsa:tst:2026111663005",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20203527003"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026111663001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "kernel-rt-devel is earlier than 0:3.10.0-1160.174.1.rt56.1326.el7",
+      "ID": "oval:com.redhat.rhsa:tst:2026111663007",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20203527005"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026111663001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "kernel-rt-doc is earlier than 0:3.10.0-1160.174.1.rt56.1326.el7",
+      "ID": "oval:com.redhat.rhsa:tst:2026111663009",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20203527006"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026111663003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "kernel-rt-trace is earlier than 0:3.10.0-1160.174.1.rt56.1326.el7",
+      "ID": "oval:com.redhat.rhsa:tst:2026111663011",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20203527008"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026111663001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "kernel-rt-trace-devel is earlier than 0:3.10.0-1160.174.1.rt56.1326.el7",
+      "ID": "oval:com.redhat.rhsa:tst:2026111663013",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20203527009"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026111663001"
       }
     },
     {
@@ -235508,6 +239408,1302 @@
       },
       "State": {
         "StateRef": "oval:com.redhat.rhsa:ste:202611371001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "rpm is earlier than 0:4.11.3-48.el7_9.3",
+      "ID": "oval:com.redhat.rhsa:tst:2026113932001",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20141976001"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026113932001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "rpm-apidocs is earlier than 0:4.11.3-48.el7_9.3",
+      "ID": "oval:com.redhat.rhsa:tst:2026113932003",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20141976002"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026113932003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "rpm-build is earlier than 0:4.11.3-48.el7_9.3",
+      "ID": "oval:com.redhat.rhsa:tst:2026113932005",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20141976003"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026113932001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "rpm-build-libs is earlier than 0:4.11.3-48.el7_9.3",
+      "ID": "oval:com.redhat.rhsa:tst:2026113932007",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20141976004"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026113932004"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "rpm-cron is earlier than 0:4.11.3-48.el7_9.3",
+      "ID": "oval:com.redhat.rhsa:tst:2026113932009",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20141976005"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026113932003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "rpm-devel is earlier than 0:4.11.3-48.el7_9.3",
+      "ID": "oval:com.redhat.rhsa:tst:2026113932011",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20141976006"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026113932004"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "rpm-libs is earlier than 0:4.11.3-48.el7_9.3",
+      "ID": "oval:com.redhat.rhsa:tst:2026113932013",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20141976007"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026113932004"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "rpm-plugin-systemd-inhibit is earlier than 0:4.11.3-48.el7_9.3",
+      "ID": "oval:com.redhat.rhsa:tst:2026113932015",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20214785008"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026113932001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "rpm-python is earlier than 0:4.11.3-48.el7_9.3",
+      "ID": "oval:com.redhat.rhsa:tst:2026113932017",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20141976008"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026113932001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "rpm-sign is earlier than 0:4.11.3-48.el7_9.3",
+      "ID": "oval:com.redhat.rhsa:tst:2026113932019",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20141976009"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026113932001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "json-glib is earlier than 0:1.4.2-2.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026113960001",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152116022"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026113960001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "json-glib-devel is earlier than 0:1.4.2-2.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026113960003",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20152116023"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026113960001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "json-glib-tests is earlier than 0:1.4.2-2.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026113960005",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20172100021"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026113960003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "gawk is earlier than 0:4.0.2-5.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026114257001",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:2026114257001"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026114257001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "gawk is signed with Red Hat redhatrelease2 key",
+      "ID": "oval:com.redhat.rhsa:tst:2026114257002",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:2026114257001"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhba:ste:20150364002"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "gstreamer1 is earlier than 0:1.10.4-2.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026114985001",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20172060017"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026114985001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "gstreamer1-devel is earlier than 0:1.10.4-2.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026114985003",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20172060018"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026114985001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "gstreamer1-devel-docs is earlier than 0:1.10.4-2.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026114985005",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20172060019"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026114985003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "bpftool is earlier than 0:3.10.0-1160.175.1.el7",
+      "ID": "oval:com.redhat.rhsa:tst:2026115173001",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20183083001"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026115173001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "kernel is earlier than 0:3.10.0-1160.175.1.el7",
+      "ID": "oval:com.redhat.rhsa:tst:2026115173003",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20140678001"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026115173001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "kernel-abi-whitelists is earlier than 0:3.10.0-1160.175.1.el7",
+      "ID": "oval:com.redhat.rhsa:tst:2026115173005",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20140678002"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026115173003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "kernel-bootwrapper is earlier than 0:3.10.0-1160.175.1.el7",
+      "ID": "oval:com.redhat.rhsa:tst:2026115173007",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20140678003"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026115173004"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "kernel-debug is earlier than 0:3.10.0-1160.175.1.el7",
+      "ID": "oval:com.redhat.rhsa:tst:2026115173009",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20140678004"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026115173001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "kernel-debug-devel is earlier than 0:3.10.0-1160.175.1.el7",
+      "ID": "oval:com.redhat.rhsa:tst:2026115173011",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20140678005"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026115173001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "kernel-devel is earlier than 0:3.10.0-1160.175.1.el7",
+      "ID": "oval:com.redhat.rhsa:tst:2026115173013",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20140678006"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026115173001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "kernel-doc is earlier than 0:3.10.0-1160.175.1.el7",
+      "ID": "oval:com.redhat.rhsa:tst:2026115173015",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20140678007"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026115173003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "kernel-kdump is earlier than 0:3.10.0-1160.175.1.el7",
+      "ID": "oval:com.redhat.rhsa:tst:2026115173017",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20140678009"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026115173005"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "kernel-kdump-devel is earlier than 0:3.10.0-1160.175.1.el7",
+      "ID": "oval:com.redhat.rhsa:tst:2026115173019",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20140678010"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026115173005"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "kernel-tools is earlier than 0:3.10.0-1160.175.1.el7",
+      "ID": "oval:com.redhat.rhsa:tst:2026115173021",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20140678011"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026115173006"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "kernel-tools-libs is earlier than 0:3.10.0-1160.175.1.el7",
+      "ID": "oval:com.redhat.rhsa:tst:2026115173023",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20140678012"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026115173006"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "kernel-tools-libs-devel is earlier than 0:3.10.0-1160.175.1.el7",
+      "ID": "oval:com.redhat.rhsa:tst:2026115173025",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20140678013"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026115173006"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "perf is earlier than 0:3.10.0-1160.175.1.el7",
+      "ID": "oval:com.redhat.rhsa:tst:2026115173027",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20140678014"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026115173001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "python-perf is earlier than 0:3.10.0-1160.175.1.el7",
+      "ID": "oval:com.redhat.rhsa:tst:2026115173029",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20140678015"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026115173001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "kernel-rt is earlier than 0:3.10.0-1160.175.1.rt56.1327.el7",
+      "ID": "oval:com.redhat.rhsa:tst:2026115174001",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20203527001"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026115174001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "kernel-rt-debug is earlier than 0:3.10.0-1160.175.1.rt56.1327.el7",
+      "ID": "oval:com.redhat.rhsa:tst:2026115174003",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20203527002"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026115174001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "kernel-rt-debug-devel is earlier than 0:3.10.0-1160.175.1.rt56.1327.el7",
+      "ID": "oval:com.redhat.rhsa:tst:2026115174005",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20203527003"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026115174001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "kernel-rt-devel is earlier than 0:3.10.0-1160.175.1.rt56.1327.el7",
+      "ID": "oval:com.redhat.rhsa:tst:2026115174007",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20203527005"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026115174001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "kernel-rt-doc is earlier than 0:3.10.0-1160.175.1.rt56.1327.el7",
+      "ID": "oval:com.redhat.rhsa:tst:2026115174009",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20203527006"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026115174003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "kernel-rt-trace is earlier than 0:3.10.0-1160.175.1.rt56.1327.el7",
+      "ID": "oval:com.redhat.rhsa:tst:2026115174011",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20203527008"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026115174001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "kernel-rt-trace-devel is earlier than 0:3.10.0-1160.175.1.rt56.1327.el7",
+      "ID": "oval:com.redhat.rhsa:tst:2026115174013",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20203527009"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026115174001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "cpp is earlier than 0:4.8.5-45.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026115236001",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20180849001"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026115236001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "gcc is earlier than 0:4.8.5-45.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026115236003",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20180849002"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026115236001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "gcc-c++ is earlier than 0:4.8.5-45.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026115236005",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20180849003"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026115236001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "gcc-gfortran is earlier than 0:4.8.5-45.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026115236007",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20180849004"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026115236001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "gcc-gnat is earlier than 0:4.8.5-45.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026115236009",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20180849005"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026115236003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "gcc-go is earlier than 0:4.8.5-45.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026115236011",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20180849006"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026115236001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "gcc-objc is earlier than 0:4.8.5-45.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026115236013",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20180849007"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026115236001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "gcc-objc++ is earlier than 0:4.8.5-45.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026115236015",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20180849008"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026115236001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "gcc-plugin-devel is earlier than 0:4.8.5-45.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026115236017",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20180849009"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026115236001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libasan is earlier than 0:4.8.5-45.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026115236019",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20180849010"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026115236004"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libasan-static is earlier than 0:4.8.5-45.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026115236021",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20180849011"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026115236004"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libatomic is earlier than 0:4.8.5-45.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026115236023",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20180849012"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026115236005"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libatomic-static is earlier than 0:4.8.5-45.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026115236025",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20180849013"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026115236005"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libgcc is earlier than 0:4.8.5-45.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026115236027",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20180849014"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026115236005"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libgfortran is earlier than 0:4.8.5-45.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026115236029",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20180849015"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026115236005"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libgfortran-static is earlier than 0:4.8.5-45.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026115236031",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20180849016"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026115236005"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libgnat is earlier than 0:4.8.5-45.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026115236033",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20180849017"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026115236006"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libgnat-devel is earlier than 0:4.8.5-45.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026115236035",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20180849018"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026115236006"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libgnat-static is earlier than 0:4.8.5-45.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026115236037",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20180849019"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026115236006"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libgo is earlier than 0:4.8.5-45.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026115236039",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20180849020"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026115236005"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libgo-devel is earlier than 0:4.8.5-45.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026115236041",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20180849021"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026115236005"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libgo-static is earlier than 0:4.8.5-45.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026115236043",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20180849022"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026115236005"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libgomp is earlier than 0:4.8.5-45.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026115236045",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20180849023"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026115236005"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libitm is earlier than 0:4.8.5-45.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026115236047",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20180849024"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026115236005"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libitm-devel is earlier than 0:4.8.5-45.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026115236049",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20180849025"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026115236005"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libitm-static is earlier than 0:4.8.5-45.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026115236051",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20180849026"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026115236005"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libmudflap is earlier than 0:4.8.5-45.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026115236053",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20180849027"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026115236005"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libmudflap-devel is earlier than 0:4.8.5-45.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026115236055",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20180849028"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026115236005"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libmudflap-static is earlier than 0:4.8.5-45.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026115236057",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20180849029"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026115236005"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libobjc is earlier than 0:4.8.5-45.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026115236059",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20180849030"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026115236005"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libquadmath is earlier than 0:4.8.5-45.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026115236061",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20180849031"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026115236007"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libquadmath-devel is earlier than 0:4.8.5-45.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026115236063",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20180849032"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026115236007"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libquadmath-static is earlier than 0:4.8.5-45.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026115236065",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20180849033"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026115236007"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libstdc++ is earlier than 0:4.8.5-45.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026115236067",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20180849034"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026115236005"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libstdc++-devel is earlier than 0:4.8.5-45.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026115236069",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20180849035"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026115236005"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libstdc++-docs is earlier than 0:4.8.5-45.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026115236071",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20180849036"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026115236001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libstdc++-static is earlier than 0:4.8.5-45.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026115236073",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20180849037"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026115236005"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libtsan is earlier than 0:4.8.5-45.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026115236075",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20180849038"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026115236008"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libtsan-static is earlier than 0:4.8.5-45.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026115236077",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20180849039"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026115236008"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "ghostscript is earlier than 0:9.25-5.el7_9.2",
+      "ID": "oval:com.redhat.rhsa:tst:2026115948001",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20170013001"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026115948001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libgs is earlier than 0:9.25-5.el7_9.2",
+      "ID": "oval:com.redhat.rhsa:tst:2026115948003",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20192281005"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026115948001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "webkitgtk4 is earlier than 0:2.54.3-1.el7_9",
+      "ID": "oval:com.redhat.rhsa:tst:2026116482001",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20192261001"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026116482001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "webkitgtk4-devel is earlier than 0:2.54.3-1.el7_9",
+      "ID": "oval:com.redhat.rhsa:tst:2026116482003",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20192261002"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026116482001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "webkitgtk4-doc is earlier than 0:2.54.3-1.el7_9",
+      "ID": "oval:com.redhat.rhsa:tst:2026116482005",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20192261003"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026116482003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "webkitgtk4-jsc is earlier than 0:2.54.3-1.el7_9",
+      "ID": "oval:com.redhat.rhsa:tst:2026116482007",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20192261004"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026116482001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "webkitgtk4-jsc-devel is earlier than 0:2.54.3-1.el7_9",
+      "ID": "oval:com.redhat.rhsa:tst:2026116482009",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20192261005"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026116482001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libfontenc is earlier than 0:1.1.3-3.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026116825001",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20171865044"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026116825001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "libfontenc-devel is earlier than 0:1.1.3-3.el7_9.1",
+      "ID": "oval:com.redhat.rhsa:tst:2026116825003",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20171865045"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026116825001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "xorg-x11-server-Xdmx is earlier than 0:1.20.4-38.el7_9.8",
+      "ID": "oval:com.redhat.rhsa:tst:2026118045001",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20141983001"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026118045001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "xorg-x11-server-Xephyr is earlier than 0:1.20.4-38.el7_9.8",
+      "ID": "oval:com.redhat.rhsa:tst:2026118045003",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20141983002"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026118045001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "xorg-x11-server-Xnest is earlier than 0:1.20.4-38.el7_9.8",
+      "ID": "oval:com.redhat.rhsa:tst:2026118045005",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20141983003"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026118045001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "xorg-x11-server-Xorg is earlier than 0:1.20.4-38.el7_9.8",
+      "ID": "oval:com.redhat.rhsa:tst:2026118045007",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20141983004"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026118045003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "xorg-x11-server-Xvfb is earlier than 0:1.20.4-38.el7_9.8",
+      "ID": "oval:com.redhat.rhsa:tst:2026118045009",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20141983005"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026118045001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "xorg-x11-server-Xwayland is earlier than 0:1.20.4-38.el7_9.8",
+      "ID": "oval:com.redhat.rhsa:tst:2026118045011",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20183059106"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026118045001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "xorg-x11-server-common is earlier than 0:1.20.4-38.el7_9.8",
+      "ID": "oval:com.redhat.rhsa:tst:2026118045013",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20141983006"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026118045001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "xorg-x11-server-devel is earlier than 0:1.20.4-38.el7_9.8",
+      "ID": "oval:com.redhat.rhsa:tst:2026118045015",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20141983007"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026118045004"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "xorg-x11-server-source is earlier than 0:1.20.4-38.el7_9.8",
+      "ID": "oval:com.redhat.rhsa:tst:2026118045017",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20141983008"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026118045005"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "resource-agents is earlier than 0:4.1.1-61.el7_9.25",
+      "ID": "oval:com.redhat.rhsa:tst:2026118056001",
+      "Version": "638",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20205004001"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026118056001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "resource-agents-aliyun is earlier than 0:4.1.1-61.el7_9.25",
+      "ID": "oval:com.redhat.rhsa:tst:2026118056003",
+      "Version": "638",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20205004002"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026118056003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "resource-agents-gcp is earlier than 0:4.1.1-61.el7_9.25",
+      "ID": "oval:com.redhat.rhsa:tst:2026118056005",
+      "Version": "638",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20205004003"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026118056003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "resource-agents-sap is earlier than 0:4.1.1-61.el7_9.25",
+      "ID": "oval:com.redhat.rhsa:tst:2026118056007",
+      "Version": "638",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20205004004"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026118056001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "resource-agents-sap-hana is earlier than 0:4.1.1-61.el7_9.25",
+      "ID": "oval:com.redhat.rhsa:tst:2026118056009",
+      "Version": "638",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20205004005"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026118056001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "resource-agents-sap-hana-scaleout is earlier than 0:0.164.0-6.el7_9.25",
+      "ID": "oval:com.redhat.rhsa:tst:2026118056011",
+      "Version": "638",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20205004006"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026118056004"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "sap-cluster-connector is earlier than 0:3.0.1-37.el7_9.25",
+      "ID": "oval:com.redhat.rhsa:tst:2026118056013",
+      "Version": "638",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20205004007"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026118056005"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "flatpak is earlier than 0:1.12.9-6.el7_9.3",
+      "ID": "oval:com.redhat.rhsa:tst:2026118196001",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20182766001"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026118196001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "flatpak-builder is earlier than 1:1.0.0-20.el7_9",
+      "ID": "oval:com.redhat.rhsa:tst:2026118196003",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20182766002"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026118196003"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "flatpak-devel is earlier than 0:1.12.9-6.el7_9.3",
+      "ID": "oval:com.redhat.rhsa:tst:2026118196005",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20182766003"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026118196001"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "flatpak-libs is earlier than 0:1.12.9-6.el7_9.3",
+      "ID": "oval:com.redhat.rhsa:tst:2026118196007",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:20182766004"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026118196001"
       }
     },
     {
@@ -249580,22 +254776,10 @@
       "ID": "oval:com.redhat.rhsa:tst:20267850005",
       "Version": "637",
       "Object": {
-        "ObjectRef": "oval:com.redhat.rhsa:obj:20267850003"
+        "ObjectRef": "oval:com.redhat.rhsa:obj:2026111458001"
       },
       "State": {
         "StateRef": "oval:com.redhat.rhsa:ste:20267850004"
-      }
-    },
-    {
-      "Check": "at least one",
-      "Comment": "gstreamer-plugins-base is signed with Red Hat redhatrelease2 key",
-      "ID": "oval:com.redhat.rhsa:tst:20267850006",
-      "Version": "637",
-      "Object": {
-        "ObjectRef": "oval:com.redhat.rhsa:obj:20267850003"
-      },
-      "State": {
-        "StateRef": "oval:com.redhat.rhba:ste:20150364002"
       }
     },
     {
@@ -249604,22 +254788,10 @@
       "ID": "oval:com.redhat.rhsa:tst:20267850007",
       "Version": "637",
       "Object": {
-        "ObjectRef": "oval:com.redhat.rhsa:obj:20267850004"
+        "ObjectRef": "oval:com.redhat.rhsa:obj:2026111458002"
       },
       "State": {
         "StateRef": "oval:com.redhat.rhsa:ste:20267850004"
-      }
-    },
-    {
-      "Check": "at least one",
-      "Comment": "gstreamer-plugins-base-devel is signed with Red Hat redhatrelease2 key",
-      "ID": "oval:com.redhat.rhsa:tst:20267850008",
-      "Version": "637",
-      "Object": {
-        "ObjectRef": "oval:com.redhat.rhsa:obj:20267850004"
-      },
-      "State": {
-        "StateRef": "oval:com.redhat.rhba:ste:20150364002"
       }
     },
     {
@@ -249628,22 +254800,10 @@
       "ID": "oval:com.redhat.rhsa:tst:20267850009",
       "Version": "637",
       "Object": {
-        "ObjectRef": "oval:com.redhat.rhsa:obj:20267850005"
+        "ObjectRef": "oval:com.redhat.rhsa:obj:2026111458003"
       },
       "State": {
         "StateRef": "oval:com.redhat.rhsa:ste:20267850005"
-      }
-    },
-    {
-      "Check": "at least one",
-      "Comment": "gstreamer-plugins-base-devel-docs is signed with Red Hat redhatrelease2 key",
-      "ID": "oval:com.redhat.rhsa:tst:20267850010",
-      "Version": "637",
-      "Object": {
-        "ObjectRef": "oval:com.redhat.rhsa:obj:20267850005"
-      },
-      "State": {
-        "StateRef": "oval:com.redhat.rhba:ste:20150364002"
       }
     },
     {
@@ -249652,22 +254812,10 @@
       "ID": "oval:com.redhat.rhsa:tst:20267850011",
       "Version": "637",
       "Object": {
-        "ObjectRef": "oval:com.redhat.rhsa:obj:20267850006"
+        "ObjectRef": "oval:com.redhat.rhsa:obj:2026111458004"
       },
       "State": {
         "StateRef": "oval:com.redhat.rhsa:ste:20267850006"
-      }
-    },
-    {
-      "Check": "at least one",
-      "Comment": "gstreamer-plugins-base-tools is signed with Red Hat redhatrelease2 key",
-      "ID": "oval:com.redhat.rhsa:tst:20267850012",
-      "Version": "637",
-      "Object": {
-        "ObjectRef": "oval:com.redhat.rhsa:obj:20267850006"
-      },
-      "State": {
-        "StateRef": "oval:com.redhat.rhba:ste:20150364002"
       }
     },
     {
@@ -258544,6 +263692,30 @@
     },
     {
       "Check": "all",
+      "Comment": "kernel earlier than 0:3.10.0-1160.172.1.el7 is set to boot up on next boot",
+      "ID": "oval:com.redhat.rhsa:tst:2026107000032",
+      "Version": "638",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:2026107000018"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026107000008"
+      }
+    },
+    {
+      "Check": "all",
+      "Comment": "kernel-rt earlier than 0:3.10.0-1160.172.1.rt56.1324.el7 is set to boot up on next boot",
+      "ID": "oval:com.redhat.rhsa:tst:2026107001016",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:2026107001010"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026107000008"
+      }
+    },
+    {
+      "Check": "all",
       "Comment": "kernel-rt earlier than 0:3.10.0-1160.148.1.rt56.1300.el7 is set to boot up on next boot",
       "ID": "oval:com.redhat.rhsa:tst:202610756016",
       "Version": "638",
@@ -258552,6 +263724,78 @@
       },
       "State": {
         "StateRef": "oval:com.redhat.rhsa:ste:202610756005"
+      }
+    },
+    {
+      "Check": "all",
+      "Comment": "kernel earlier than 0:3.10.0-1160.173.1.el7 is set to boot up on next boot",
+      "ID": "oval:com.redhat.rhsa:tst:2026108700032",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:2026108700018"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026108700008"
+      }
+    },
+    {
+      "Check": "all",
+      "Comment": "kernel-rt earlier than 0:3.10.0-1160.173.1.rt56.1325.el7 is set to boot up on next boot",
+      "ID": "oval:com.redhat.rhsa:tst:2026109148016",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:2026109148010"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026108700008"
+      }
+    },
+    {
+      "Check": "all",
+      "Comment": "kernel earlier than 0:3.10.0-1160.174.1.el7 is set to boot up on next boot",
+      "ID": "oval:com.redhat.rhsa:tst:2026111662032",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:2026111662018"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026111662008"
+      }
+    },
+    {
+      "Check": "all",
+      "Comment": "kernel-rt earlier than 0:3.10.0-1160.174.1.rt56.1326.el7 is set to boot up on next boot",
+      "ID": "oval:com.redhat.rhsa:tst:2026111663016",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:2026111663010"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026111662008"
+      }
+    },
+    {
+      "Check": "all",
+      "Comment": "kernel earlier than 0:3.10.0-1160.175.1.el7 is set to boot up on next boot",
+      "ID": "oval:com.redhat.rhsa:tst:2026115173032",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:2026115173018"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026115173008"
+      }
+    },
+    {
+      "Check": "all",
+      "Comment": "kernel-rt earlier than 0:3.10.0-1160.175.1.rt56.1327.el7 is set to boot up on next boot",
+      "ID": "oval:com.redhat.rhsa:tst:2026115174016",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhsa:obj:2026115174010"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026115173008"
       }
     },
     {
@@ -260838,6 +266082,18 @@
     },
     {
       "Check": "at least one",
+      "Comment": "kernel earlier than 0:3.10.0-1160.172.1.el7 is currently running",
+      "ID": "oval:com.redhat.rhsa:tst:2026107000031",
+      "Version": "638",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20203527011"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026107000007"
+      }
+    },
+    {
+      "Check": "at least one",
       "Comment": "kernel-rt earlier than 0:3.10.0-1160.148.1.rt56.1300.el7 is currently running",
       "ID": "oval:com.redhat.rhsa:tst:202610756015",
       "Version": "638",
@@ -260846,6 +266102,42 @@
       },
       "State": {
         "StateRef": "oval:com.redhat.rhsa:ste:202610756004"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "kernel earlier than 0:3.10.0-1160.173.1.el7 is currently running",
+      "ID": "oval:com.redhat.rhsa:tst:2026108700031",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20203527011"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026108700007"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "kernel earlier than 0:3.10.0-1160.174.1.el7 is currently running",
+      "ID": "oval:com.redhat.rhsa:tst:2026111662031",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20203527011"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026111662007"
+      }
+    },
+    {
+      "Check": "at least one",
+      "Comment": "kernel earlier than 0:3.10.0-1160.175.1.el7 is currently running",
+      "ID": "oval:com.redhat.rhsa:tst:2026115173031",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.rhba:obj:20203527011"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.rhsa:ste:2026115173007"
       }
     },
     {

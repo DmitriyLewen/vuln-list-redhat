@@ -750,7 +750,7 @@
     },
     {
       "Check": "at least one",
-      "Comment": "loki is installed",
+      "Comment": "rhceph/grafana-rhel9 is installed",
       "ID": "oval:com.redhat.cve:tst:202424790001",
       "Version": "637",
       "Object": {
@@ -760,7 +760,7 @@
     },
     {
       "Check": "at least one",
-      "Comment": "loki is signed with Red Hat redhatrelease2 key",
+      "Comment": "rhceph/grafana-rhel9 is signed with Red Hat redhatrelease2 key",
       "ID": "oval:com.redhat.cve:tst:202424790002",
       "Version": "637",
       "Object": {
@@ -772,7 +772,7 @@
     },
     {
       "Check": "at least one",
-      "Comment": "rhceph/grafana-rhel9 is installed",
+      "Comment": "loki is installed",
       "ID": "oval:com.redhat.cve:tst:202424790003",
       "Version": "637",
       "Object": {
@@ -782,7 +782,7 @@
     },
     {
       "Check": "at least one",
-      "Comment": "rhceph/grafana-rhel9 is signed with Red Hat redhatrelease2 key",
+      "Comment": "loki is signed with Red Hat redhatrelease2 key",
       "ID": "oval:com.redhat.cve:tst:202424790004",
       "Version": "637",
       "Object": {
@@ -882,7 +882,7 @@
     },
     {
       "Check": "at least one",
-      "Comment": "ceph-dashboard is installed",
+      "Comment": "ceph-call-home-agent is installed",
       "ID": "oval:com.redhat.cve:tst:202545768003",
       "Version": "637",
       "Object": {
@@ -892,7 +892,7 @@
     },
     {
       "Check": "at least one",
-      "Comment": "ceph-dashboard is signed with Red Hat redhatrelease2 key",
+      "Comment": "ceph-call-home-agent is signed with Red Hat redhatrelease2 key",
       "ID": "oval:com.redhat.cve:tst:202545768004",
       "Version": "637",
       "Object": {
@@ -904,7 +904,7 @@
     },
     {
       "Check": "at least one",
-      "Comment": "ceph-call-home-agent is installed",
+      "Comment": "ceph-dashboard is installed",
       "ID": "oval:com.redhat.cve:tst:202545768005",
       "Version": "637",
       "Object": {
@@ -914,7 +914,7 @@
     },
     {
       "Check": "at least one",
-      "Comment": "ceph-call-home-agent is signed with Red Hat redhatrelease2 key",
+      "Comment": "ceph-dashboard is signed with Red Hat redhatrelease2 key",
       "ID": "oval:com.redhat.cve:tst:202545768006",
       "Version": "637",
       "Object": {
@@ -1036,6 +1036,28 @@
     },
     {
       "Check": "at least one",
+      "Comment": "thrift is installed",
+      "ID": "oval:com.redhat.cve:tst:202568121053",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.cve:obj:202568121027"
+      },
+      "State": {}
+    },
+    {
+      "Check": "at least one",
+      "Comment": "thrift is signed with Red Hat redhatrelease2 key",
+      "ID": "oval:com.redhat.cve:tst:202568121054",
+      "Version": "637",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.cve:obj:202568121027"
+      },
+      "State": {
+        "StateRef": "oval:com.redhat.cve:ste:202124032001"
+      }
+    },
+    {
+      "Check": "at least one",
       "Comment": "pymdown is installed",
       "ID": "oval:com.redhat.cve:tst:202568142001",
       "Version": "637",
@@ -1058,29 +1080,7 @@
     },
     {
       "Check": "at least one",
-      "Comment": "liborc1 is installed",
-      "ID": "oval:com.redhat.cve:tst:2026102554001",
-      "Version": "637",
-      "Object": {
-        "ObjectRef": "oval:com.redhat.cve:obj:2026102554001"
-      },
-      "State": {}
-    },
-    {
-      "Check": "at least one",
-      "Comment": "liborc1 is signed with Red Hat redhatrelease2 key",
-      "ID": "oval:com.redhat.cve:tst:2026102554002",
-      "Version": "637",
-      "Object": {
-        "ObjectRef": "oval:com.redhat.cve:obj:2026102554001"
-      },
-      "State": {
-        "StateRef": "oval:com.redhat.cve:ste:202124032001"
-      }
-    },
-    {
-      "Check": "at least one",
-      "Comment": "thrift is installed",
+      "Comment": "liborc is installed",
       "ID": "oval:com.redhat.cve:tst:2026102554003",
       "Version": "637",
       "Object": {
@@ -1090,7 +1090,7 @@
     },
     {
       "Check": "at least one",
-      "Comment": "thrift is signed with Red Hat redhatrelease2 key",
+      "Comment": "liborc is signed with Red Hat redhatrelease2 key",
       "ID": "oval:com.redhat.cve:tst:2026102554004",
       "Version": "637",
       "Object": {
@@ -1102,21 +1102,21 @@
     },
     {
       "Check": "at least one",
-      "Comment": "liborc is installed",
-      "ID": "oval:com.redhat.cve:tst:2026110879003",
+      "Comment": "liborc1 is installed",
+      "ID": "oval:com.redhat.cve:tst:2026102554005",
       "Version": "637",
       "Object": {
-        "ObjectRef": "oval:com.redhat.cve:obj:2026110879002"
+        "ObjectRef": "oval:com.redhat.cve:obj:2026102554003"
       },
       "State": {}
     },
     {
       "Check": "at least one",
-      "Comment": "liborc is signed with Red Hat redhatrelease2 key",
-      "ID": "oval:com.redhat.cve:tst:2026110879004",
+      "Comment": "liborc1 is signed with Red Hat redhatrelease2 key",
+      "ID": "oval:com.redhat.cve:tst:2026102554006",
       "Version": "637",
       "Object": {
-        "ObjectRef": "oval:com.redhat.cve:obj:2026110879002"
+        "ObjectRef": "oval:com.redhat.cve:obj:2026102554003"
       },
       "State": {
         "StateRef": "oval:com.redhat.cve:ste:202124032001"
@@ -2200,7 +2200,7 @@
       "ID": "oval:com.redhat.rhsa:tst:202683515001",
       "Version": "637",
       "Object": {
-        "ObjectRef": "oval:com.redhat.cve:obj:2026102554002"
+        "ObjectRef": "oval:com.redhat.cve:obj:202568121027"
       },
       "State": {
         "StateRef": "oval:com.redhat.rhsa:ste:202683515001"
@@ -2248,7 +2248,7 @@
       "ID": "oval:com.redhat.rhsa:tst:202683515009",
       "Version": "637",
       "Object": {
-        "ObjectRef": "oval:com.redhat.cve:obj:2026102554001"
+        "ObjectRef": "oval:com.redhat.cve:obj:2026102554003"
       },
       "State": {
         "StateRef": "oval:com.redhat.rhsa:ste:202683515005"
@@ -3029,7 +3029,7 @@
       "Version": "635",
       "CheckExistence": "none_exist",
       "Object": {
-        "ObjectRef": "oval:com.redhat.cve:obj:202424790002"
+        "ObjectRef": "oval:com.redhat.cve:obj:202424790001"
       },
       "State": {}
     },
@@ -3106,7 +3106,7 @@
       "Version": "635",
       "CheckExistence": "none_exist",
       "Object": {
-        "ObjectRef": "oval:com.redhat.cve:obj:2026102554002"
+        "ObjectRef": "oval:com.redhat.cve:obj:202568121027"
       },
       "State": {}
     },
@@ -3117,7 +3117,18 @@
       "Version": "635",
       "CheckExistence": "none_exist",
       "Object": {
-        "ObjectRef": "oval:com.redhat.cve:obj:2026102554001"
+        "ObjectRef": "oval:com.redhat.cve:obj:2026102554003"
+      },
+      "State": {}
+    },
+    {
+      "Check": "at least one",
+      "Comment": "liborc is not installed",
+      "ID": "oval:com.redhat.unaffected:tst:202668498004",
+      "Version": "635",
+      "CheckExistence": "none_exist",
+      "Object": {
+        "ObjectRef": "oval:com.redhat.cve:obj:2026102554002"
       },
       "State": {}
     }

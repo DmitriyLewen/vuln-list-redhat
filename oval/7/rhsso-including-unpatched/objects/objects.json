@@ -158,12 +158,12 @@
     {
       "ID": "oval:com.redhat.cve:obj:20235236001",
       "Version": "637",
-      "Name": "protostream"
+      "Name": "protostream-processor"
     },
     {
       "ID": "oval:com.redhat.cve:obj:20235236002",
       "Version": "637",
-      "Name": "protostream-processor"
+      "Name": "protostream"
     },
     {
       "ID": "oval:com.redhat.cve:obj:20235590001",
@@ -426,6 +426,11 @@
       "Name": "wildfly-iiop-openjdk"
     },
     {
+      "ID": "oval:com.redhat.cve:obj:2026115690001",
+      "Version": "637",
+      "Name": "wss4j-ws-security-dom"
+    },
+    {
       "ID": "oval:com.redhat.cve:obj:202612185001",
       "Version": "637",
       "Name": "bcpkix-jdk18on"
@@ -433,27 +438,37 @@
     {
       "ID": "oval:com.redhat.cve:obj:202612802001",
       "Version": "637",
-      "Name": "bcmail-jdk18on"
+      "Name": "bcprov-jdk18on"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202612802002",
       "Version": "637",
-      "Name": "bcprov-jdk18on"
+      "Name": "bcpg-jdk18on"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202612802004",
+      "ID": "oval:com.redhat.cve:obj:202612802003",
       "Version": "637",
       "Name": "bcutil-jdk18on"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202612802005",
       "Version": "637",
-      "Name": "bcpg-jdk18on"
+      "Name": "bcmail-jdk18on"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202613149001",
       "Version": "637",
       "Name": "brace-expansion"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026152663001",
+      "Version": "637",
+      "Name": "jgroups-kubernetes"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:2026152760001",
+      "Version": "637",
+      "Name": "jgroups"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202615565001",
@@ -684,11 +699,6 @@
       "ID": "oval:com.redhat.cve:obj:20264867001",
       "Version": "637",
       "Name": "path-to-regexp"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202649844001",
-      "Version": "637",
-      "Name": "log4j-api"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202653550001",
@@ -978,162 +988,162 @@
     {
       "ID": "oval:com.redhat.cve:obj:202684823001",
       "Version": "637",
-      "Name": "wildfly-core-management-client"
+      "Name": "wildfly-subsystem-test-framework"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202684823002",
       "Version": "637",
-      "Name": "wildfly-core-management-subsystem"
+      "Name": "wildfly-protocol"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202684823003",
       "Version": "637",
-      "Name": "wildfly-subsystem-test-framework"
+      "Name": "wildfly-host-controller"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202684823005",
-      "Version": "637",
-      "Name": "wildfly-discovery"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202684823006",
-      "Version": "637",
-      "Name": "wildfly-launcher"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202684823007",
-      "Version": "637",
-      "Name": "wildfly-domain-management"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202684823008",
-      "Version": "637",
-      "Name": "wildfly-jmx"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202684823009",
-      "Version": "637",
-      "Name": "wildfly-cli"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202684823011",
-      "Version": "637",
-      "Name": "wildfly-domain-http-error-context"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202684823012",
-      "Version": "637",
-      "Name": "wildfly-embedded"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202684823013",
-      "Version": "637",
-      "Name": "wildfly-version"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202684823014",
-      "Version": "637",
-      "Name": "wildfly-event-logger"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202684823015",
+      "ID": "oval:com.redhat.cve:obj:202684823004",
       "Version": "637",
       "Name": "wildfly-controller"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202684823016",
-      "Version": "637",
-      "Name": "wildfly-management-client-content"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202684823017",
-      "Version": "637",
-      "Name": "wildfly-controller-client"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202684823018",
-      "Version": "637",
-      "Name": "wildfly-logging"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202684823019",
-      "Version": "637",
-      "Name": "wildfly-patching"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202684823020",
-      "Version": "637",
-      "Name": "wildfly-deployment-scanner"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202684823021",
-      "Version": "637",
-      "Name": "wildfly-core-security-api"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202684823022",
-      "Version": "637",
-      "Name": "wildfly-domain-http-interface"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202684823024",
-      "Version": "637",
-      "Name": "wildfly-security-manager"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202684823025",
+      "ID": "oval:com.redhat.cve:obj:202684823005",
       "Version": "637",
       "Name": "wildfly-threads"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202684823026",
+      "ID": "oval:com.redhat.cve:obj:202684823006",
       "Version": "637",
-      "Name": "wildfly-request-controller"
+      "Name": "wildfly-discovery"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202684823027",
+      "ID": "oval:com.redhat.cve:obj:202684823007",
       "Version": "637",
-      "Name": "wildfly-elytron-tool-wrapper"
+      "Name": "wildfly-patching"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202684823028",
+      "ID": "oval:com.redhat.cve:obj:202684823008",
       "Version": "637",
-      "Name": "wildfly-core-feature-pack"
+      "Name": "wildfly-event-logger"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202684823029",
+      "ID": "oval:com.redhat.cve:obj:202684823009",
       "Version": "637",
-      "Name": "wildfly-protocol"
+      "Name": "wildfly-core-management-client"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202684823030",
+      "ID": "oval:com.redhat.cve:obj:202684823010",
+      "Version": "637",
+      "Name": "wildfly-embedded"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202684823012",
+      "Version": "637",
+      "Name": "wildfly-jmx"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202684823014",
+      "Version": "637",
+      "Name": "wildfly-core-security-api"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202684823016",
+      "Version": "637",
+      "Name": "wildfly-domain-http-error-context"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202684823017",
+      "Version": "637",
+      "Name": "wildfly-logging"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202684823018",
+      "Version": "637",
+      "Name": "wildfly-controller-client"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202684823019",
+      "Version": "637",
+      "Name": "wildfly-cli"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202684823020",
+      "Version": "637",
+      "Name": "wildfly-management-client-content"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202684823021",
+      "Version": "637",
+      "Name": "wildfly-core-management-subsystem"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202684823022",
       "Version": "637",
       "Name": "wildfly-process-controller"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202684823031",
-      "Version": "637",
-      "Name": "wildfly-host-controller"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202684823032",
-      "Version": "637",
-      "Name": "wildfly-remoting"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202684823035",
+      "ID": "oval:com.redhat.cve:obj:202684823023",
       "Version": "637",
       "Name": "wildfly-network"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202684823036",
+      "ID": "oval:com.redhat.cve:obj:202684823024",
+      "Version": "637",
+      "Name": "wildfly-version"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202684823025",
       "Version": "637",
       "Name": "wildfly-model-test"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202684823037",
+      "ID": "oval:com.redhat.cve:obj:202684823026",
+      "Version": "637",
+      "Name": "wildfly-remoting"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202684823027",
+      "Version": "637",
+      "Name": "wildfly-domain-http-interface"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202684823029",
+      "Version": "637",
+      "Name": "wildfly-security-manager"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202684823031",
+      "Version": "637",
+      "Name": "wildfly-elytron-tool-wrapper"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202684823032",
+      "Version": "637",
+      "Name": "wildfly-launcher"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202684823033",
+      "Version": "637",
+      "Name": "wildfly-core-feature-pack"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202684823034",
+      "Version": "637",
+      "Name": "wildfly-deployment-scanner"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202684823035",
+      "Version": "637",
+      "Name": "wildfly-domain-management"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202684823036",
       "Version": "637",
       "Name": "wildfly-io"
+    },
+    {
+      "ID": "oval:com.redhat.cve:obj:202684823037",
+      "Version": "637",
+      "Name": "wildfly-request-controller"
     },
     {
       "ID": "oval:com.redhat.cve:obj:20268484001",
@@ -1154,11 +1164,6 @@
       "ID": "oval:com.redhat.cve:obj:202686321001",
       "Version": "637",
       "Name": "jackson-coreutils"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:202688920001",
-      "Version": "637",
-      "Name": "wss4j-ws-security-dom"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202689044002",
@@ -1631,7 +1636,7 @@
       "Name": "openjdk-orb"
     },
     {
-      "ID": "oval:com.redhat.unaffected:obj:202653663001",
+      "ID": "oval:com.redhat.unaffected:obj:202653663002",
       "Version": "635",
       "Name": "react-router-dom"
     },

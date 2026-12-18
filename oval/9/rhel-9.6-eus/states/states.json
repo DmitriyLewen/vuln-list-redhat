@@ -45639,6 +45639,77 @@
       "SignatureKeyID": {}
     },
     {
+      "ID": "oval:com.redhat.rhsa:ste:2026100528001",
+      "Version": "638",
+      "Arch": {
+        "Text": "x86_64",
+        "Datatype": "string",
+        "Operation": "equals"
+      },
+      "Evr": {
+        "Text": "0:4.10.0-86.el9_6.24",
+        "Datatype": "evr_string",
+        "Operation": "less than"
+      },
+      "SignatureKeyID": {}
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:ste:2026100528003",
+      "Version": "638",
+      "Arch": {
+        "Text": "aarch64|ppc64le|s390x|x86_64",
+        "Datatype": "string",
+        "Operation": "pattern match"
+      },
+      "Evr": {
+        "Text": "0:4.10.0-86.el9_6.24",
+        "Datatype": "evr_string",
+        "Operation": "less than"
+      },
+      "SignatureKeyID": {}
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:ste:2026100528004",
+      "Version": "638",
+      "Arch": {},
+      "Evr": {
+        "Text": "0:4.10.0-86.el9_6.24",
+        "Datatype": "evr_string",
+        "Operation": "less than"
+      },
+      "SignatureKeyID": {}
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:ste:2026100528005",
+      "Version": "638",
+      "Arch": {
+        "Text": "ppc64le|x86_64",
+        "Datatype": "string",
+        "Operation": "pattern match"
+      },
+      "Evr": {
+        "Text": "0:4.10.0-86.el9_6.24",
+        "Datatype": "evr_string",
+        "Operation": "less than"
+      },
+      "SignatureKeyID": {}
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:ste:2026100528006",
+      "Version": "638",
+      "Arch": {
+        "Text": "s390x",
+        "Datatype": "string",
+        "Operation": "equals"
+      },
+      "Evr": {
+        "Text": "0:4.10.0-86.el9_6.24",
+        "Datatype": "evr_string",
+        "Operation": "less than"
+      },
+      "SignatureKeyID": {}
+    },
+    {
       "ID": "oval:com.redhat.rhsa:ste:2026100531001",
       "Version": "637",
       "Arch": {
@@ -47673,6 +47744,21 @@
       "SignatureKeyID": {}
     },
     {
+      "ID": "oval:com.redhat.rhsa:ste:2026104749001",
+      "Version": "639",
+      "Arch": {
+        "Text": "aarch64|ppc64le|s390x|x86_64",
+        "Datatype": "string",
+        "Operation": "pattern match"
+      },
+      "Evr": {
+        "Text": "0:153.6.0-1.el9_6",
+        "Datatype": "evr_string",
+        "Operation": "less than"
+      },
+      "SignatureKeyID": {}
+    },
+    {
       "ID": "oval:com.redhat.rhsa:ste:2026104759001",
       "Version": "637",
       "Arch": {
@@ -48017,6 +48103,133 @@
       "SignatureKeyID": {}
     },
     {
+      "ID": "oval:com.redhat.rhsa:ste:2026105698001",
+      "Version": "637",
+      "Arch": {
+        "Text": "aarch64|ppc64le|s390x|x86_64",
+        "Datatype": "string",
+        "Operation": "pattern match"
+      },
+      "Evr": {
+        "Text": "0:2.6.1-26.el9_6",
+        "Datatype": "evr_string",
+        "Operation": "less than"
+      },
+      "SignatureKeyID": {}
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:ste:2026105698003",
+      "Version": "637",
+      "Arch": {},
+      "Evr": {
+        "Text": "0:2.6.1-26.el9_6",
+        "Datatype": "evr_string",
+        "Operation": "less than"
+      },
+      "SignatureKeyID": {}
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:ste:2026105858001",
+      "Version": "637",
+      "Arch": {
+        "Text": "aarch64|i686|ppc64le|s390x|x86_64",
+        "Datatype": "string",
+        "Operation": "pattern match"
+      },
+      "Evr": {
+        "Text": "0:1.6.6-1.el9_6.1",
+        "Datatype": "evr_string",
+        "Operation": "less than"
+      },
+      "SignatureKeyID": {}
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:ste:2026106004001",
+      "Version": "637",
+      "Arch": {
+        "Text": "aarch64|ppc64le|s390x|x86_64",
+        "Datatype": "string",
+        "Operation": "pattern match"
+      },
+      "Evr": {
+        "Text": "0:40.0-13.el9_6",
+        "Datatype": "evr_string",
+        "Operation": "less than"
+      },
+      "SignatureKeyID": {}
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:ste:2026106103001",
+      "Version": "637",
+      "Arch": {},
+      "Evr": {
+        "Text": "0:3.3.4-4.el9_6.3",
+        "Datatype": "evr_string",
+        "Operation": "less than"
+      },
+      "SignatureKeyID": {}
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:ste:2026106284001",
+      "Version": "637",
+      "Arch": {
+        "Text": "aarch64|i686|ppc64le|s390x|x86_64",
+        "Datatype": "string",
+        "Operation": "pattern match"
+      },
+      "Evr": {
+        "Text": "0:6.4.0-5.el9_6.1",
+        "Datatype": "evr_string",
+        "Operation": "less than"
+      },
+      "SignatureKeyID": {}
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:ste:2026106284003",
+      "Version": "637",
+      "Arch": {
+        "Text": "aarch64|ppc64le|s390x|x86_64",
+        "Datatype": "string",
+        "Operation": "pattern match"
+      },
+      "Evr": {
+        "Text": "0:6.4.0-5.el9_6.1",
+        "Datatype": "evr_string",
+        "Operation": "less than"
+      },
+      "SignatureKeyID": {}
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:ste:2026106335001",
+      "Version": "638",
+      "Arch": {
+        "Text": "aarch64|ppc64le|s390x|x86_64",
+        "Datatype": "string",
+        "Operation": "pattern match"
+      },
+      "Evr": {
+        "Text": "1:1.9.0-3.el9_6.1",
+        "Datatype": "evr_string",
+        "Operation": "less than"
+      },
+      "SignatureKeyID": {}
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:ste:2026106695001",
+      "Version": "637",
+      "Arch": {
+        "Text": "aarch64|ppc64le|s390x|x86_64",
+        "Datatype": "string",
+        "Operation": "pattern match"
+      },
+      "Evr": {
+        "Text": "0:0.158.0-2.el9_6.1",
+        "Datatype": "evr_string",
+        "Operation": "less than"
+      },
+      "SignatureKeyID": {}
+    },
+    {
       "ID": "oval:com.redhat.rhsa:ste:202610705001",
       "Version": "637",
       "Arch": {
@@ -48026,6 +48239,62 @@
       },
       "Evr": {
         "Text": "1:0.2.7-1.el9_6.3",
+        "Datatype": "evr_string",
+        "Operation": "less than"
+      },
+      "SignatureKeyID": {}
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:ste:2026107643001",
+      "Version": "637",
+      "Arch": {
+        "Text": "aarch64|i686|ppc64le|s390x|x86_64",
+        "Datatype": "string",
+        "Operation": "pattern match"
+      },
+      "Evr": {
+        "Text": "0:1.12.9-4.el9_6.8",
+        "Datatype": "evr_string",
+        "Operation": "less than"
+      },
+      "SignatureKeyID": {}
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:ste:2026107643003",
+      "Version": "637",
+      "Arch": {},
+      "Evr": {
+        "Text": "0:1.12.9-4.el9_6.8",
+        "Datatype": "evr_string",
+        "Operation": "less than"
+      },
+      "SignatureKeyID": {}
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:ste:2026107653001",
+      "Version": "639",
+      "Arch": {
+        "Text": "aarch64|i686|ppc64le|s390x|x86_64",
+        "Datatype": "string",
+        "Operation": "pattern match"
+      },
+      "Evr": {
+        "Text": "0:2.54.3-1.el9_6",
+        "Datatype": "evr_string",
+        "Operation": "less than"
+      },
+      "SignatureKeyID": {}
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:ste:2026107656001",
+      "Version": "637",
+      "Arch": {
+        "Text": "aarch64|ppc64le|s390x|x86_64",
+        "Datatype": "string",
+        "Operation": "pattern match"
+      },
+      "Evr": {
+        "Text": "0:153.8.0-1.el9_6",
         "Datatype": "evr_string",
         "Operation": "less than"
       },
@@ -48054,6 +48323,571 @@
         "Text": "5:5.4.0-18.el9_6",
         "Datatype": "evr_string",
         "Operation": "less than"
+      },
+      "SignatureKeyID": {}
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:ste:2026109177001",
+      "Version": "637",
+      "Arch": {
+        "Text": "aarch64|ppc64le|s390x|x86_64",
+        "Datatype": "string",
+        "Operation": "pattern match"
+      },
+      "Evr": {
+        "Text": "0:5.14.0-570.162.1.el9_6",
+        "Datatype": "evr_string",
+        "Operation": "less than"
+      },
+      "SignatureKeyID": {}
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:ste:2026109177003",
+      "Version": "637",
+      "Arch": {
+        "Text": "aarch64",
+        "Datatype": "string",
+        "Operation": "equals"
+      },
+      "Evr": {
+        "Text": "0:5.14.0-570.162.1.el9_6",
+        "Datatype": "evr_string",
+        "Operation": "less than"
+      },
+      "SignatureKeyID": {}
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:ste:2026109177004",
+      "Version": "637",
+      "Arch": {},
+      "Evr": {
+        "Text": "0:5.14.0-570.162.1.el9_6",
+        "Datatype": "evr_string",
+        "Operation": "less than"
+      },
+      "SignatureKeyID": {}
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:ste:2026109177005",
+      "Version": "637",
+      "Arch": {
+        "Text": "x86_64",
+        "Datatype": "string",
+        "Operation": "equals"
+      },
+      "Evr": {
+        "Text": "0:5.14.0-570.162.1.el9_6",
+        "Datatype": "evr_string",
+        "Operation": "less than"
+      },
+      "SignatureKeyID": {}
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:ste:2026109177006",
+      "Version": "637",
+      "Arch": {
+        "Text": "aarch64|x86_64",
+        "Datatype": "string",
+        "Operation": "pattern match"
+      },
+      "Evr": {
+        "Text": "0:5.14.0-570.162.1.el9_6",
+        "Datatype": "evr_string",
+        "Operation": "less than"
+      },
+      "SignatureKeyID": {}
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:ste:2026109177007",
+      "Version": "637",
+      "Arch": {
+        "Text": "aarch64|ppc64le|x86_64",
+        "Datatype": "string",
+        "Operation": "pattern match"
+      },
+      "Evr": {
+        "Text": "0:5.14.0-570.162.1.el9_6",
+        "Datatype": "evr_string",
+        "Operation": "less than"
+      },
+      "SignatureKeyID": {}
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:ste:2026109177008",
+      "Version": "637",
+      "Arch": {
+        "Text": "s390x",
+        "Datatype": "string",
+        "Operation": "equals"
+      },
+      "Evr": {
+        "Text": "0:5.14.0-570.162.1.el9_6",
+        "Datatype": "evr_string",
+        "Operation": "less than"
+      },
+      "SignatureKeyID": {}
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:ste:2026109216001",
+      "Version": "637",
+      "Arch": {
+        "Text": "aarch64|i686|ppc64le|s390x|x86_64",
+        "Datatype": "string",
+        "Operation": "pattern match"
+      },
+      "Evr": {
+        "Text": "0:23.2.7-6.el9_6.11",
+        "Datatype": "evr_string",
+        "Operation": "less than"
+      },
+      "SignatureKeyID": {}
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:ste:2026109220001",
+      "Version": "637",
+      "Arch": {
+        "Text": "aarch64|ppc64le|s390x|x86_64",
+        "Datatype": "string",
+        "Operation": "pattern match"
+      },
+      "Evr": {
+        "Text": "2:2.11.7-1.el9_6.17",
+        "Datatype": "evr_string",
+        "Operation": "less than"
+      },
+      "SignatureKeyID": {}
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:ste:2026109220003",
+      "Version": "637",
+      "Arch": {
+        "Text": "aarch64|i686|ppc64le|s390x|x86_64",
+        "Datatype": "string",
+        "Operation": "pattern match"
+      },
+      "Evr": {
+        "Text": "2:2.11.7-1.el9_6.17",
+        "Datatype": "evr_string",
+        "Operation": "less than"
+      },
+      "SignatureKeyID": {}
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:ste:2026109226001",
+      "Version": "637",
+      "Arch": {
+        "Text": "aarch64|i686|ppc64le|s390x|x86_64",
+        "Datatype": "string",
+        "Operation": "pattern match"
+      },
+      "Evr": {
+        "Text": "0:1.21.1-8.el9_6.3",
+        "Datatype": "evr_string",
+        "Operation": "less than"
+      },
+      "SignatureKeyID": {}
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:ste:2026109226003",
+      "Version": "637",
+      "Arch": {
+        "Text": "aarch64|ppc64le|s390x|x86_64",
+        "Datatype": "string",
+        "Operation": "pattern match"
+      },
+      "Evr": {
+        "Text": "0:1.21.1-8.el9_6.3",
+        "Datatype": "evr_string",
+        "Operation": "less than"
+      },
+      "SignatureKeyID": {}
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:ste:2026110537001",
+      "Version": "637",
+      "Arch": {
+        "Text": "aarch64|i686|ppc64le|s390x|x86_64",
+        "Datatype": "string",
+        "Operation": "pattern match"
+      },
+      "Evr": {
+        "Text": "0:1.22.12-3.el9_6.1",
+        "Datatype": "evr_string",
+        "Operation": "less than"
+      },
+      "SignatureKeyID": {}
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:ste:2026110542001",
+      "Version": "637",
+      "Arch": {
+        "Text": "x86_64",
+        "Datatype": "string",
+        "Operation": "equals"
+      },
+      "Evr": {
+        "Text": "0:4.10.0-86.el9_6.25",
+        "Datatype": "evr_string",
+        "Operation": "less than"
+      },
+      "SignatureKeyID": {}
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:ste:2026110542003",
+      "Version": "637",
+      "Arch": {
+        "Text": "aarch64|ppc64le|s390x|x86_64",
+        "Datatype": "string",
+        "Operation": "pattern match"
+      },
+      "Evr": {
+        "Text": "0:4.10.0-86.el9_6.25",
+        "Datatype": "evr_string",
+        "Operation": "less than"
+      },
+      "SignatureKeyID": {}
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:ste:2026110542004",
+      "Version": "637",
+      "Arch": {},
+      "Evr": {
+        "Text": "0:4.10.0-86.el9_6.25",
+        "Datatype": "evr_string",
+        "Operation": "less than"
+      },
+      "SignatureKeyID": {}
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:ste:2026110542005",
+      "Version": "637",
+      "Arch": {
+        "Text": "ppc64le|x86_64",
+        "Datatype": "string",
+        "Operation": "pattern match"
+      },
+      "Evr": {
+        "Text": "0:4.10.0-86.el9_6.25",
+        "Datatype": "evr_string",
+        "Operation": "less than"
+      },
+      "SignatureKeyID": {}
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:ste:2026110542006",
+      "Version": "637",
+      "Arch": {
+        "Text": "s390x",
+        "Datatype": "string",
+        "Operation": "equals"
+      },
+      "Evr": {
+        "Text": "0:4.10.0-86.el9_6.25",
+        "Datatype": "evr_string",
+        "Operation": "less than"
+      },
+      "SignatureKeyID": {}
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:ste:2026110568006",
+      "Version": "637",
+      "Arch": {
+        "Text": "aarch64|ppc64le|s390x|x86_64",
+        "Datatype": "string",
+        "Operation": "pattern match"
+      },
+      "Evr": {
+        "Text": "0:1.1.0-19.module+el9.6.0+25506+9c5962c9.1",
+        "Datatype": "evr_string",
+        "Operation": "less than"
+      },
+      "SignatureKeyID": {}
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:ste:2026110568007",
+      "Version": "637",
+      "Arch": {},
+      "Evr": {
+        "Text": "0:1.1.0-19.module+el9.6.0+25506+9c5962c9.1",
+        "Datatype": "evr_string",
+        "Operation": "less than"
+      },
+      "SignatureKeyID": {}
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:ste:2026110572004",
+      "Version": "641",
+      "Arch": {
+        "Text": "aarch64|ppc64le|s390x|x86_64",
+        "Datatype": "string",
+        "Operation": "pattern match"
+      },
+      "Evr": {
+        "Text": "0:0.8.7-1.module+el9.6.0+25207+17f809b9",
+        "Datatype": "evr_string",
+        "Operation": "less than"
+      },
+      "SignatureKeyID": {}
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:ste:2026110572006",
+      "Version": "641",
+      "Arch": {
+        "Text": "aarch64|ppc64le|s390x|x86_64",
+        "Datatype": "string",
+        "Operation": "pattern match"
+      },
+      "Evr": {
+        "Text": "0:16.16-1.module+el9.6.0+25510+fee88294",
+        "Datatype": "evr_string",
+        "Operation": "less than"
+      },
+      "SignatureKeyID": {}
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:ste:2026110572007",
+      "Version": "641",
+      "Arch": {},
+      "Evr": {
+        "Text": "0:16.16-1.module+el9.6.0+25510+fee88294",
+        "Datatype": "evr_string",
+        "Operation": "less than"
+      },
+      "SignatureKeyID": {}
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:ste:2026110680001",
+      "Version": "637",
+      "Arch": {
+        "Text": "aarch64|i686|ppc64le|s390x|x86_64",
+        "Datatype": "string",
+        "Operation": "pattern match"
+      },
+      "Evr": {
+        "Text": "0:9.54.0-19.el9_6.4",
+        "Datatype": "evr_string",
+        "Operation": "less than"
+      },
+      "SignatureKeyID": {}
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:ste:2026110680003",
+      "Version": "637",
+      "Arch": {},
+      "Evr": {
+        "Text": "0:9.54.0-19.el9_6.4",
+        "Datatype": "evr_string",
+        "Operation": "less than"
+      },
+      "SignatureKeyID": {}
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:ste:2026110680004",
+      "Version": "637",
+      "Arch": {
+        "Text": "aarch64|ppc64le|s390x|x86_64",
+        "Datatype": "string",
+        "Operation": "pattern match"
+      },
+      "Evr": {
+        "Text": "0:9.54.0-19.el9_6.4",
+        "Datatype": "evr_string",
+        "Operation": "less than"
+      },
+      "SignatureKeyID": {}
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:ste:2026110846001",
+      "Version": "637",
+      "Arch": {
+        "Text": "aarch64|ppc64le|s390x|x86_64",
+        "Datatype": "string",
+        "Operation": "pattern match"
+      },
+      "Evr": {
+        "Text": "6:0.9.0-0.el9_6",
+        "Datatype": "evr_string",
+        "Operation": "less than"
+      },
+      "SignatureKeyID": {}
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:ste:2026111140001",
+      "Version": "637",
+      "Arch": {
+        "Text": "aarch64|ppc64le|s390x|x86_64",
+        "Datatype": "string",
+        "Operation": "pattern match"
+      },
+      "Evr": {
+        "Text": "0:11.5.0-6.el9_6.1",
+        "Datatype": "evr_string",
+        "Operation": "less than"
+      },
+      "SignatureKeyID": {}
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:ste:2026111140003",
+      "Version": "637",
+      "Arch": {
+        "Text": "ppc64le|x86_64",
+        "Datatype": "string",
+        "Operation": "pattern match"
+      },
+      "Evr": {
+        "Text": "0:11.5.0-6.el9_6.1",
+        "Datatype": "evr_string",
+        "Operation": "less than"
+      },
+      "SignatureKeyID": {}
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:ste:2026111140004",
+      "Version": "637",
+      "Arch": {
+        "Text": "aarch64|i686|ppc64le|s390x|x86_64",
+        "Datatype": "string",
+        "Operation": "pattern match"
+      },
+      "Evr": {
+        "Text": "0:11.5.0-6.el9_6.1",
+        "Datatype": "evr_string",
+        "Operation": "less than"
+      },
+      "SignatureKeyID": {}
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:ste:2026111140005",
+      "Version": "637",
+      "Arch": {
+        "Text": "aarch64|ppc64le|x86_64",
+        "Datatype": "string",
+        "Operation": "pattern match"
+      },
+      "Evr": {
+        "Text": "0:11.5.0-6.el9_6.1",
+        "Datatype": "evr_string",
+        "Operation": "less than"
+      },
+      "SignatureKeyID": {}
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:ste:2026111140006",
+      "Version": "637",
+      "Arch": {
+        "Text": "i686|ppc64le|x86_64",
+        "Datatype": "string",
+        "Operation": "pattern match"
+      },
+      "Evr": {
+        "Text": "0:11.5.0-6.el9_6.1",
+        "Datatype": "evr_string",
+        "Operation": "less than"
+      },
+      "SignatureKeyID": {}
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:ste:2026111395001",
+      "Version": "637",
+      "Arch": {
+        "Text": "aarch64|i686|ppc64le|s390x|x86_64",
+        "Datatype": "string",
+        "Operation": "pattern match"
+      },
+      "Evr": {
+        "Text": "0:2.68.3-3.el9_6.1",
+        "Datatype": "evr_string",
+        "Operation": "less than"
+      },
+      "SignatureKeyID": {}
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:ste:2026111457001",
+      "Version": "637",
+      "Arch": {
+        "Text": "aarch64|ppc64le|s390x|x86_64",
+        "Datatype": "string",
+        "Operation": "pattern match"
+      },
+      "Evr": {
+        "Text": "0:4.15-8.el9_6.2",
+        "Datatype": "evr_string",
+        "Operation": "less than"
+      },
+      "SignatureKeyID": {}
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:ste:2026111502001",
+      "Version": "637",
+      "Arch": {
+        "Text": "aarch64|i686|ppc64le|s390x|x86_64",
+        "Datatype": "string",
+        "Operation": "pattern match"
+      },
+      "Evr": {
+        "Text": "0:3.9-14.el9_6.2",
+        "Datatype": "evr_string",
+        "Operation": "less than"
+      },
+      "SignatureKeyID": {}
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:ste:2026111696001",
+      "Version": "637",
+      "Arch": {
+        "Text": "aarch64|i686|ppc64le|s390x|x86_64",
+        "Datatype": "string",
+        "Operation": "pattern match"
+      },
+      "Evr": {
+        "Text": "0:1.22.12-5.el9_6.3",
+        "Datatype": "evr_string",
+        "Operation": "less than"
+      },
+      "SignatureKeyID": {}
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:ste:2026111696003",
+      "Version": "637",
+      "Arch": {
+        "Text": "aarch64|ppc64le|s390x|x86_64",
+        "Datatype": "string",
+        "Operation": "pattern match"
+      },
+      "Evr": {
+        "Text": "0:1.22.12-5.el9_6.3",
+        "Datatype": "evr_string",
+        "Operation": "less than"
+      },
+      "SignatureKeyID": {}
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:ste:2026112634001",
+      "Version": "637",
+      "Arch": {
+        "Text": "aarch64|i686|ppc64le|s390x|x86_64",
+        "Datatype": "string",
+        "Operation": "pattern match"
+      },
+      "Evr": {
+        "Text": "0:1.22.12-5.el9_6.8",
+        "Datatype": "evr_string",
+        "Operation": "less than"
+      },
+      "SignatureKeyID": {}
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:ste:2026112666011",
+      "Version": "640",
+      "Arch": {
+        "Text": "ppc64le|x86_64",
+        "Datatype": "string",
+        "Operation": "pattern match"
+      },
+      "Evr": {
+        "Text": "0:5.14.0-570.159.1.el9_6",
+        "Datatype": "evr_string",
+        "Operation": "equals"
       },
       "SignatureKeyID": {}
     },
@@ -48189,6 +49023,286 @@
       "SignatureKeyID": {}
     },
     {
+      "ID": "oval:com.redhat.rhsa:ste:2026113766001",
+      "Version": "639",
+      "Arch": {
+        "Text": "aarch64|ppc64le|s390x|x86_64",
+        "Datatype": "string",
+        "Operation": "pattern match"
+      },
+      "Evr": {
+        "Text": "0:2.4.62-4.el9_6.7",
+        "Datatype": "evr_string",
+        "Operation": "less than"
+      },
+      "SignatureKeyID": {}
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:ste:2026113766003",
+      "Version": "639",
+      "Arch": {},
+      "Evr": {
+        "Text": "0:2.4.62-4.el9_6.7",
+        "Datatype": "evr_string",
+        "Operation": "less than"
+      },
+      "SignatureKeyID": {}
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:ste:2026113766004",
+      "Version": "639",
+      "Arch": {
+        "Text": "aarch64|ppc64le|s390x|x86_64",
+        "Datatype": "string",
+        "Operation": "pattern match"
+      },
+      "Evr": {
+        "Text": "1:2.4.62-4.el9_6.7",
+        "Datatype": "evr_string",
+        "Operation": "less than"
+      },
+      "SignatureKeyID": {}
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:ste:2026113766005",
+      "Version": "639",
+      "Arch": {
+        "Text": "aarch64|ppc64le|s390x|x86_64",
+        "Datatype": "string",
+        "Operation": "pattern match"
+      },
+      "Evr": {
+        "Text": "0:2.0.26-4.el9_6.4",
+        "Datatype": "evr_string",
+        "Operation": "less than"
+      },
+      "SignatureKeyID": {}
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:ste:2026113830001",
+      "Version": "639",
+      "Arch": {
+        "Text": "aarch64|ppc64le|s390x|x86_64",
+        "Datatype": "string",
+        "Operation": "pattern match"
+      },
+      "Evr": {
+        "Text": "0:5.14.0-570.165.1.el9_6",
+        "Datatype": "evr_string",
+        "Operation": "less than"
+      },
+      "SignatureKeyID": {}
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:ste:2026113830003",
+      "Version": "639",
+      "Arch": {
+        "Text": "aarch64",
+        "Datatype": "string",
+        "Operation": "equals"
+      },
+      "Evr": {
+        "Text": "0:5.14.0-570.165.1.el9_6",
+        "Datatype": "evr_string",
+        "Operation": "less than"
+      },
+      "SignatureKeyID": {}
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:ste:2026113830004",
+      "Version": "639",
+      "Arch": {},
+      "Evr": {
+        "Text": "0:5.14.0-570.165.1.el9_6",
+        "Datatype": "evr_string",
+        "Operation": "less than"
+      },
+      "SignatureKeyID": {}
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:ste:2026113830005",
+      "Version": "639",
+      "Arch": {
+        "Text": "x86_64",
+        "Datatype": "string",
+        "Operation": "equals"
+      },
+      "Evr": {
+        "Text": "0:5.14.0-570.165.1.el9_6",
+        "Datatype": "evr_string",
+        "Operation": "less than"
+      },
+      "SignatureKeyID": {}
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:ste:2026113830006",
+      "Version": "639",
+      "Arch": {
+        "Text": "aarch64|x86_64",
+        "Datatype": "string",
+        "Operation": "pattern match"
+      },
+      "Evr": {
+        "Text": "0:5.14.0-570.165.1.el9_6",
+        "Datatype": "evr_string",
+        "Operation": "less than"
+      },
+      "SignatureKeyID": {}
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:ste:2026113830007",
+      "Version": "639",
+      "Arch": {
+        "Text": "aarch64|ppc64le|x86_64",
+        "Datatype": "string",
+        "Operation": "pattern match"
+      },
+      "Evr": {
+        "Text": "0:5.14.0-570.165.1.el9_6",
+        "Datatype": "evr_string",
+        "Operation": "less than"
+      },
+      "SignatureKeyID": {}
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:ste:2026113830008",
+      "Version": "639",
+      "Arch": {
+        "Text": "s390x",
+        "Datatype": "string",
+        "Operation": "equals"
+      },
+      "Evr": {
+        "Text": "0:5.14.0-570.165.1.el9_6",
+        "Datatype": "evr_string",
+        "Operation": "less than"
+      },
+      "SignatureKeyID": {}
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:ste:2026113906001",
+      "Version": "640",
+      "Arch": {
+        "Text": "aarch64|ppc64le|s390x|x86_64",
+        "Datatype": "string",
+        "Operation": "pattern match"
+      },
+      "Evr": {
+        "Text": "0:4.16.1.3-37.el9_6.4",
+        "Datatype": "evr_string",
+        "Operation": "less than"
+      },
+      "SignatureKeyID": {}
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:ste:2026113906003",
+      "Version": "640",
+      "Arch": {},
+      "Evr": {
+        "Text": "0:4.16.1.3-37.el9_6.4",
+        "Datatype": "evr_string",
+        "Operation": "less than"
+      },
+      "SignatureKeyID": {}
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:ste:2026113906004",
+      "Version": "640",
+      "Arch": {
+        "Text": "aarch64|i686|ppc64le|s390x|x86_64",
+        "Datatype": "string",
+        "Operation": "pattern match"
+      },
+      "Evr": {
+        "Text": "0:4.16.1.3-37.el9_6.4",
+        "Datatype": "evr_string",
+        "Operation": "less than"
+      },
+      "SignatureKeyID": {}
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:ste:2026113923001",
+      "Version": "637",
+      "Arch": {
+        "Text": "aarch64|i686|ppc64le|s390x|x86_64",
+        "Datatype": "string",
+        "Operation": "pattern match"
+      },
+      "Evr": {
+        "Text": "0:1.1.3-17.el9_6.1",
+        "Datatype": "evr_string",
+        "Operation": "less than"
+      },
+      "SignatureKeyID": {}
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:ste:2026113951001",
+      "Version": "637",
+      "Arch": {
+        "Text": "aarch64|ppc64le|s390x|x86_64",
+        "Datatype": "string",
+        "Operation": "pattern match"
+      },
+      "Evr": {
+        "Text": "0:1.20.11-34.el9_6.10",
+        "Datatype": "evr_string",
+        "Operation": "less than"
+      },
+      "SignatureKeyID": {}
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:ste:2026113951003",
+      "Version": "637",
+      "Arch": {
+        "Text": "aarch64|i686|ppc64le|s390x|x86_64",
+        "Datatype": "string",
+        "Operation": "pattern match"
+      },
+      "Evr": {
+        "Text": "0:1.20.11-34.el9_6.10",
+        "Datatype": "evr_string",
+        "Operation": "less than"
+      },
+      "SignatureKeyID": {}
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:ste:2026113951004",
+      "Version": "637",
+      "Arch": {},
+      "Evr": {
+        "Text": "0:1.20.11-34.el9_6.10",
+        "Datatype": "evr_string",
+        "Operation": "less than"
+      },
+      "SignatureKeyID": {}
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:ste:2026113954001",
+      "Version": "637",
+      "Arch": {},
+      "Evr": {
+        "Text": "0:2.6.1-3.el9_6.1",
+        "Datatype": "evr_string",
+        "Operation": "less than"
+      },
+      "SignatureKeyID": {}
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:ste:2026113968001",
+      "Version": "637",
+      "Arch": {
+        "Text": "aarch64|i686|ppc64le|s390x|x86_64",
+        "Datatype": "string",
+        "Operation": "pattern match"
+      },
+      "Evr": {
+        "Text": "0:3.34.1-8.el9_6.2",
+        "Datatype": "evr_string",
+        "Operation": "less than"
+      },
+      "SignatureKeyID": {}
+    },
+    {
       "ID": "oval:com.redhat.rhsa:ste:202611416001",
       "Version": "638",
       "Arch": {
@@ -48198,6 +49312,21 @@
       },
       "Evr": {
         "Text": "0:10.2.6-20.el9_6",
+        "Datatype": "evr_string",
+        "Operation": "less than"
+      },
+      "SignatureKeyID": {}
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:ste:2026114274003",
+      "Version": "637",
+      "Arch": {
+        "Text": "aarch64|ppc64le|s390x|x86_64",
+        "Datatype": "string",
+        "Operation": "pattern match"
+      },
+      "Evr": {
+        "Text": "3:10.11.19-1.module+el9.6.0+25522+ee28d241",
         "Datatype": "evr_string",
         "Operation": "less than"
       },
@@ -48219,6 +49348,166 @@
       "SignatureKeyID": {}
     },
     {
+      "ID": "oval:com.redhat.rhsa:ste:2026115021005",
+      "Version": "637",
+      "Arch": {
+        "Text": "aarch64|ppc64le|s390x|x86_64",
+        "Datatype": "string",
+        "Operation": "pattern match"
+      },
+      "Evr": {
+        "Text": "0:15.20-1.module+el9.6.0+25528+d0c45b75",
+        "Datatype": "evr_string",
+        "Operation": "less than"
+      },
+      "SignatureKeyID": {}
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:ste:2026115021006",
+      "Version": "637",
+      "Arch": {},
+      "Evr": {
+        "Text": "0:15.20-1.module+el9.6.0+25528+d0c45b75",
+        "Datatype": "evr_string",
+        "Operation": "less than"
+      },
+      "SignatureKeyID": {}
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:ste:2026115022001",
+      "Version": "637",
+      "Arch": {
+        "Text": "aarch64|ppc64le|s390x|x86_64",
+        "Datatype": "string",
+        "Operation": "pattern match"
+      },
+      "Evr": {
+        "Text": "0:5.1.0-6.el9_6.1",
+        "Datatype": "evr_string",
+        "Operation": "less than"
+      },
+      "SignatureKeyID": {}
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:ste:2026115437001",
+      "Version": "637",
+      "Arch": {
+        "Text": "aarch64|ppc64le|s390x|x86_64",
+        "Datatype": "string",
+        "Operation": "pattern match"
+      },
+      "Evr": {
+        "Text": "1:22.23.5-1.module+el9.6.0+25530+47f8f20a",
+        "Datatype": "evr_string",
+        "Operation": "less than"
+      },
+      "SignatureKeyID": {}
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:ste:2026115437003",
+      "Version": "637",
+      "Arch": {},
+      "Evr": {
+        "Text": "1:22.23.5-1.module+el9.6.0+25530+47f8f20a",
+        "Datatype": "evr_string",
+        "Operation": "less than"
+      },
+      "SignatureKeyID": {}
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:ste:2026115437004",
+      "Version": "637",
+      "Arch": {},
+      "Evr": {
+        "Text": "0:3.1.14-3.module+el9.6.0+25530+47f8f20a",
+        "Datatype": "evr_string",
+        "Operation": "less than"
+      },
+      "SignatureKeyID": {}
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:ste:2026115437005",
+      "Version": "637",
+      "Arch": {},
+      "Evr": {
+        "Text": "0:2021.06-4.module+el9.6.0+23473+45664c2d",
+        "Datatype": "evr_string",
+        "Operation": "less than"
+      },
+      "SignatureKeyID": {}
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:ste:2026115437006",
+      "Version": "637",
+      "Arch": {
+        "Text": "aarch64|ppc64le|s390x|x86_64",
+        "Datatype": "string",
+        "Operation": "pattern match"
+      },
+      "Evr": {
+        "Text": "1:10.9.9-1.22.23.5.1.module+el9.6.0+25530+47f8f20a",
+        "Datatype": "evr_string",
+        "Operation": "less than"
+      },
+      "SignatureKeyID": {}
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:ste:2026115437007",
+      "Version": "637",
+      "Arch": {
+        "Text": "aarch64|ppc64le|s390x|x86_64",
+        "Datatype": "string",
+        "Operation": "pattern match"
+      },
+      "Evr": {
+        "Text": "3:12.4.254.21-1.22.23.5.1.module+el9.6.0+25530+47f8f20a",
+        "Datatype": "evr_string",
+        "Operation": "less than"
+      },
+      "SignatureKeyID": {}
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:ste:2026115520001",
+      "Version": "637",
+      "Arch": {
+        "Text": "aarch64|ppc64le|s390x|x86_64",
+        "Datatype": "string",
+        "Operation": "pattern match"
+      },
+      "Evr": {
+        "Text": "0:3.0.21-44.el9_6.2",
+        "Datatype": "evr_string",
+        "Operation": "less than"
+      },
+      "SignatureKeyID": {}
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:ste:2026117054001",
+      "Version": "637",
+      "Arch": {
+        "Text": "aarch64|ppc64le|s390x|x86_64",
+        "Datatype": "string",
+        "Operation": "pattern match"
+      },
+      "Evr": {
+        "Text": "0:334.4-1.el9_6",
+        "Datatype": "evr_string",
+        "Operation": "less than"
+      },
+      "SignatureKeyID": {}
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:ste:2026117054003",
+      "Version": "637",
+      "Arch": {},
+      "Evr": {
+        "Text": "0:334.4-1.el9_6",
+        "Datatype": "evr_string",
+        "Operation": "less than"
+      },
+      "SignatureKeyID": {}
+    },
+    {
       "ID": "oval:com.redhat.rhsa:ste:202611749001",
       "Version": "638",
       "Arch": {
@@ -48228,6 +49517,21 @@
       },
       "Evr": {
         "Text": "2:1.39.6-2.el9_6",
+        "Datatype": "evr_string",
+        "Operation": "less than"
+      },
+      "SignatureKeyID": {}
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:ste:2026118079001",
+      "Version": "637",
+      "Arch": {
+        "Text": "aarch64|i686|ppc64le|s390x|x86_64",
+        "Datatype": "string",
+        "Operation": "pattern match"
+      },
+      "Evr": {
+        "Text": "0:20201107-8.el9_6.1",
         "Datatype": "evr_string",
         "Operation": "less than"
       },
@@ -51962,17 +53266,6 @@
       "Arch": {},
       "Evr": {
         "Text": "0:3.0.1-1.module+el9.6.0+23473+45664c2d",
-        "Datatype": "evr_string",
-        "Operation": "less than"
-      },
-      "SignatureKeyID": {}
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:ste:20262864005",
-      "Version": "637",
-      "Arch": {},
-      "Evr": {
-        "Text": "0:2021.06-4.module+el9.6.0+23473+45664c2d",
         "Datatype": "evr_string",
         "Operation": "less than"
       },
@@ -59265,21 +60558,6 @@
       "SignatureKeyID": {}
     },
     {
-      "ID": "oval:com.redhat.rhsa:ste:202668644001",
-      "Version": "637",
-      "Arch": {
-        "Text": "aarch64|i686|ppc64le|s390x|x86_64",
-        "Datatype": "string",
-        "Operation": "pattern match"
-      },
-      "Evr": {
-        "Text": "0:1.22.12-5.el9_6.3",
-        "Datatype": "evr_string",
-        "Operation": "less than"
-      },
-      "SignatureKeyID": {}
-    },
-    {
       "ID": "oval:com.redhat.rhsa:ste:202668659001",
       "Version": "637",
       "Arch": {},
@@ -63209,21 +64487,6 @@
       "SignatureKeyID": {}
     },
     {
-      "ID": "oval:com.redhat.rhsa:ste:202693460004",
-      "Version": "637",
-      "Arch": {
-        "Text": "aarch64|ppc64le|s390x|x86_64",
-        "Datatype": "string",
-        "Operation": "pattern match"
-      },
-      "Evr": {
-        "Text": "0:0.8.7-1.module+el9.6.0+25207+17f809b9",
-        "Datatype": "evr_string",
-        "Operation": "less than"
-      },
-      "SignatureKeyID": {}
-    },
-    {
       "ID": "oval:com.redhat.rhsa:ste:202693467001",
       "Version": "639",
       "Arch": {
@@ -65384,10 +66647,34 @@
       }
     },
     {
+      "ID": "oval:com.redhat.rhsa:ste:2026109177010",
+      "Version": "637",
+      "Text": {
+        "Text": "([0-4]\\.\\d+\\.\\d+-)|(5\\.([0-9]|1[0-3])\\.\\d+-)|(5\\.14\\.0-([0-9]{1,2}|[1-4][0-9]{2}|5[0-5][0-9]|56[0-9])\\.)|(5\\.14\\.0-570\\.[^\\.]*[a-zA-Z])|(5\\.14\\.0-570\\.([0-9]{1,2}|1[0-5][0-9]|16[0-1])\\.)|(5\\.14\\.0-570\\.162\\.[^\\.]*[a-zA-Z])|(5\\.14\\.0-570\\.162\\.0\\.)",
+        "Operation": "pattern match"
+      }
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:ste:2026112666013",
+      "Version": "640",
+      "Text": {
+        "Text": "5.14.0-570.159.1.el9_6",
+        "Operation": "pattern match"
+      }
+    },
+    {
       "ID": "oval:com.redhat.rhsa:ste:202611313010",
       "Version": "637",
       "Text": {
         "Text": "([0-4]\\.\\d+\\.\\d+-)|(5\\.([0-9]|1[0-3])\\.\\d+-)|(5\\.14\\.0-([0-9]{1,2}|[1-4][0-9]{2}|5[0-5][0-9]|56[0-9])\\.)|(5\\.14\\.0-570\\.[^\\.]*[a-zA-Z])|(5\\.14\\.0-570\\.([0-9]{1,2}|10[0-9])\\.)|(5\\.14\\.0-570\\.110\\.[^\\.]*[a-zA-Z])|(5\\.14\\.0-570\\.110\\.0\\.)",
+        "Operation": "pattern match"
+      }
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:ste:2026113830010",
+      "Version": "639",
+      "Text": {
+        "Text": "([0-4]\\.\\d+\\.\\d+-)|(5\\.([0-9]|1[0-3])\\.\\d+-)|(5\\.14\\.0-([0-9]{1,2}|[1-4][0-9]{2}|5[0-5][0-9]|56[0-9])\\.)|(5\\.14\\.0-570\\.[^\\.]*[a-zA-Z])|(5\\.14\\.0-570\\.([0-9]{1,2}|1[0-5][0-9]|16[0-4])\\.)|(5\\.14\\.0-570\\.165\\.[^\\.]*[a-zA-Z])|(5\\.14\\.0-570\\.165\\.0\\.)",
         "Operation": "pattern match"
       }
     },
@@ -66610,10 +67897,34 @@
       }
     },
     {
+      "ID": "oval:com.redhat.rhsa:ste:2026109177009",
+      "Version": "637",
+      "OsRelease": {
+        "Text": "([0-4]\\.\\d+\\.\\d+-)|(5\\.([0-9]|1[0-3])\\.\\d+-)|(5\\.14\\.0-([0-9]{1,2}|[1-4][0-9]{2}|5[0-5][0-9]|56[0-9])\\.)|(5\\.14\\.0-570\\.[^\\.]*[a-zA-Z])|(5\\.14\\.0-570\\.([0-9]{1,2}|1[0-5][0-9]|16[0-1])\\.)|(5\\.14\\.0-570\\.162\\.[^\\.]*[a-zA-Z])|(5\\.14\\.0-570\\.162\\.0\\.)",
+        "Operation": "pattern match"
+      }
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:ste:2026112666012",
+      "Version": "640",
+      "OsRelease": {
+        "Text": "5.14.0-570.159.1.el9_6",
+        "Operation": "pattern match"
+      }
+    },
+    {
       "ID": "oval:com.redhat.rhsa:ste:202611313009",
       "Version": "637",
       "OsRelease": {
         "Text": "([0-4]\\.\\d+\\.\\d+-)|(5\\.([0-9]|1[0-3])\\.\\d+-)|(5\\.14\\.0-([0-9]{1,2}|[1-4][0-9]{2}|5[0-5][0-9]|56[0-9])\\.)|(5\\.14\\.0-570\\.[^\\.]*[a-zA-Z])|(5\\.14\\.0-570\\.([0-9]{1,2}|10[0-9])\\.)|(5\\.14\\.0-570\\.110\\.[^\\.]*[a-zA-Z])|(5\\.14\\.0-570\\.110\\.0\\.)",
+        "Operation": "pattern match"
+      }
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:ste:2026113830009",
+      "Version": "639",
+      "OsRelease": {
+        "Text": "([0-4]\\.\\d+\\.\\d+-)|(5\\.([0-9]|1[0-3])\\.\\d+-)|(5\\.14\\.0-([0-9]{1,2}|[1-4][0-9]{2}|5[0-5][0-9]|56[0-9])\\.)|(5\\.14\\.0-570\\.[^\\.]*[a-zA-Z])|(5\\.14\\.0-570\\.([0-9]{1,2}|1[0-5][0-9]|16[0-4])\\.)|(5\\.14\\.0-570\\.165\\.[^\\.]*[a-zA-Z])|(5\\.14\\.0-570\\.165\\.0\\.)",
         "Operation": "pattern match"
       }
     },

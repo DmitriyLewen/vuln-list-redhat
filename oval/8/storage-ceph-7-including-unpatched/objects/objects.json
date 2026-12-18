@@ -168,12 +168,12 @@
     {
       "ID": "oval:com.redhat.cve:obj:202424790001",
       "Version": "637",
-      "Name": "loki"
+      "Name": "rhceph/grafana-rhel9"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202424790002",
       "Version": "637",
-      "Name": "rhceph/grafana-rhel9"
+      "Name": "loki"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202425621001",
@@ -208,12 +208,12 @@
     {
       "ID": "oval:com.redhat.cve:obj:202545768002",
       "Version": "637",
-      "Name": "ceph-dashboard"
+      "Name": "ceph-call-home-agent"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202545768003",
       "Version": "637",
-      "Name": "ceph-call-home-agent"
+      "Name": "ceph-dashboard"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202547906001",
@@ -241,14 +241,14 @@
       "Name": "urllib3"
     },
     {
+      "ID": "oval:com.redhat.cve:obj:202568121026",
+      "Version": "637",
+      "Name": "thrift"
+    },
+    {
       "ID": "oval:com.redhat.cve:obj:202568142001",
       "Version": "637",
       "Name": "pymdown"
-    },
-    {
-      "ID": "oval:com.redhat.cve:obj:2026102554001",
-      "Version": "637",
-      "Name": "thrift"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026108104001",

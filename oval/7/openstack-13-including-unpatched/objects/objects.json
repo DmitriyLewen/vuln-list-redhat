@@ -911,7 +911,7 @@
       "Name": "python2-rsa"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202023064004",
+      "ID": "oval:com.redhat.cve:obj:202023064003",
       "Version": "637",
       "Name": "python-testtools"
     },
@@ -1683,12 +1683,12 @@
     {
       "ID": "oval:com.redhat.cve:obj:202240899001",
       "Version": "637",
-      "Name": "python2-future"
+      "Name": "python2-futures"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202240899002",
       "Version": "637",
-      "Name": "python2-futures"
+      "Name": "python2-future"
     },
     {
       "ID": "oval:com.redhat.cve:obj:20231625001",
@@ -1788,17 +1788,17 @@
     {
       "ID": "oval:com.redhat.cve:obj:2026106435001",
       "Version": "637",
-      "Name": "python-bson"
+      "Name": "python-pymongo-gridfs"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026106435002",
       "Version": "637",
-      "Name": "python-pymongo-gridfs"
+      "Name": "python-pymongo"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026106435003",
       "Version": "637",
-      "Name": "python-pymongo"
+      "Name": "python-bson"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026114605001",
@@ -2396,84 +2396,84 @@
       "Name": "log4j"
     },
     {
-      "ID": "oval:com.redhat.unaffected:obj:202556005001",
-      "Version": "635",
-      "Name": "rhosp13/openstack-kuryr-cni"
-    },
-    {
-      "ID": "oval:com.redhat.unaffected:obj:202556005004",
-      "Version": "635",
-      "Name": "rhosp13/openstack-ovn-nb-db-server"
-    },
-    {
-      "ID": "oval:com.redhat.unaffected:obj:202556005015",
-      "Version": "635",
-      "Name": "rhosp13/openstack-redis-base"
-    },
-    {
-      "ID": "oval:com.redhat.unaffected:obj:202556005024",
-      "Version": "635",
-      "Name": "rhosp13/openstack-sensu-client"
-    },
-    {
-      "ID": "oval:com.redhat.unaffected:obj:202556005029",
-      "Version": "635",
-      "Name": "rhosp13/openstack-sensu-base"
-    },
-    {
-      "ID": "oval:com.redhat.unaffected:obj:202556005032",
+      "ID": "oval:com.redhat.unaffected:obj:202556005005",
       "Version": "635",
       "Name": "rhosp13/openstack-qdrouterd"
     },
     {
-      "ID": "oval:com.redhat.unaffected:obj:202556005033",
+      "ID": "oval:com.redhat.unaffected:obj:202556005029",
       "Version": "635",
-      "Name": "rhosp13/openstack-cron"
+      "Name": "rhosp13/openstack-sensu-client"
     },
     {
-      "ID": "oval:com.redhat.unaffected:obj:202556005039",
+      "ID": "oval:com.redhat.unaffected:obj:202556005051",
       "Version": "635",
       "Name": "rhosp13/openstack-fluentd"
     },
     {
-      "ID": "oval:com.redhat.unaffected:obj:202556005048",
+      "ID": "oval:com.redhat.unaffected:obj:202556005052",
       "Version": "635",
-      "Name": "rhosp13/openstack-iscsid"
+      "Name": "rhosp13/openstack-redis-base"
     },
     {
-      "ID": "oval:com.redhat.unaffected:obj:202556005061",
+      "ID": "oval:com.redhat.unaffected:obj:202556005053",
+      "Version": "635",
+      "Name": "rhosp13/openstack-sensu-base"
+    },
+    {
+      "ID": "oval:com.redhat.unaffected:obj:202556005055",
+      "Version": "635",
+      "Name": "rhosp13/openstack-ovn-nb-db-server"
+    },
+    {
+      "ID": "oval:com.redhat.unaffected:obj:202556005059",
+      "Version": "635",
+      "Name": "rhosp13/openstack-kuryr-cni"
+    },
+    {
+      "ID": "oval:com.redhat.unaffected:obj:202556005067",
+      "Version": "635",
+      "Name": "rhosp13/openstack-kuryr-controller"
+    },
+    {
+      "ID": "oval:com.redhat.unaffected:obj:202556005072",
       "Version": "635",
       "Name": "rhosp13/openstack-multipathd"
     },
     {
-      "ID": "oval:com.redhat.unaffected:obj:202556005063",
-      "Version": "635",
-      "Name": "rhosp13/openstack-memcached"
-    },
-    {
-      "ID": "oval:com.redhat.unaffected:obj:202556005070",
-      "Version": "635",
-      "Name": "rhosp13/openstack-ovn-sb-db-server"
-    },
-    {
-      "ID": "oval:com.redhat.unaffected:obj:202556005081",
-      "Version": "635",
-      "Name": "rhosp13/openstack-base"
-    },
-    {
-      "ID": "oval:com.redhat.unaffected:obj:202556005095",
+      "ID": "oval:com.redhat.unaffected:obj:202556005074",
       "Version": "635",
       "Name": "rhosp13/openstack-ovn-controller"
     },
     {
-      "ID": "oval:com.redhat.unaffected:obj:202556005104",
+      "ID": "oval:com.redhat.unaffected:obj:202556005087",
       "Version": "635",
-      "Name": "rhosp13/openstack-etcd"
+      "Name": "rhosp13/openstack-cron"
     },
     {
-      "ID": "oval:com.redhat.unaffected:obj:202556005110",
+      "ID": "oval:com.redhat.unaffected:obj:202556005092",
       "Version": "635",
-      "Name": "rhosp13/openstack-kuryr-controller"
+      "Name": "rhosp13/openstack-iscsid"
+    },
+    {
+      "ID": "oval:com.redhat.unaffected:obj:202556005093",
+      "Version": "635",
+      "Name": "rhosp13/openstack-ovn-sb-db-server"
+    },
+    {
+      "ID": "oval:com.redhat.unaffected:obj:202556005097",
+      "Version": "635",
+      "Name": "rhosp13/openstack-base"
+    },
+    {
+      "ID": "oval:com.redhat.unaffected:obj:202556005100",
+      "Version": "635",
+      "Name": "rhosp13/openstack-memcached"
+    },
+    {
+      "ID": "oval:com.redhat.unaffected:obj:202556005102",
+      "Version": "635",
+      "Name": "rhosp13/openstack-etcd"
     },
     {
       "ID": "oval:com.redhat.unaffected:obj:2026135146001",
@@ -2481,49 +2481,54 @@
       "Name": "pymongo"
     },
     {
+      "ID": "oval:com.redhat.unaffected:obj:202659203001",
+      "Version": "635",
+      "Name": "python-pillow"
+    },
+    {
       "ID": "oval:com.redhat.unaffected:obj:202676878001",
-      "Version": "635",
-      "Name": "openstack-aodh-listener"
-    },
-    {
-      "ID": "oval:com.redhat.unaffected:obj:202676878002",
-      "Version": "635",
-      "Name": "openstack-aodh-expirer"
-    },
-    {
-      "ID": "oval:com.redhat.unaffected:obj:202676878003",
-      "Version": "635",
-      "Name": "openstack-aodh-notifier"
-    },
-    {
-      "ID": "oval:com.redhat.unaffected:obj:202676878004",
-      "Version": "635",
-      "Name": "python-aodh"
-    },
-    {
-      "ID": "oval:com.redhat.unaffected:obj:202676878005",
-      "Version": "635",
-      "Name": "python-aodh-tests"
-    },
-    {
-      "ID": "oval:com.redhat.unaffected:obj:202676878006",
-      "Version": "635",
-      "Name": "openstack-aodh-evaluator"
-    },
-    {
-      "ID": "oval:com.redhat.unaffected:obj:202676878007",
-      "Version": "635",
-      "Name": "openstack-aodh-common"
-    },
-    {
-      "ID": "oval:com.redhat.unaffected:obj:202676878008",
       "Version": "635",
       "Name": "openstack-aodh-compat"
     },
     {
-      "ID": "oval:com.redhat.unaffected:obj:202676878009",
+      "ID": "oval:com.redhat.unaffected:obj:202676878002",
+      "Version": "635",
+      "Name": "openstack-aodh-common"
+    },
+    {
+      "ID": "oval:com.redhat.unaffected:obj:202676878003",
+      "Version": "635",
+      "Name": "openstack-aodh-expirer"
+    },
+    {
+      "ID": "oval:com.redhat.unaffected:obj:202676878004",
+      "Version": "635",
+      "Name": "openstack-aodh-notifier"
+    },
+    {
+      "ID": "oval:com.redhat.unaffected:obj:202676878005",
+      "Version": "635",
+      "Name": "openstack-aodh-evaluator"
+    },
+    {
+      "ID": "oval:com.redhat.unaffected:obj:202676878006",
       "Version": "635",
       "Name": "openstack-aodh-api"
+    },
+    {
+      "ID": "oval:com.redhat.unaffected:obj:202676878007",
+      "Version": "635",
+      "Name": "openstack-aodh-listener"
+    },
+    {
+      "ID": "oval:com.redhat.unaffected:obj:202676878008",
+      "Version": "635",
+      "Name": "python-aodh"
+    },
+    {
+      "ID": "oval:com.redhat.unaffected:obj:202676878009",
+      "Version": "635",
+      "Name": "python-aodh-tests"
     }
   ],
   "RpmverifyfileObjects": [

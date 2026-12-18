@@ -13191,6 +13191,11 @@
       "Name": "tesseract-devel"
     },
     {
+      "ID": "oval:com.redhat.rhsa:obj:2026100528036",
+      "Version": "638",
+      "Name": "fence-agents-nutanix-ahv"
+    },
+    {
       "ID": "oval:com.redhat.rhsa:obj:2026100531001",
       "Version": "637",
       "Name": "libXrender"
@@ -13396,9 +13401,74 @@
       "Name": "trustee-guest-components"
     },
     {
-      "ID": "oval:com.redhat.rhsa:obj:20261332036",
+      "ID": "oval:com.redhat.rhsa:obj:2026105858001",
       "Version": "637",
-      "Name": "fence-agents-nutanix-ahv"
+      "Name": "json-glib"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026105858002",
+      "Version": "637",
+      "Name": "json-glib-devel"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026106103001",
+      "Version": "637",
+      "Name": "python3-markdown"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026106284001",
+      "Version": "637",
+      "Name": "xfsprogs"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026106284002",
+      "Version": "637",
+      "Name": "xfsprogs-devel"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026106284003",
+      "Version": "637",
+      "Name": "xfsprogs-xfs_scrub"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026111140014",
+      "Version": "637",
+      "Name": "libgfortran-static"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026111140022",
+      "Version": "637",
+      "Name": "libquadmath-static"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026111395001",
+      "Version": "637",
+      "Name": "glib-networking"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026112666006",
+      "Version": "640",
+      "Name": "kpatch-patch-5_14_0-570_159_1"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026113923001",
+      "Version": "637",
+      "Name": "libfontenc"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026113923002",
+      "Version": "637",
+      "Name": "libfontenc-devel"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026115022001",
+      "Version": "637",
+      "Name": "gawk"
+    },
+    {
+      "ID": "oval:com.redhat.rhsa:obj:2026115022002",
+      "Version": "637",
+      "Name": "gawk-all-langpacks"
     },
     {
       "ID": "oval:com.redhat.rhsa:obj:202618031001",
@@ -13429,11 +13499,6 @@
       "ID": "oval:com.redhat.rhsa:obj:202618031006",
       "Version": "637",
       "Name": "PackageKit-gtk3-module"
-    },
-    {
-      "ID": "oval:com.redhat.rhsa:obj:202620676001",
-      "Version": "637",
-      "Name": "python3-markdown"
     },
     {
       "ID": "oval:com.redhat.rhsa:obj:20262229001",

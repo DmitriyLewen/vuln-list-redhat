@@ -11,7 +11,7 @@
       "Name": "servicemesh-proxy"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202452798001",
+      "ID": "oval:com.redhat.cve:obj:20244068001",
       "Version": "637",
       "Name": "openshift-service-mesh/kiali-rhel8"
     },
@@ -73,12 +73,12 @@
     {
       "ID": "oval:com.redhat.cve:obj:202530163001",
       "Version": "637",
-      "Name": "openshift-service-mesh/istio-proxyv2-rhel9"
+      "Name": "openshift-service-mesh/istio-proxyv2-rhel8"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202530163002",
       "Version": "637",
-      "Name": "openshift-service-mesh/istio-proxyv2-rhel8"
+      "Name": "openshift-service-mesh/istio-proxyv2-rhel9"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202547910001",

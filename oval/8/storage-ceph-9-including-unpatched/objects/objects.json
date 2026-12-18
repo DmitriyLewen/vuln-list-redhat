@@ -26,14 +26,14 @@
       "Name": "python-asyncssh"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202411831001",
+      "ID": "oval:com.redhat.cve:obj:202411831002",
       "Version": "637",
-      "Name": "libarrow"
+      "Name": "pybind"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202411831003",
       "Version": "637",
-      "Name": "pybind"
+      "Name": "libarrow"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202424790001",
@@ -86,7 +86,7 @@
       "Name": "ceph-dashboard"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:202548431002",
+      "ID": "oval:com.redhat.cve:obj:202548431003",
       "Version": "637",
       "Name": "rhceph/grafana-rhel10"
     },
@@ -111,14 +111,14 @@
       "Name": "rhceph/rhceph-9-rhel9"
     },
     {
-      "ID": "oval:com.redhat.cve:obj:2026102554001",
+      "ID": "oval:com.redhat.cve:obj:2026102554003",
       "Version": "637",
-      "Name": "liborc"
+      "Name": "protobuf"
     },
     {
       "ID": "oval:com.redhat.cve:obj:2026102554004",
       "Version": "637",
-      "Name": "protobuf"
+      "Name": "liborc"
     },
     {
       "ID": "oval:com.redhat.cve:obj:202613719002",
